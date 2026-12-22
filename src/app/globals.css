@@ -2,8 +2,8 @@
 @import "katex/dist/katex.min.css";
 
 @theme inline {
-  --color-ink: #070b1a;
-  --color-panel: #0e1528;
+  --color-ink: #050818;
+  --color-panel: #0f172b;
   --color-panel-2: #141d35;
   --color-line: #222c47;
   --color-muted: #94a3b8;
@@ -139,3 +139,27 @@ body {
   max-width: 100%;
   height: auto;
 }
+
+/* Landing animations (from the original EduNext design) */
+@keyframes slide-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes shine { to { background-position: 200% center; } }
+@keyframes pulse-slow { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.animate-slide-up { opacity: 0; animation: slide-up 0.7s ease-out forwards; }
+.animate-shine { animation: shine 4s linear infinite; }
+.animate-pulse-slow { animation: pulse-slow 6s ease-in-out infinite; }
+.animate-float { animation: float 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-slide-up { opacity: 1; animation: none; }
+  .animate-shine, .animate-pulse-slow, .animate-float { animation: none; }
+}
+.glass-panel { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(12px); }
+html { scroll-behavior: smooth; }
+
+/* Light NTA-style exam screen */
+.nta .math-text strong { color: #000; }
+.nta .math-text th { background: #eaf1fb; }
+.nta .math-text th, .nta .math-text td { border-color: #c9d8ee; }
+.nta .input { background: #fff; color: #000; border-color: #9fb6d9; }
+.nta .btn-ghost { border-color: #c9d8ee; color: #2f5fa7; background: #fff; }
+.nta .btn-ghost:hover:not(:disabled) { background: #eaf1fb; border-color: #5b86c5; }

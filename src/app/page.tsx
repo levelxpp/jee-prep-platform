@@ -27,12 +27,12 @@ export default function Home() {
       </header>
 
       <section className="mx-auto max-w-6xl px-4 pb-16 pt-16 md:pt-24">
-        <p className="chip">JEE Main · JEE Advanced</p>
+        <p className="chip">Only JEE Advanced</p>
         <h1 className="mt-6 max-w-3xl text-5xl font-black leading-[1.05] tracking-tight md:text-7xl">
-          Practise on <span className="text-accent">real papers</span>. Know exactly where you lose marks.
+          Crack <span className="text-accent">JEE Advanced</span> on real papers. Know exactly where you lose marks.
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-muted">
-          Timed mock tests in the real exam format, scored with the official marking scheme, followed by an analysis that shows what to fix next.
+          JEEGPT is built only for JEE Advanced: official past papers in the real exam interface, exact partial marking, and an AI mentor that tells you what to fix next.
         </p>
         <div className="mt-10 flex flex-wrap gap-3">
           <Link href="/signup" className="btn btn-primary !px-6 !py-3 text-base">Create free account</Link>

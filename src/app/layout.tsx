@@ -4,9 +4,9 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "EduNext: JEE test prep", template: "%s · EduNext" },
+  title: { default: "JEEGPT · OnlyAdvanced", template: "%s · JEEGPT" },
   description:
-    "Timed JEE mock tests with real past papers, JEE Advanced partial marking, detailed analysis, live leaderboards and AI practice.",
+    "JEE Advanced preparation: real past papers under exam conditions, exact partial marking, deep analysis, live leaderboards and an AI mentor.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -1,6 +1,6 @@
-# EduNext
+# JEEGPT · OnlyAdvanced
 
-A JEE test-prep platform: timed mock tests on real past papers, JEE Advanced partial marking, detailed analysis, live leaderboards, custom practice and AI practice.
+A JEE Advanced preparation platform: timed mock tests on real past papers, JEE Advanced partial marking, detailed analysis, live leaderboards, custom practice and AI practice.
 
 Built with **Next.js 16 (App Router)**, **Supabase** (Postgres, Auth, Storage, row level security) and **Gemini** for the optional AI features.
 

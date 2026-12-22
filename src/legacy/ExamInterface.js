@@ -389,6 +389,25 @@ export default function ExamInterface() {
     openQuestion(newIndex);
   };
 
+  // Start this attempt over: every answer is cleared and the timer restarts (server-side).
+  const handleResetTest = async () => {
+    if (!attemptId) return;
+    const ok = window.confirm('Reset the test?\n\nAll your answers will be cleared and the timer will start again from the full duration.');
+    if (!ok) return;
+    pendingRef.current.clear();
+    setSubmitting(true);
+    for (let i = 0; i < 20 && flushingRef.current; i++) {
+      await new Promise(r => setTimeout(r, 250));
+    }
+    const { error } = await supabase.rpc('reset_attempt', { p_attempt: attemptId });
+    if (error) {
+      setSubmitting(false);
+      alert('Could not reset the test: ' + error.message);
+      return;
+    }
+    window.location.reload();
+  };
+
   const handleSubmitTest = async () => {
     const confirmSubmit = window.confirm('Are you sure you want to submit the test?');
     if (!confirmSubmit) return;
@@ -586,6 +605,17 @@ export default function ExamInterface() {
             >
               Clear Response
             </button>
+
+            {!testConfig?.is_ranked && (
+              <button
+                onClick={handleResetTest}
+                disabled={submitting}
+                className="px-3 py-2 bg-white rounded hover:bg-red-50 font-medium text-xs disabled:opacity-50"
+                style={{ border: '2px solid #C62828', color: '#C62828' }}
+              >
+                Reset Test
+              </button>
+            )}
           </div>
 
           <div className="flex gap-2">

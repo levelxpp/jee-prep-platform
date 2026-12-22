@@ -106,6 +106,7 @@ export default function TestAnalysis({ onNavigateToSolution }) {
   const THEME_BG = "#F8FAFC";
 
   const [loading, setLoading] = useState(true);
+  const [reattemptHref, setReattemptHref] = useState(null);
   const [attemptId, setAttemptId] = useState(null);
   const [activeTab, setActiveTab] = useState('performance'); // performance, leaderboard, solutions
   
@@ -188,6 +189,9 @@ export default function TestAnalysis({ onNavigateToSolution }) {
 
       const data = await loadAttempt(aid);
       const { attempt, sections: finalSections, sectionsMap, questions, options, solutions, responses, correctAnswersMap } = data;
+      setReattemptHref(attempt.contest_id
+        ? `/exam/${attempt.contest_id}?type=contest`
+        : attempt.practice_test_id ? `/exam/${attempt.practice_test_id}?type=practice` : null);
 
       if (attempt.contest_id) {
         setIsContest(true);
@@ -808,6 +812,16 @@ export default function TestAnalysis({ onNavigateToSolution }) {
           </div>
 
           <div className="flex items-center gap-3">
+            {reattemptHref && (
+              <button
+                onClick={() => {
+                  if (window.confirm('Start this test again? Your current result stays saved.')) router.push(reattemptHref);
+                }}
+                className="flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold transition-colors"
+              >
+                <ArrowRight size={16} /> Reattempt
+              </button>
+            )}
             <div className="flex items-center gap-2 px-4 py-2 rounded-lg glass-panel border border-slate-200">
               <Clock size={16} className="text-blue-500" />
               <span className="text-sm font-bold text-slate-900">{formatTotalTime(stats.totalTimeSpent)}</span>

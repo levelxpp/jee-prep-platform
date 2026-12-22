@@ -1,26 +1,141 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "katex/dist/katex.min.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-ink: #070b1a;
+  --color-panel: #0e1528;
+  --color-panel-2: #141d35;
+  --color-line: #222c47;
+  --color-muted: #94a3b8;
+  --color-accent: #f59e0b;
+  --color-accent-2: #fbbf24;
+  --color-good: #22c55e;
+  --color-bad: #ef4444;
+  --color-warn: #a855f7;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-ink);
+  color: #e5e7eb;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.card {
+  background: var(--color-panel);
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.6rem 1.1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.15s, opacity 0.15s, border-color 0.15s;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--color-accent);
+  color: #111827;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-accent-2);
+}
+.btn-ghost {
+  border: 1px solid var(--color-line);
+  background: transparent;
+}
+.btn-ghost:hover:not(:disabled) {
+  border-color: #3b4a72;
+  background: var(--color-panel-2);
+}
+.btn-danger {
+  background: #b91c1c;
+  color: white;
+}
+
+.input {
+  width: 100%;
+  background: #0a1022;
+  border: 1px solid var(--color-line);
+  border-radius: 0.65rem;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.92rem;
+  color: #e5e7eb;
+  outline: none;
+}
+.input:focus {
+  border-color: var(--color-accent);
+}
+.label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-bottom: 0.35rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border: 1px solid var(--color-line);
+  color: var(--color-muted);
+}
+
+/* Question and solution text */
+.math-text {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.math-text p {
+  margin: 0.4rem 0;
+}
+.math-text strong {
+  color: white;
+}
+.math-text table {
+  margin: 0.75rem 0;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+}
+.math-text th,
+.math-text td {
+  border: 1px solid var(--color-line);
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+  text-align: left;
+}
+.math-text th {
+  background: var(--color-panel-2);
+}
+.math-text .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+.question-figure {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 0.5rem;
+  max-width: 100%;
+  height: auto;
 }

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useState } from "react";
 import { supabaseBrowser } from "@/lib/supabase/client";
-import { GoogleButton } from "@/components/GoogleButton";
+import { GoogleButton, googleLoginEnabled } from "@/components/GoogleButton";
 import { safeNext } from "@/lib/safeNext";
 
 function LoginForm() {
@@ -49,10 +49,14 @@ function LoginForm() {
         {error && <p className="text-sm text-red-300">{error}</p>}
         <button className="btn btn-primary w-full" disabled={busy}>{busy ? "Signing in..." : "Sign in"}</button>
       </form>
-      <div className="my-5 flex items-center gap-3 text-xs text-muted">
-        <span className="h-px flex-1 bg-line" /> or <span className="h-px flex-1 bg-line" />
-      </div>
-      <GoogleButton next={next} />
+      {googleLoginEnabled && (
+        <>
+          <div className="my-5 flex items-center gap-3 text-xs text-muted">
+            <span className="h-px flex-1 bg-line" /> or <span className="h-px flex-1 bg-line" />
+          </div>
+          <GoogleButton next={next} />
+        </>
+      )}
       <p className="mt-6 text-center text-sm text-muted">
         New here? <Link href={`/signup?next=${encodeURIComponent(next)}`} className="text-accent hover:underline">Create an account</Link>
       </p>

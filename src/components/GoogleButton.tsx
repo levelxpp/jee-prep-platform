@@ -3,6 +3,9 @@
 import { supabaseBrowser } from "@/lib/supabase/client";
 import { useState } from "react";
 
+// Shown only when Google sign-in is configured in Supabase (set NEXT_PUBLIC_ENABLE_GOOGLE_LOGIN=true).
+export const googleLoginEnabled = process.env.NEXT_PUBLIC_ENABLE_GOOGLE_LOGIN === "true";
+
 export function GoogleButton({ next }: { next: string }) {
   const [error, setError] = useState<string | null>(null);
   async function go() {

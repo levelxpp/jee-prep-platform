@@ -171,3 +171,5 @@ html { scroll-behavior: smooth; }
 .legacy-light .math-text strong { color: #000; }
 .legacy-light .math-text th { background: #eaf1fb; }
 .legacy-light .math-text th, .legacy-light .math-text td { border-color: #c9d8ee; }
+.nta-option .math-text p { margin: 0; }
+.nta-option .math-text { line-height: 1.5; }

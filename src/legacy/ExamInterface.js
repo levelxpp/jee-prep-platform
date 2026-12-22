@@ -921,41 +921,33 @@ const QuestionOptions = memo(function QuestionOptions({ question, selectedAnswer
 
   return (
     <MathRenderer>
-      <div className="space-y-3">
-        {multiple && <p className="text-xs text-gray-500">One or more options may be correct. Select all that apply.</p>}
+      <div className="space-y-1">
+        {multiple && <p className="text-xs text-gray-500 mb-1">One or more options may be correct. Select all that apply.</p>}
         {options.map((option) => {
           const checked = multiple ? (selectedAnswer || '').includes(option.option_label) : selectedAnswer === option.option_label;
           return (
             <label
               key={option.id}
-              className={`flex items-start p-4 border-2 rounded-lg cursor-pointer transition-all ${
-                checked
-                  ? 'border-[#5B86C5] bg-[#EAF1FB]'
-                  : 'border-gray-300 hover:border-gray-400 bg-white'
-              }`}
+              className="flex items-start gap-2 px-2 py-1.5 rounded cursor-pointer transition-colors hover:bg-[#F3F7FD] nta-option"
+              style={{ backgroundColor: checked ? '#EAF1FB' : undefined }}
             >
               <input
                 type={multiple ? 'checkbox' : 'radio'}
                 name={`question-${question.id}`}
                 checked={checked}
                 onChange={() => onSelect(option.option_label)}
-                className="mt-1 mr-3 w-4 h-4 cursor-pointer"
+                className="mt-1 w-3.5 h-3.5 shrink-0 cursor-pointer"
               />
-              <div className="flex-1 legacy-light">
-                <span className="font-bold mr-2" style={{ fontSize: '16px' }}>
-                  {option.option_label}.
-                </span>
-                {option.option_text && (
-                  <span style={{ fontSize: '16px', color: '#000000', display: 'inline-block', verticalAlign: 'top' }}>
-                    <MathText text={option.option_text} />
-                  </span>
-                )}
+              <span className="font-semibold shrink-0" style={{ fontSize: '14px' }}>
+                {option.option_label}.
+              </span>
+              <div className="flex-1 min-w-0 legacy-light" style={{ fontSize: '14px', color: '#000000' }}>
+                {option.option_text && <MathText text={option.option_text} />}
                 {option.option_image_url && (
                   <img 
                     src={option.option_image_url} 
                     alt={`Option ${option.option_label}`}
-                    className="mt-2 rounded shadow-sm"
-                    style={{ maxWidth: '300px', maxHeight: '200px', height: 'auto' }}
+                    style={{ maxWidth: '260px', maxHeight: '160px', height: 'auto' }}
                     onError={(e) => e.target.style.display = 'none'}
                   />
                 )}

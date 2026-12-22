@@ -237,8 +237,8 @@ export default function TestSolution({ attemptId, onNavigateToAnalysis }) {
           )}
 
           {!isNumerical ? (
-            <div className="space-y-3">
-              {multiple && <p className="text-xs text-gray-500">One or more options may be correct.</p>}
+            <div className="space-y-1">
+              {multiple && <p className="text-xs text-gray-500 mb-1">One or more options may be correct.</p>}
               {q.options.map((option) => {
                 const picked = q.selectedLabels.includes(option.option_label);
                 const right = !locked && option.is_correct;
@@ -252,29 +252,25 @@ export default function TestSolution({ attemptId, onNavigateToAnalysis }) {
                 return (
                   <label
                     key={option.id}
-                    className="flex items-start p-4 border-2 rounded-lg cursor-default"
-                    style={{ borderColor: border, backgroundColor: bg }}
+                    className="flex items-start gap-2 px-2 py-1.5 rounded cursor-default nta-option"
+                    style={{ border: `1px solid ${tag ? border : 'transparent'}`, backgroundColor: tag ? bg : 'transparent' }}
                   >
                     <input
                       type={multiple ? 'checkbox' : 'radio'}
                       checked={picked}
                       readOnly
                       disabled
-                      className="mt-1 mr-3 w-4 h-4"
+                      className="mt-1 w-3.5 h-3.5 shrink-0"
                     />
-                    <div className="flex-1 legacy-light">
-                      <span className="font-bold mr-2" style={{ fontSize: '16px' }}>{option.option_label}.</span>
-                      {option.option_text && (
-                        <span style={{ fontSize: '16px', color: '#000000', display: 'inline-block', verticalAlign: 'top' }}>
-                          <MathText text={option.option_text} />
-                        </span>
-                      )}
+                    <span className="font-semibold shrink-0" style={{ fontSize: '14px' }}>{option.option_label}.</span>
+                    <div className="flex-1 min-w-0 legacy-light" style={{ fontSize: '14px', color: '#000000' }}>
+                      {option.option_text && <MathText text={option.option_text} />}
                       {option.option_image_url && (
-                        <img src={option.option_image_url} alt={`Option ${option.option_label}`} className="mt-2 rounded shadow-sm" style={{ maxWidth: '300px', maxHeight: '200px', height: 'auto' }} />
+                        <img src={option.option_image_url} alt={`Option ${option.option_label}`} style={{ maxWidth: '260px', maxHeight: '160px', height: 'auto' }} />
                       )}
                     </div>
                     {tag && (
-                      <span className="ml-3 shrink-0 text-xs font-bold" style={{ color: tag.color }}>{tag.text}</span>
+                      <span className="ml-2 shrink-0 font-semibold" style={{ color: tag.color, fontSize: '11px' }}>{tag.text}</span>
                     )}
                   </label>
                 );

@@ -33,7 +33,7 @@ export default function HistoryPage() {
                     <XAxis dataKey="n" stroke="#94a3b8" fontSize={12} />
                     <YAxis stroke="#94a3b8" fontSize={12} unit="%" />
                     <Tooltip contentStyle={{ background: "#0e1528", border: "1px solid #222c47", borderRadius: 8 }} labelFormatter={(_, p) => p?.[0]?.payload?.title ?? ""} />
-                    <Line dataKey="pct" stroke="#f59e0b" strokeWidth={2} dot />
+                    <Line dataKey="pct" stroke="#1D4ED8" strokeWidth={2} dot />
                   </LineChart>
                 </ResponsiveContainer>
               </div>

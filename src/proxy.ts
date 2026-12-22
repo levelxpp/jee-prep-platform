@@ -6,6 +6,7 @@ const PROTECTED = ["/dashboard", "/attempt", "/exam", "/results", "/practice", "
 // Refreshes the Supabase session cookie on every request and sends signed-out visitors of
 // private pages to the sign-in page (/). This is only a convenience: the database enforces access itself.
 export async function proxy(request: NextRequest) {
+  if (process.env.NEXT_PUBLIC_DEMO === "1") return NextResponse.next({ request });
   let response = NextResponse.next({ request });
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,

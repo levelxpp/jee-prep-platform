@@ -407,7 +407,7 @@ export default function AuthPage() {
     <div style={{ 
       height: '100vh',
       width: '100vw',
-      backgroundColor: '#060818',
+      backgroundColor: '#FFFFFF',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
@@ -435,7 +435,7 @@ export default function AuthPage() {
           <h1 style={{
             fontSize: '2.75rem',
             fontWeight: '800',
-            background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+            background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text',
@@ -446,7 +446,7 @@ export default function AuthPage() {
             JEEGPT
           </h1>
           <p style={{ 
-            color: '#9CA3AF', 
+            color: '#64748B', 
             fontSize: '0.875rem',
             fontWeight: '500',
             letterSpacing: '0.02em'
@@ -457,12 +457,12 @@ export default function AuthPage() {
 
         {/* Tab Switcher */}
         <div style={{
-          background: 'rgba(17, 24, 39, 0.6)',
+          background: '#FFFFFF',
           backdropFilter: 'blur(20px)',
           borderRadius: '1rem',
           padding: '0.375rem',
           marginBottom: '1.5rem',
-          border: '1px solid rgba(55, 65, 81, 0.6)',
+          border: '1px solid #E2E8F0',
           display: 'grid',
           gridTemplateColumns: '1fr 1fr',
           gap: '0.25rem',
@@ -478,9 +478,9 @@ export default function AuthPage() {
               transition: 'all 0.3s',
               border: 'none',
               cursor: 'pointer',
-              background: !isLogin ? 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)' : 'transparent',
+              background: !isLogin ? 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)' : 'transparent',
               color: !isLogin ? 'white' : '#9CA3AF',
-              boxShadow: !isLogin ? '0 10px 20px -5px rgba(245, 158, 11, 0.4)' : 'none',
+              boxShadow: !isLogin ? '0 10px 20px -5px rgba(29, 78, 216, 0.4)' : 'none',
               fontFamily: "'Inter', sans-serif"
             }}
           >
@@ -496,9 +496,9 @@ export default function AuthPage() {
               transition: 'all 0.3s',
               border: 'none',
               cursor: 'pointer',
-              background: isLogin ? 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)' : 'transparent',
+              background: isLogin ? 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)' : 'transparent',
               color: isLogin ? 'white' : '#9CA3AF',
-              boxShadow: isLogin ? '0 10px 20px -5px rgba(245, 158, 11, 0.4)' : 'none',
+              boxShadow: isLogin ? '0 10px 20px -5px rgba(29, 78, 216, 0.4)' : 'none',
               fontFamily: "'Inter', sans-serif"
             }}
           >
@@ -512,16 +512,16 @@ export default function AuthPage() {
           overflowX: 'hidden',
           maxHeight: 'calc(90vh - 180px)',
           scrollbarWidth: 'thin',
-          scrollbarColor: '#F59E0B #1F2937'
+          scrollbarColor: '#1D4ED8 #1F2937'
         }}>
           {/* Registration Form */}
           {!isLogin && (
             <div style={{
-              background: 'rgba(17, 24, 39, 0.6)',
+              background: '#FFFFFF',
               backdropFilter: 'blur(20px)',
               borderRadius: '1.5rem',
               padding: '2rem',
-              border: '1px solid rgba(55, 65, 81, 0.6)',
+              border: '1px solid #E2E8F0',
               boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.6)'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1.5rem' }}>
@@ -529,19 +529,19 @@ export default function AuthPage() {
                   width: '2.5rem',
                   height: '2.5rem',
                   borderRadius: '50%',
-                  background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                  background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   fontSize: '1.25rem',
-                  boxShadow: '0 8px 16px -4px rgba(245, 158, 11, 0.4)'
+                  boxShadow: '0 8px 16px -4px rgba(29, 78, 216, 0.4)'
                 }}>
                   ✨
                 </div>
                 <h2 style={{ 
                   fontSize: '1.5rem', 
                   fontWeight: '700', 
-                  color: 'white', 
+                  color: '#0F172A', 
                   margin: 0,
                   letterSpacing: '-0.01em',
                   fontFamily: "'Inter', sans-serif"
@@ -553,7 +553,7 @@ export default function AuthPage() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 {/* Username */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Username
                   </label>
                   <input
@@ -565,21 +565,21 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '0.75rem 1rem',
-                      background: 'rgba(31, 41, 55, 0.6)',
-                      border: '1px solid rgba(75, 85, 99, 0.6)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E2E8F0',
                       borderRadius: '0.75rem',
-                      color: 'white',
+                      color: '#0F172A',
                       fontSize: '0.875rem',
                       outline: 'none',
                       transition: 'all 0.2s',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onFocus={(e) => {
-                      e.target.style.borderColor = '#F59E0B';
-                      e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                      e.target.style.borderColor = '#1D4ED8';
+                      e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                     }}
                     onBlur={(e) => {
-                      e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                      e.target.style.borderColor = '#E2E8F0';
                       e.target.style.boxShadow = 'none';
                     }}
                   />
@@ -588,7 +588,7 @@ export default function AuthPage() {
 
                 {/* Full Name */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Full Name
                   </label>
                   <input
@@ -600,20 +600,20 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '0.75rem 1rem',
-                      background: 'rgba(31, 41, 55, 0.6)',
-                      border: '1px solid rgba(75, 85, 99, 0.6)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E2E8F0',
                       borderRadius: '0.75rem',
-                      color: 'white',
+                      color: '#0F172A',
                       fontSize: '0.875rem',
                       outline: 'none',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onFocus={(e) => {
-                      e.target.style.borderColor = '#F59E0B';
-                      e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                      e.target.style.borderColor = '#1D4ED8';
+                      e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                     }}
                     onBlur={(e) => {
-                      e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                      e.target.style.borderColor = '#E2E8F0';
                       e.target.style.boxShadow = 'none';
                     }}
                   />
@@ -622,7 +622,7 @@ export default function AuthPage() {
 
                 {/* Exam Selection */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Preparing For
                   </label>
                   <select
@@ -632,21 +632,21 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '0.75rem 1rem',
-                      background: 'rgba(31, 41, 55, 0.6)',
-                      border: '1px solid rgba(75, 85, 99, 0.6)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E2E8F0',
                       borderRadius: '0.75rem',
-                      color: 'white',
+                      color: '#0F172A',
                       fontSize: '0.875rem',
                       outline: 'none',
                       cursor: 'pointer',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onFocus={(e) => {
-                      e.target.style.borderColor = '#F59E0B';
-                      e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                      e.target.style.borderColor = '#1D4ED8';
+                      e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                     }}
                     onBlur={(e) => {
-                      e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                      e.target.style.borderColor = '#E2E8F0';
                       e.target.style.boxShadow = 'none';
                     }}
                   >
@@ -662,7 +662,7 @@ export default function AuthPage() {
 
                 {/* Email with OTP */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Email
                   </label>
                   <div style={{ display: 'flex', gap: '0.5rem' }}>
@@ -676,21 +676,21 @@ export default function AuthPage() {
                       style={{
                         flex: 1,
                         padding: '0.75rem 1rem',
-                        background: 'rgba(31, 41, 55, 0.6)',
-                        border: '1px solid rgba(75, 85, 99, 0.6)',
+                        background: '#FFFFFF',
+                        border: '1px solid #E2E8F0',
                         borderRadius: '0.75rem',
-                        color: 'white',
+                        color: '#0F172A',
                         fontSize: '0.875rem',
                         outline: 'none',
                         opacity: emailOtpSent ? 0.6 : 1,
                         fontFamily: "'Inter', sans-serif"
                       }}
                       onFocus={(e) => {
-                        e.target.style.borderColor = '#F59E0B';
-                        e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                        e.target.style.borderColor = '#1D4ED8';
+                        e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                       }}
                       onBlur={(e) => {
-                        e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                        e.target.style.borderColor = '#E2E8F0';
                         e.target.style.boxShadow = 'none';
                       }}
                     />
@@ -699,7 +699,7 @@ export default function AuthPage() {
                       disabled={emailOtpSent}
                       style={{
                         padding: '0.75rem 1.25rem',
-                        background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                        background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                         color: 'white',
                         fontSize: '0.875rem',
                         fontWeight: '600',
@@ -708,7 +708,7 @@ export default function AuthPage() {
                         cursor: emailOtpSent ? 'not-allowed' : 'pointer',
                         whiteSpace: 'nowrap',
                         opacity: emailOtpSent ? 0.6 : 1,
-                        boxShadow: '0 4px 12px -2px rgba(245, 158, 11, 0.4)',
+                        boxShadow: '0 4px 12px -2px rgba(29, 78, 216, 0.4)',
                         fontFamily: "'Inter', sans-serif"
                       }}
                     >
@@ -730,21 +730,21 @@ export default function AuthPage() {
                         style={{
                           width: '100%',
                           padding: '0.75rem 1rem',
-                          background: 'rgba(31, 41, 55, 0.6)',
-                          border: '1px solid rgba(75, 85, 99, 0.6)',
+                          background: '#FFFFFF',
+                          border: '1px solid #E2E8F0',
                           borderRadius: '0.75rem',
-                          color: 'white',
+                          color: '#0F172A',
                           fontSize: '0.875rem',
                           outline: 'none',
                           marginTop: '0.5rem',
                           fontFamily: "'Inter', sans-serif"
                         }}
                         onFocus={(e) => {
-                          e.target.style.borderColor = '#F59E0B';
-                          e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                          e.target.style.borderColor = '#1D4ED8';
+                          e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                         }}
                         onBlur={(e) => {
-                          e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                          e.target.style.borderColor = '#E2E8F0';
                           e.target.style.boxShadow = 'none';
                         }}
                       />
@@ -777,10 +777,10 @@ export default function AuthPage() {
                           style={{
                             width: '100%',
                             padding: '0.75rem',
-                            background: 'rgba(245, 158, 11, 0.2)',
-                            border: '1px solid #F59E0B',
+                            background: 'rgba(29, 78, 216, 0.2)',
+                            border: '1px solid #1D4ED8',
                             borderRadius: '0.75rem',
-                            color: '#F59E0B',
+                            color: '#1D4ED8',
                             fontSize: '0.875rem',
                             fontWeight: '600',
                             cursor: 'pointer',
@@ -789,10 +789,10 @@ export default function AuthPage() {
                             fontFamily: "'Inter', sans-serif"
                           }}
                           onMouseEnter={(e) => {
-                            e.target.style.background = 'rgba(245, 158, 11, 0.3)';
+                            e.target.style.background = 'rgba(29, 78, 216, 0.3)';
                           }}
                           onMouseLeave={(e) => {
-                            e.target.style.background = 'rgba(245, 158, 11, 0.2)';
+                            e.target.style.background = 'rgba(29, 78, 216, 0.2)';
                           }}
                         >
                           🔄 Resend OTP
@@ -806,7 +806,7 @@ export default function AuthPage() {
 
                 {/* Phone with OTP */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Phone (Optional)
                   </label>
                   <input
@@ -818,20 +818,20 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '0.75rem 1rem',
-                      background: 'rgba(31, 41, 55, 0.6)',
-                      border: '1px solid rgba(75, 85, 99, 0.6)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E2E8F0',
                       borderRadius: '0.75rem',
-                      color: 'white',
+                      color: '#0F172A',
                       fontSize: '0.875rem',
                       outline: 'none',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onFocus={(e) => {
-                      e.target.style.borderColor = '#F59E0B';
-                      e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                      e.target.style.borderColor = '#1D4ED8';
+                      e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                     }}
                     onBlur={(e) => {
-                      e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                      e.target.style.borderColor = '#E2E8F0';
                       e.target.style.boxShadow = 'none';
                     }}
                   />
@@ -840,7 +840,7 @@ export default function AuthPage() {
 
                 {/* Password */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Password
                   </label>
                   <input
@@ -852,20 +852,20 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '0.75rem 1rem',
-                      background: 'rgba(31, 41, 55, 0.6)',
-                      border: '1px solid rgba(75, 85, 99, 0.6)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E2E8F0',
                       borderRadius: '0.75rem',
-                      color: 'white',
+                      color: '#0F172A',
                       fontSize: '0.875rem',
                       outline: 'none',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onFocus={(e) => {
-                      e.target.style.borderColor = '#F59E0B';
-                      e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                      e.target.style.borderColor = '#1D4ED8';
+                      e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                     }}
                     onBlur={(e) => {
-                      e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                      e.target.style.borderColor = '#E2E8F0';
                       e.target.style.boxShadow = 'none';
                     }}
                   />
@@ -874,7 +874,7 @@ export default function AuthPage() {
 
                 {/* Confirm Password */}
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                  <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                     Confirm Password
                   </label>
                   <input
@@ -886,20 +886,20 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '0.75rem 1rem',
-                      background: 'rgba(31, 41, 55, 0.6)',
-                      border: '1px solid rgba(75, 85, 99, 0.6)',
+                      background: '#FFFFFF',
+                      border: '1px solid #E2E8F0',
                       borderRadius: '0.75rem',
-                      color: 'white',
+                      color: '#0F172A',
                       fontSize: '0.875rem',
                       outline: 'none',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onFocus={(e) => {
-                      e.target.style.borderColor = '#F59E0B';
-                      e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                      e.target.style.borderColor = '#1D4ED8';
+                      e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                     }}
                     onBlur={(e) => {
-                      e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                      e.target.style.borderColor = '#E2E8F0';
                       e.target.style.boxShadow = 'none';
                     }}
                   />
@@ -912,7 +912,7 @@ export default function AuthPage() {
                   style={{
                     width: '100%',
                     padding: '1rem',
-                    background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                    background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                     color: 'white',
                     fontWeight: '700',
                     fontSize: '1rem',
@@ -920,17 +920,17 @@ export default function AuthPage() {
                     border: 'none',
                     cursor: 'pointer',
                     marginTop: '1rem',
-                    boxShadow: '0 10px 20px -5px rgba(245, 158, 11, 0.4)',
+                    boxShadow: '0 10px 20px -5px rgba(29, 78, 216, 0.4)',
                     transition: 'all 0.3s',
                     fontFamily: "'Inter', sans-serif"
                   }}
                   onMouseEnter={(e) => {
                     e.target.style.transform = 'translateY(-2px)';
-                    e.target.style.boxShadow = '0 20px 30px -8px rgba(245, 158, 11, 0.5)';
+                    e.target.style.boxShadow = '0 20px 30px -8px rgba(29, 78, 216, 0.5)';
                   }}
                   onMouseLeave={(e) => {
                     e.target.style.transform = 'translateY(0)';
-                    e.target.style.boxShadow = '0 10px 20px -5px rgba(245, 158, 11, 0.4)';
+                    e.target.style.boxShadow = '0 10px 20px -5px rgba(29, 78, 216, 0.4)';
                   }}
                 >
                   Create Account
@@ -942,11 +942,11 @@ export default function AuthPage() {
           {/* Login Form */}
           {isLogin && (
             <div style={{
-              background: 'rgba(17, 24, 39, 0.6)',
+              background: '#FFFFFF',
               backdropFilter: 'blur(20px)',
               borderRadius: '1.5rem',
               padding: '2rem',
-              border: '1px solid rgba(55, 65, 81, 0.6)',
+              border: '1px solid #E2E8F0',
               boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.6)'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1.5rem' }}>
@@ -954,19 +954,19 @@ export default function AuthPage() {
                   width: '2.5rem',
                   height: '2.5rem',
                   borderRadius: '50%',
-                  background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                  background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   fontSize: '1.25rem',
-                  boxShadow: '0 8px 16px -4px rgba(245, 158, 11, 0.4)'
+                  boxShadow: '0 8px 16px -4px rgba(29, 78, 216, 0.4)'
                 }}>
                   👋
                 </div>
                 <h2 style={{ 
                   fontSize: '1.5rem', 
                   fontWeight: '700', 
-                  color: 'white', 
+                  color: '#0F172A', 
                   margin: 0,
                   letterSpacing: '-0.01em',
                   fontFamily: "'Inter', sans-serif"
@@ -978,7 +978,7 @@ export default function AuthPage() {
               {!showForgotPassword ? (
                 <>
                   <div style={{
-                    background: 'rgba(31, 41, 55, 0.3)',
+                    background: '#FFFFFF',
                     borderRadius: '0.75rem',
                     padding: '0.25rem',
                     marginBottom: '1.5rem',
@@ -996,9 +996,9 @@ export default function AuthPage() {
                         transition: 'all 0.2s',
                         border: 'none',
                         cursor: 'pointer',
-                        background: loginMethod === 'username' ? 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)' : 'transparent',
+                        background: loginMethod === 'username' ? 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)' : 'transparent',
                         color: loginMethod === 'username' ? 'white' : '#9CA3AF',
-                        boxShadow: loginMethod === 'username' ? '0 4px 12px -2px rgba(245, 158, 11, 0.4)' : 'none',
+                        boxShadow: loginMethod === 'username' ? '0 4px 12px -2px rgba(29, 78, 216, 0.4)' : 'none',
                         fontFamily: "'Inter', sans-serif"
                       }}
                     >
@@ -1014,9 +1014,9 @@ export default function AuthPage() {
                         transition: 'all 0.2s',
                         border: 'none',
                         cursor: 'pointer',
-                        background: loginMethod === 'otp' ? 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)' : 'transparent',
+                        background: loginMethod === 'otp' ? 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)' : 'transparent',
                         color: loginMethod === 'otp' ? 'white' : '#9CA3AF',
-                        boxShadow: loginMethod === 'otp' ? '0 4px 12px -2px rgba(245, 158, 11, 0.4)' : 'none',
+                        boxShadow: loginMethod === 'otp' ? '0 4px 12px -2px rgba(29, 78, 216, 0.4)' : 'none',
                         fontFamily: "'Inter', sans-serif"
                       }}
                     >
@@ -1028,7 +1028,7 @@ export default function AuthPage() {
                     {loginMethod === 'username' ? (
                       <>
                         <div>
-                          <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                          <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                             Username
                           </label>
                           <input
@@ -1040,26 +1040,26 @@ export default function AuthPage() {
                             style={{
                               width: '100%',
                               padding: '0.75rem 1rem',
-                              background: 'rgba(31, 41, 55, 0.6)',
-                              border: '1px solid rgba(75, 85, 99, 0.6)',
+                              background: '#FFFFFF',
+                              border: '1px solid #E2E8F0',
                               borderRadius: '0.75rem',
-                              color: 'white',
+                              color: '#0F172A',
                               fontSize: '0.875rem',
                               outline: 'none',
                               fontFamily: "'Inter', sans-serif"
                             }}
                             onFocus={(e) => {
-                              e.target.style.borderColor = '#F59E0B';
-                              e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                              e.target.style.borderColor = '#1D4ED8';
+                              e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                             }}
                             onBlur={(e) => {
-                              e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                              e.target.style.borderColor = '#E2E8F0';
                               e.target.style.boxShadow = 'none';
                             }}
                           />
                         </div>
                         <div>
-                          <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                          <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                             Password
                           </label>
                           <input
@@ -1071,20 +1071,20 @@ export default function AuthPage() {
                             style={{
                               width: '100%',
                               padding: '0.75rem 1rem',
-                              background: 'rgba(31, 41, 55, 0.6)',
-                              border: '1px solid rgba(75, 85, 99, 0.6)',
+                              background: '#FFFFFF',
+                              border: '1px solid #E2E8F0',
                               borderRadius: '0.75rem',
-                              color: 'white',
+                              color: '#0F172A',
                               fontSize: '0.875rem',
                               outline: 'none',
                               fontFamily: "'Inter', sans-serif"
                             }}
                             onFocus={(e) => {
-                              e.target.style.borderColor = '#F59E0B';
-                              e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                              e.target.style.borderColor = '#1D4ED8';
+                              e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                             }}
                             onBlur={(e) => {
-                              e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                              e.target.style.borderColor = '#E2E8F0';
                               e.target.style.boxShadow = 'none';
                             }}
                           />
@@ -1093,7 +1093,7 @@ export default function AuthPage() {
                     ) : (
                       <>
                         <div>
-                          <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                          <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                             Email or Phone
                           </label>
                           <div style={{ display: 'flex', gap: '0.5rem' }}>
@@ -1107,21 +1107,21 @@ export default function AuthPage() {
                               style={{
                                 flex: 1,
                                 padding: '0.75rem 1rem',
-                                background: 'rgba(31, 41, 55, 0.6)',
-                                border: '1px solid rgba(75, 85, 99, 0.6)',
+                                background: '#FFFFFF',
+                                border: '1px solid #E2E8F0',
                                 borderRadius: '0.75rem',
-                                color: 'white',
+                                color: '#0F172A',
                                 fontSize: '0.875rem',
                                 outline: 'none',
                                 opacity: loginOtpSent ? 0.6 : 1,
                                 fontFamily: "'Inter', sans-serif"
                               }}
                               onFocus={(e) => {
-                                e.target.style.borderColor = '#F59E0B';
-                                e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                                e.target.style.borderColor = '#1D4ED8';
+                                e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                               }}
                               onBlur={(e) => {
-                                e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                                e.target.style.borderColor = '#E2E8F0';
                                 e.target.style.boxShadow = 'none';
                               }}
                             />
@@ -1130,7 +1130,7 @@ export default function AuthPage() {
                               disabled={loginOtpSent}
                               style={{
                                 padding: '0.75rem 1.25rem',
-                                background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                                background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                                 color: 'white',
                                 fontSize: '0.875rem',
                                 fontWeight: '600',
@@ -1139,7 +1139,7 @@ export default function AuthPage() {
                                 cursor: loginOtpSent ? 'not-allowed' : 'pointer',
                                 whiteSpace: 'nowrap',
                                 opacity: loginOtpSent ? 0.6 : 1,
-                                boxShadow: '0 4px 12px -2px rgba(245, 158, 11, 0.4)',
+                                boxShadow: '0 4px 12px -2px rgba(29, 78, 216, 0.4)',
                                 fontFamily: "'Inter', sans-serif"
                               }}
                             >
@@ -1149,7 +1149,7 @@ export default function AuthPage() {
                         </div>
                         {loginOtpSent && (
                           <div>
-                            <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                            <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                               Enter OTP
                             </label>
                             <input
@@ -1162,20 +1162,20 @@ export default function AuthPage() {
                               style={{
                                 width: '100%',
                                 padding: '0.75rem 1rem',
-                                background: 'rgba(31, 41, 55, 0.6)',
-                                border: '1px solid rgba(75, 85, 99, 0.6)',
+                                background: '#FFFFFF',
+                                border: '1px solid #E2E8F0',
                                 borderRadius: '0.75rem',
-                                color: 'white',
+                                color: '#0F172A',
                                 fontSize: '0.875rem',
                                 outline: 'none',
                                 fontFamily: "'Inter', sans-serif"
                               }}
                               onFocus={(e) => {
-                                e.target.style.borderColor = '#F59E0B';
-                                e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                                e.target.style.borderColor = '#1D4ED8';
+                                e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                               }}
                               onBlur={(e) => {
-                                e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                                e.target.style.borderColor = '#E2E8F0';
                                 e.target.style.boxShadow = 'none';
                               }}
                             />
@@ -1189,7 +1189,7 @@ export default function AuthPage() {
                       style={{
                         width: '100%',
                         padding: '1rem',
-                        background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                        background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                         color: 'white',
                         fontWeight: '700',
                         fontSize: '1rem',
@@ -1197,17 +1197,17 @@ export default function AuthPage() {
                         border: 'none',
                         cursor: 'pointer',
                         marginTop: '1rem',
-                        boxShadow: '0 10px 20px -5px rgba(245, 158, 11, 0.4)',
+                        boxShadow: '0 10px 20px -5px rgba(29, 78, 216, 0.4)',
                         transition: 'all 0.3s',
                         fontFamily: "'Inter', sans-serif"
                       }}
                       onMouseEnter={(e) => {
                         e.target.style.transform = 'translateY(-2px)';
-                        e.target.style.boxShadow = '0 20px 30px -8px rgba(245, 158, 11, 0.5)';
+                        e.target.style.boxShadow = '0 20px 30px -8px rgba(29, 78, 216, 0.5)';
                       }}
                       onMouseLeave={(e) => {
                         e.target.style.transform = 'translateY(0)';
-                        e.target.style.boxShadow = '0 10px 20px -5px rgba(245, 158, 11, 0.4)';
+                        e.target.style.boxShadow = '0 10px 20px -5px rgba(29, 78, 216, 0.4)';
                       }}
                     >
                       Login
@@ -1219,7 +1219,7 @@ export default function AuthPage() {
                         width: '100%',
                         fontSize: '0.875rem',
                         fontWeight: '600',
-                        color: '#F59E0B',
+                        color: '#1D4ED8',
                         background: 'none',
                         border: 'none',
                         cursor: 'pointer',
@@ -1227,8 +1227,8 @@ export default function AuthPage() {
                         transition: 'color 0.2s',
                         fontFamily: "'Inter', sans-serif"
                       }}
-                      onMouseEnter={(e) => e.target.style.color = '#FBBF24'}
-                      onMouseLeave={(e) => e.target.style.color = '#F59E0B'}
+                      onMouseEnter={(e) => e.target.style.color = '#3B82F6'}
+                      onMouseLeave={(e) => e.target.style.color = '#1D4ED8'}
                     >
                       Forgot Password?
                     </button>
@@ -1237,7 +1237,7 @@ export default function AuthPage() {
               ) : (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                   <div>
-                    <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                    <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                       Email Address
                     </label>
                     <input
@@ -1248,20 +1248,20 @@ export default function AuthPage() {
                       style={{
                         width: '100%',
                         padding: '0.75rem 1rem',
-                        background: 'rgba(31, 41, 55, 0.6)',
-                        border: '1px solid rgba(75, 85, 99, 0.6)',
+                        background: '#FFFFFF',
+                        border: '1px solid #E2E8F0',
                         borderRadius: '0.75rem',
-                        color: 'white',
+                        color: '#0F172A',
                         fontSize: '0.875rem',
                         outline: 'none',
                         fontFamily: "'Inter', sans-serif"
                       }}
                       onFocus={(e) => {
-                        e.target.style.borderColor = '#F59E0B';
-                        e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                        e.target.style.borderColor = '#1D4ED8';
+                        e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                       }}
                       onBlur={(e) => {
-                        e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                        e.target.style.borderColor = '#E2E8F0';
                         e.target.style.boxShadow = 'none';
                       }}
                     />
@@ -1271,24 +1271,24 @@ export default function AuthPage() {
                     style={{
                       width: '100%',
                       padding: '1rem',
-                      background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                      background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                       color: 'white',
                       fontWeight: '700',
                       fontSize: '1rem',
                       borderRadius: '0.75rem',
                       border: 'none',
                       cursor: 'pointer',
-                      boxShadow: '0 10px 20px -5px rgba(245, 158, 11, 0.4)',
+                      boxShadow: '0 10px 20px -5px rgba(29, 78, 216, 0.4)',
                       transition: 'all 0.3s',
                       fontFamily: "'Inter', sans-serif"
                     }}
                     onMouseEnter={(e) => {
                       e.target.style.transform = 'translateY(-2px)';
-                      e.target.style.boxShadow = '0 20px 30px -8px rgba(245, 158, 11, 0.5)';
+                      e.target.style.boxShadow = '0 20px 30px -8px rgba(29, 78, 216, 0.5)';
                     }}
                     onMouseLeave={(e) => {
                       e.target.style.transform = 'translateY(0)';
-                      e.target.style.boxShadow = '0 10px 20px -5px rgba(245, 158, 11, 0.4)';
+                      e.target.style.boxShadow = '0 10px 20px -5px rgba(29, 78, 216, 0.4)';
                     }}
                   >
                     Send Reset Link
@@ -1299,7 +1299,7 @@ export default function AuthPage() {
                       width: '100%',
                       fontSize: '0.875rem',
                       fontWeight: '600',
-                      color: '#9CA3AF',
+                      color: '#64748B',
                       background: 'none',
                       border: 'none',
                       cursor: 'pointer',
@@ -1336,15 +1336,15 @@ export default function AuthPage() {
           width: 6px;
         }
         div::-webkit-scrollbar-track {
-          background: rgba(31, 41, 55, 0.3);
+          background: #FFFFFF;
           border-radius: 10px;
         }
         div::-webkit-scrollbar-thumb {
-          background: linear-gradient(135deg, #F59E0B 0%, #F97316 100%);
+          background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
           border-radius: 10px;
         }
         div::-webkit-scrollbar-thumb:hover {
-          background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%);
+          background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%);
         }
       `}</style>
     </div>

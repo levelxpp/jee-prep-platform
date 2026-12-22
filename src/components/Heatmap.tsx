@@ -12,7 +12,7 @@ export function Heatmap({ data }: { data: Record<string, number> }) {
   }
   const pad = new Date(days[0].date).getDay();
   const cells = [...Array(pad).fill(null), ...days];
-  const color = (n: number) => (n === 0 ? "#141d35" : n < 5 ? "#78350f" : n < 15 ? "#b45309" : n < 30 ? "#d97706" : "#f59e0b");
+  const color = (n: number) => (n === 0 ? "#E2E8F0" : n < 5 ? "#BFDBFE" : n < 15 ? "#60A5FA" : n < 30 ? "#2563EB" : "#1E3A8A");
   return (
     <div className="overflow-x-auto">
       <div className="grid w-max grid-flow-col grid-rows-7 gap-1">

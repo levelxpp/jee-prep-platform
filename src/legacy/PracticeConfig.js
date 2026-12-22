@@ -7,7 +7,7 @@ import { ArrowLeft, Target, Zap, BookOpen, Brain, ChevronRight, PlayCircle, File
 
 export default function PracticeConfig({ stats, onBack, onStart, currentUserId }) {
   const router = useRouter();
-  const THEME_PRIMARY = "#F59E0B";
+  const THEME_PRIMARY = "#1D4ED8";
   
   // Basic Configuration
   const [testName, setTestName] = useState('');
@@ -420,9 +420,9 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
           appearance: none;
           width: 16px;
           height: 16px;
-          border: 2px solid #64748b;
+          border: 2px solid #93C5FD;
           border-radius: 4px;
-          background-color: #1e293b;
+          background-color: #FFFFFF;
           cursor: pointer;
           position: relative;
           flex-shrink: 0;
@@ -454,27 +454,27 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
         }
         
         .custom-scrollbar::-webkit-scrollbar-track {
-          background: #1e293b;
+          background: #EFF6FF;
           border-radius: 10px;
         }
         
         .custom-scrollbar::-webkit-scrollbar-thumb {
-          background: #64748b;
+          background: #BFDBFE;
           border-radius: 10px;
         }
         
         .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-          background: #94a3b8;
+          background: #93C5FD;
         }
 
         .glass-border {
-          border: 1.5px solid rgba(255, 255, 255, 0.15);
+          border: 1.5px solid #E2E8F0;
           transition: all 0.3s ease;
         }
 
         .glass-border:hover {
-          border-color: rgba(255, 255, 255, 0.25);
-          box-shadow: 0 0 20px rgba(245, 158, 11, 0.15);
+          border-color: #E2E8F0;
+          box-shadow: 0 0 20px rgba(29, 78, 216, 0.15);
         }
 
         .yellow-border {
@@ -488,24 +488,24 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
         }
 
         .yellow-border-thin {
-          border: 1px solid rgba(245, 158, 11, 0.3);
+          border: 1px solid rgba(29, 78, 216, 0.3);
           transition: all 0.3s ease;
         }
 
         .yellow-border-thin:hover {
-          border-color: rgba(245, 158, 11, 0.5);
+          border-color: rgba(29, 78, 216, 0.5);
           box-shadow: 0 0 15px ${THEME_PRIMARY}40;
         }
       `}</style>
 
-      <div className="min-h-screen bg-[#0E172A] text-slate-100 p-8 overflow-hidden fixed inset-0">
+      <div className="min-h-screen bg-[#F8FAFC] text-slate-800 p-8 overflow-hidden fixed inset-0">
         <div className="max-w-7xl mx-auto h-full overflow-y-auto custom-scrollbar">
         <button 
   onClick={() => {
     console.log('🔙 Navigating to /dashboard/ai-prep');
     router.push('/dashboard/ai-prep');
   }}
-  className="flex items-center gap-2 text-slate-500 hover:text-white mb-8 font-bold text-xs tracking-widest uppercase transition-colors group"
+  className="flex items-center gap-2 text-slate-500 hover:text-blue-700 mb-8 font-bold text-xs tracking-widest uppercase transition-colors group"
 >
   <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform"/> 
   BACK TO COMMAND CENTER
@@ -516,7 +516,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
               <h1 className="text-5xl font-black mb-3 tracking-tighter">
                 Custom <span style={{ color: THEME_PRIMARY }}>Drill</span>
               </h1>
-              <p className="text-slate-400 font-medium max-w-lg">
+              <p className="text-slate-500 font-medium max-w-lg">
                 Build your perfect practice test - {maxQuestions || 'Loading...'} questions available
               </p>
             </div>
@@ -532,9 +532,9 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                   value={testNumber}
                   readOnly
                   disabled
-                  className="w-full bg-slate-900/50 glass-border rounded-xl px-3 py-2 text-center text-lg font-bold cursor-not-allowed opacity-60"
+                  className="w-full bg-white glass-border rounded-xl px-3 py-2 text-center text-lg font-bold cursor-not-allowed opacity-60"
                 />
-                <p className="text-[9px] text-slate-600 text-center mt-2">Auto-assigned</p>
+                <p className="text-[9px] text-slate-400 text-center mt-2">Auto-assigned</p>
               </div>
 
               <div>
@@ -546,9 +546,9 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                   value={testName}
                   onChange={(e) => setTestName(e.target.value)}
                   placeholder={`Practice Test ${testNumber}`}
-                  className="w-full bg-slate-900/50 glass-border rounded-xl px-3 py-2 text-sm focus:outline-none transition-all"
+                  className="w-full bg-white glass-border rounded-xl px-3 py-2 text-sm focus:outline-none transition-all"
                 />
-                <p className="text-[9px] text-slate-600 invisible mt-2">Placeholder</p>
+                <p className="text-[9px] text-slate-400 invisible mt-2">Placeholder</p>
               </div>
             </div>
 
@@ -575,7 +575,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                       alert(`Maximum ${maxQuestions} questions available!`);
                     }
                   }}
-                  className="w-full bg-slate-900/50 glass-border rounded-lg px-3 py-2 text-center text-lg font-bold focus:outline-none"
+                  className="w-full bg-white glass-border rounded-lg px-3 py-2 text-center text-lg font-bold focus:outline-none"
                 />
               </div>
 
@@ -592,9 +592,9 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                       setDuration(60);
                     }
                   }}
-                  className="w-full bg-slate-900/50 glass-border rounded-lg px-3 py-2 text-center text-lg font-bold focus:outline-none"
+                  className="w-full bg-white glass-border rounded-lg px-3 py-2 text-center text-lg font-bold focus:outline-none"
                 />
-                <p className="text-[9px] text-slate-600 text-center mt-2">0 = No Timer</p>
+                <p className="text-[9px] text-slate-400 text-center mt-2">0 = No Timer</p>
               </div>
 
               <div>
@@ -604,14 +604,14 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 <select
                   value={questionType}
                   onChange={(e) => setQuestionType(e.target.value)}
-                  className="w-full bg-slate-900/50 glass-border rounded-lg px-3 py-2 text-xs font-bold focus:outline-none"
+                  className="w-full bg-white glass-border rounded-lg px-3 py-2 text-xs font-bold focus:outline-none"
                 >
                   <option value="mixed">Mixed</option>
                   <option value="mcq">MCQ</option>
                   <option value="multiple_correct">Multiple</option>
                   <option value="numerical">Numerical</option>
                 </select>
-                <p className="text-[9px] text-slate-600 invisible text-center mt-2">Placeholder</p>
+                <p className="text-[9px] text-slate-400 invisible text-center mt-2">Placeholder</p>
               </div>
 
               <div>
@@ -621,7 +621,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 <select
                   value={difficulty}
                   onChange={(e) => setDifficulty(e.target.value)}
-                  className="w-full bg-slate-900/50 glass-border rounded-lg px-3 py-2 text-xs font-bold focus:outline-none"
+                  className="w-full bg-white glass-border rounded-lg px-3 py-2 text-xs font-bold focus:outline-none"
                 >
                   <option value="mixed">Mixed</option>
                   <option value="easy">Easy</option>
@@ -629,16 +629,16 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                   <option value="hard">Hard</option>
                   <option value="very_hard">Very Hard</option>
                 </select>
-                <p className="text-[9px] text-slate-600 invisible text-center mt-2">Placeholder</p>
+                <p className="text-[9px] text-slate-400 invisible text-center mt-2">Placeholder</p>
               </div>
             </div>
 
             {/* Subject, Chapter, Topic - Line 3 */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-              <div className="bg-slate-900/50 glass-border rounded-lg overflow-hidden">
+              <div className="bg-white glass-border rounded-lg overflow-hidden">
                 <button
                   onClick={() => setSubjectsOpen(!subjectsOpen)}
-                  className="w-full p-3 flex items-center justify-between hover:bg-white/5 transition-colors"
+                  className="w-full p-3 flex items-center justify-between hover:bg-slate-100 transition-colors"
                 >
                   <div className="flex items-center gap-2">
                     <BookOpen size={14} style={{ color: THEME_PRIMARY }} />
@@ -650,18 +650,18 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 {subjectsOpen && (
                   <div className="p-3 pt-0 space-y-2">
                     <div className="relative">
-                      <Search className="absolute left-2 top-2 text-slate-600" size={14} />
+                      <Search className="absolute left-2 top-2 text-slate-400" size={14} />
                       <input
                         type="text"
                         placeholder="Search subjects..."
                         value={subjectSearch}
                         onChange={(e) => setSubjectSearch(e.target.value)}
-                        className="w-full bg-slate-900 glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
+                        className="w-full bg-white glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
                       />
                     </div>
 
                     <div className="space-y-1 max-h-40 overflow-y-auto custom-scrollbar">
-                      <label className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                      <label className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                         <input
                           type="checkbox"
                           checked={selectedSubjects.includes('all')}
@@ -671,7 +671,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         <span className="text-xs font-bold" style={{ color: THEME_PRIMARY }}>All Subjects</span>
                       </label>
                       {filteredSubjects.map(subject => (
-                        <label key={subject} className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                        <label key={subject} className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                           <input
                             type="checkbox"
                             checked={selectedSubjects.includes(subject)}
@@ -687,10 +687,10 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 )}
               </div>
 
-              <div className="bg-slate-900/50 glass-border rounded-lg overflow-hidden">
+              <div className="bg-white glass-border rounded-lg overflow-hidden">
                 <button
                   onClick={() => setChaptersOpen(!chaptersOpen)}
-                  className="w-full p-3 flex items-center justify-between hover:bg-white/5 transition-colors"
+                  className="w-full p-3 flex items-center justify-between hover:bg-slate-100 transition-colors"
                 >
                   <div className="flex items-center gap-2">
                     <FileText size={14} style={{ color: THEME_PRIMARY }} />
@@ -702,25 +702,25 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 {chaptersOpen && (
                   <div className="p-3 pt-0 space-y-2">
                     {chapters.length === 0 ? (
-                      <div className="flex flex-col items-center justify-center py-6 text-slate-600">
+                      <div className="flex flex-col items-center justify-center py-6 text-slate-400">
                         <ChevronRight size={24} className="mb-1" />
                         <p className="text-[9px] text-center">Select a subject first</p>
                       </div>
                     ) : (
                       <>
                         <div className="relative">
-                          <Search className="absolute left-2 top-2 text-slate-600" size={14} />
+                          <Search className="absolute left-2 top-2 text-slate-400" size={14} />
                           <input
                             type="text"
                             placeholder="Search chapters..."
                             value={chapterSearch}
                             onChange={(e) => setChapterSearch(e.target.value)}
-                            className="w-full bg-slate-900 glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
+                            className="w-full bg-white glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
                           />
                         </div>
 
                         <div className="space-y-1 max-h-40 overflow-y-auto custom-scrollbar">
-                          <label className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                          <label className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                             <input
                               type="checkbox"
                               checked={selectedChapters.includes('all')}
@@ -730,7 +730,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                             <span className="text-xs font-bold" style={{ color: THEME_PRIMARY }}>All Chapters</span>
                           </label>
                           {filteredChapters.map(chapter => (
-                            <label key={chapter} className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                            <label key={chapter} className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                               <input
                                 type="checkbox"
                                 checked={selectedChapters.includes(chapter)}
@@ -748,10 +748,10 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 )}
               </div>
 
-              <div className="bg-slate-900/50 glass-border rounded-lg overflow-hidden">
+              <div className="bg-white glass-border rounded-lg overflow-hidden">
                 <button
                   onClick={() => setTopicsOpen(!topicsOpen)}
-                  className="w-full p-3 flex items-center justify-between hover:bg-white/5 transition-colors"
+                  className="w-full p-3 flex items-center justify-between hover:bg-slate-100 transition-colors"
                 >
                   <div className="flex items-center gap-2">
                     <Target size={14} style={{ color: THEME_PRIMARY }} />
@@ -763,25 +763,25 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 {topicsOpen && (
                   <div className="p-3 pt-0 space-y-2">
                     {topics.length === 0 ? (
-                      <div className="flex flex-col items-center justify-center py-6 text-slate-600">
+                      <div className="flex flex-col items-center justify-center py-6 text-slate-400">
                         <ChevronRight size={24} className="mb-1" />
                         <p className="text-[9px] text-center">Select a chapter first</p>
                       </div>
                     ) : (
                       <>
                         <div className="relative">
-                          <Search className="absolute left-2 top-2 text-slate-600" size={14} />
+                          <Search className="absolute left-2 top-2 text-slate-400" size={14} />
                           <input
                             type="text"
                             placeholder="Search topics..."
                             value={topicSearch}
                             onChange={(e) => setTopicSearch(e.target.value)}
-                            className="w-full bg-slate-900 glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
+                            className="w-full bg-white glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
                           />
                         </div>
 
                         <div className="space-y-1 max-h-40 overflow-y-auto custom-scrollbar">
-                          <label className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                          <label className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                             <input
                               type="checkbox"
                               checked={selectedTopics.includes('all')}
@@ -791,7 +791,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                             <span className="text-xs font-bold" style={{ color: THEME_PRIMARY }}>All Topics</span>
                           </label>
                           {filteredTopics.map(topic => (
-                            <label key={topic} className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                            <label key={topic} className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                               <input
                                 type="checkbox"
                                 checked={selectedTopics.includes(topic)}
@@ -812,10 +812,10 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
 
             {/* Sources & Tags - Line 4 */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div className="bg-slate-900/50 glass-border rounded-lg overflow-hidden">
+              <div className="bg-white glass-border rounded-lg overflow-hidden">
                 <button
                   onClick={() => setSourcesOpen(!sourcesOpen)}
-                  className="w-full p-3 flex items-center justify-between hover:bg-white/5 transition-colors"
+                  className="w-full p-3 flex items-center justify-between hover:bg-slate-100 transition-colors"
                 >
                   <div className="flex items-center gap-2">
                     <FileText size={14} style={{ color: THEME_PRIMARY }} />
@@ -827,18 +827,18 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 {sourcesOpen && (
                   <div className="p-3 pt-0 space-y-2">
                     <div className="relative">
-                      <Search className="absolute left-2 top-2 text-slate-600" size={14} />
+                      <Search className="absolute left-2 top-2 text-slate-400" size={14} />
                       <input
                         type="text"
                         placeholder="Search sources..."
                         value={sourceSearch}
                         onChange={(e) => setSourceSearch(e.target.value)}
-                        className="w-full bg-slate-900 glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
+                        className="w-full bg-white glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
                       />
                     </div>
 
                     <div className="space-y-1 max-h-40 overflow-y-auto custom-scrollbar">
-                      <label className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                      <label className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                         <input
                           type="checkbox"
                           checked={selectedSources.includes('all')}
@@ -848,7 +848,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         <span className="text-xs font-bold" style={{ color: THEME_PRIMARY }}>All Sources</span>
                       </label>
                       {filteredSources.map(source => (
-                        <label key={source} className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                        <label key={source} className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                           <input
                             type="checkbox"
                             checked={selectedSources.includes(source)}
@@ -864,10 +864,10 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 )}
               </div>
 
-              <div className="bg-slate-900/50 glass-border rounded-lg overflow-hidden">
+              <div className="bg-white glass-border rounded-lg overflow-hidden">
                 <button
                   onClick={() => setTagsOpen(!tagsOpen)}
-                  className="w-full p-3 flex items-center justify-between hover:bg-white/5 transition-colors"
+                  className="w-full p-3 flex items-center justify-between hover:bg-slate-100 transition-colors"
                 >
                   <div className="flex items-center gap-2">
                     <Star size={14} style={{ color: THEME_PRIMARY }} />
@@ -879,18 +879,18 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 {tagsOpen && (
                   <div className="p-3 pt-0 space-y-2">
                     <div className="relative">
-                      <Search className="absolute left-2 top-2 text-slate-600" size={14} />
+                      <Search className="absolute left-2 top-2 text-slate-400" size={14} />
                       <input
                         type="text"
                         placeholder="Search tags..."
                         value={tagSearch}
                         onChange={(e) => setTagSearch(e.target.value)}
-                        className="w-full bg-slate-900 glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
+                        className="w-full bg-white glass-border rounded-lg pl-8 pr-3 py-1.5 text-xs focus:outline-none"
                       />
                     </div>
 
                     <div className="space-y-1 max-h-40 overflow-y-auto custom-scrollbar">
-                      <label className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                      <label className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                         <input
                           type="checkbox"
                           checked={selectedTags.includes('all')}
@@ -900,7 +900,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         <span className="text-xs font-bold" style={{ color: THEME_PRIMARY }}>All Tags</span>
                       </label>
                       {filteredTags.map(tag => (
-                        <label key={tag} className="flex items-center gap-2 p-1.5 hover:bg-white/5 rounded cursor-pointer transition-colors">
+                        <label key={tag} className="flex items-center gap-2 p-1.5 hover:bg-slate-100 rounded cursor-pointer transition-colors">
                           <input
                             type="checkbox"
                             checked={selectedTags.includes(tag)}
@@ -921,7 +921,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
             <button 
               onClick={generateTest}
               disabled={loading}
-              className={`w-full py-4 rounded-[20px] font-black text-sm uppercase tracking-widest shadow-xl transition-all flex items-center justify-center gap-2 text-slate-900 ${
+              className={`w-full py-4 rounded-[20px] font-black text-sm uppercase tracking-widest shadow-xl transition-all flex items-center justify-center gap-2 text-white ${
                 loading 
                   ? 'opacity-50 cursor-not-allowed' 
                   : 'hover:brightness-110 hover:scale-[1.01] active:scale-95 cursor-pointer'
@@ -934,7 +934,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
             {/* Progress Dashboard */}
             <div className="space-y-4 pt-4">
               {/* Progress Stats - Row 1 */}
-              <div className="bg-slate-900/50 p-5 rounded-[24px] glass-border">
+              <div className="bg-white p-5 rounded-[24px] glass-border">
                 <div className="flex items-center gap-2 mb-4">
                   <div className="p-1.5 rounded-lg" style={{ backgroundColor: `${THEME_PRIMARY}11` }}>
                     <Target size={16} style={{ color: THEME_PRIMARY }}/>
@@ -943,26 +943,26 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 </div>
                 
                 <div className="grid grid-cols-2 gap-3 mb-4">
-                  <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                  <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                     <div className="flex items-center justify-between mb-1">
                       <span className="text-[8px] bg-green-600 text-white px-1.5 py-0.5 rounded-full font-black uppercase">Active</span>
                     </div>
                     <p className="text-[9px] text-slate-500 uppercase tracking-widest font-black">Study Streak</p>
                     <p className="text-2xl font-black">{studyStreak}</p>
-                    <p className="text-[8px] text-slate-600">Days in a row</p>
+                    <p className="text-[8px] text-slate-400">Days in a row</p>
                   </div>
 
-                  <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                  <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                     <p className="text-[9px] text-slate-500 uppercase tracking-widest font-black mb-1">Solved</p>
                     <p className="text-2xl font-black">{questionsSolved}</p>
                   </div>
 
-                  <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                  <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                     <p className="text-[9px] text-slate-500 uppercase tracking-widest font-black mb-1">Accuracy</p>
                     <p className="text-2xl font-black">{accuracy}%</p>
                   </div>
 
-                  <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                  <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                     <p className="text-[9px] text-slate-500 uppercase tracking-widest font-black mb-1">Tests</p>
                     <p className="text-2xl font-black">{testsTaken}</p>
                   </div>
@@ -978,7 +978,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         <span className="text-xs font-bold text-green-500">Correct</span>
                         <span className="text-xs font-black">{overallStats.correct}</span>
                       </div>
-                      <div className="h-1.5 bg-slate-900 rounded-full overflow-hidden">
+                      <div className="h-1.5 bg-white rounded-full overflow-hidden">
                         <div className="h-full bg-green-500 transition-all" style={{ width: `${accuracy}%` }}></div>
                       </div>
                     </div>
@@ -988,17 +988,17 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         <span className="text-xs font-bold text-red-500">Incorrect</span>
                         <span className="text-xs font-black">{overallStats.incorrect}</span>
                       </div>
-                      <div className="h-1.5 bg-slate-900 rounded-full overflow-hidden">
+                      <div className="h-1.5 bg-white rounded-full overflow-hidden">
                         <div className="h-full bg-red-500 transition-all" style={{ width: `${(overallStats.incorrect / (questionsSolved + overallStats.unattempted) * 100) || 0}%` }}></div>
                       </div>
                     </div>
 
                     <div>
                       <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-bold text-slate-400">Unattempted</span>
+                        <span className="text-xs font-bold text-slate-500">Unattempted</span>
                         <span className="text-xs font-black">{overallStats.unattempted}</span>
                       </div>
-                      <div className="h-1.5 bg-slate-900 rounded-full overflow-hidden">
+                      <div className="h-1.5 bg-white rounded-full overflow-hidden">
                         <div className="h-full bg-slate-500 transition-all" style={{ width: `${(overallStats.unattempted / (questionsSolved + overallStats.unattempted) * 100) || 0}%` }}></div>
                       </div>
                     </div>
@@ -1009,7 +1009,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
               {/* Subject-wise & Difficulty Analysis - Row 2 */}
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
                 {/* Subject-wise Analysis */}
-                <div className="bg-slate-900/50 p-5 rounded-[24px] glass-border">
+                <div className="bg-white p-5 rounded-[24px] glass-border">
                   <button
                     onClick={() => setSubjectWiseOpen(!subjectWiseOpen)}
                     className="w-full flex items-center justify-between mb-4"
@@ -1029,7 +1029,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         <p className="text-slate-500 text-center py-4 text-xs">No data available yet</p>
                       ) : (
                         subjectStats.map(stat => (
-                          <div key={stat.subject} className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                          <div key={stat.subject} className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                             <div className="flex items-center justify-between mb-2">
                               <span className="text-xs font-bold">{stat.subject}</span>
                               <span className="text-[8px] bg-blue-600 text-white px-1.5 py-0.5 rounded font-black">{stat.accuracy}%</span>
@@ -1060,7 +1060,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                 </div>
 
                 {/* Difficulty Analysis */}
-                <div className="bg-slate-900/50 p-5 rounded-[24px] glass-border">
+                <div className="bg-white p-5 rounded-[24px] glass-border">
                   <button
                     onClick={() => setDifficultyWiseOpen(!difficultyWiseOpen)}
                     className="w-full flex items-center justify-between mb-4"
@@ -1076,7 +1076,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                   
                   {difficultyWiseOpen && (
                     <div className="space-y-3">
-                      <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                      <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                         <div className="flex items-center justify-between mb-2">
                           <span className="text-xs font-bold">Easy</span>
                           <span className="text-[8px] bg-green-600 text-white px-1.5 py-0.5 rounded font-black">
@@ -1103,7 +1103,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         </div>
                       </div>
 
-                      <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                      <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                         <div className="flex items-center justify-between mb-2">
                           <span className="text-xs font-bold">Medium</span>
                           <span className="text-[8px] text-white px-1.5 py-0.5 rounded font-black" style={{ backgroundColor: THEME_PRIMARY }}>
@@ -1130,7 +1130,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                         </div>
                       </div>
 
-                      <div className="bg-white/5 p-3 rounded-xl yellow-border-thin">
+                      <div className="bg-slate-50 p-3 rounded-xl yellow-border-thin">
                         <div className="flex items-center justify-between mb-2">
                           <span className="text-xs font-bold">Hard</span>
                           <span className="text-[8px] bg-red-600 text-white px-1.5 py-0.5 rounded font-black">
@@ -1162,10 +1162,10 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
               </div>
 
 {/* Recent Activity - Row 3 - ALL FILTERS */}
-<div className="bg-slate-900/50 p-5 rounded-[24px] glass-border">
+<div className="bg-white p-5 rounded-[24px] glass-border">
   <div className="flex items-center gap-2 mb-4">
-    <div className="bg-amber-500/10 p-1.5 rounded-lg">
-      <PlayCircle size={16} className="text-amber-400"/>
+    <div className="bg-blue-500/10 p-1.5 rounded-lg">
+      <PlayCircle size={16} className="text-blue-400"/>
     </div>
     <h3 className="font-bold text-sm">Recent Activity</h3>
   </div>
@@ -1173,7 +1173,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
   {recentTests.length === 0 ? (
     <div className="flex flex-col items-center justify-center py-6 border-2 border-dashed rounded-xl glass-border">
       <p className="text-xs font-bold text-slate-500">No tests taken yet</p>
-      <p className="text-[9px] text-slate-600 mt-0.5">Start practicing!</p>
+      <p className="text-[9px] text-slate-400 mt-0.5">Start practicing!</p>
     </div>
   ) : (
     <div className="space-y-3 max-h-[500px] overflow-y-auto custom-scrollbar pr-2">
@@ -1252,7 +1252,7 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
         }
         
         return (
-          <div key={test.id} className="bg-white/5 p-3.5 rounded-xl yellow-border-thin hover:bg-white/8 transition-all">
+          <div key={test.id} className="bg-slate-50 p-3.5 rounded-xl yellow-border-thin hover:bg-slate-100 transition-all">
             {/* Header - Test Name, Date/Time & Accuracy */}
             <div className="flex items-center justify-between mb-2.5">
               <div className="flex items-center gap-2">
@@ -1260,15 +1260,15 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
                   #{test.test_number || index + 1}
                 </span>
                 <span className="font-bold text-sm">{test.test_name || 'Practice Test'}</span>
-                <span className="text-white font-bold text-[10px]">
+                <span className="text-slate-900 font-bold text-[10px]">
                   {formattedDate} • {formattedTime}
                 </span>
               </div>
               <div className="flex items-center gap-2">
-                <span className={`text-[9px] px-2 py-0.5 rounded-full font-black ${testAccuracy >= 70 ? 'bg-green-600' : testAccuracy >= 40 ? 'bg-amber-600' : 'bg-red-600'} text-white`}>
+                <span className={`text-[9px] px-2 py-0.5 rounded-full font-black ${testAccuracy >= 70 ? 'bg-green-600' : testAccuracy >= 40 ? 'bg-blue-600' : 'bg-red-600'} text-white`}>
                   {testAccuracy}% ACC
                 </span>
-                <span className="text-[10px] text-slate-400 font-bold">{correctAnswers}/{totalQuestions}</span>
+                <span className="text-[10px] text-slate-500 font-bold">{correctAnswers}/{totalQuestions}</span>
               </div>
             </div>
             {/* ALL Filters Line with Buttons - BOLD */}
@@ -1276,8 +1276,8 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
   <div className="flex items-center flex-wrap gap-x-2 gap-y-1 text-[10px] flex-1">
     {filterParts.map((part, idx) => (
       <span key={idx} className="flex items-center gap-2">
-        <span className="text-slate-300 font-bold">{part}</span>
-        {idx < filterParts.length - 1 && <span className="text-slate-600">•</span>}
+        <span className="text-slate-700 font-bold">{part}</span>
+        {idx < filterParts.length - 1 && <span className="text-slate-400">•</span>}
       </span>
     ))}
   </div>
@@ -1287,14 +1287,14 @@ export default function PracticeConfig({ stats, onBack, onStart, currentUserId }
     <button
       onClick={() => router.push(`/results/${test.id}`)}
       className="px-4 py-2 rounded-lg font-black text-[10px] uppercase tracking-widest transition-all hover:brightness-110 hover:scale-[1.02] active:scale-95 flex items-center gap-1.5 shadow-lg"
-      style={{ backgroundColor: THEME_PRIMARY, color: '#0E172A' }}
+      style={{ backgroundColor: THEME_PRIMARY, color: '#FFFFFF' }}
     >
       <Brain size={13}/> Analysis
     </button>
     
     <button
       onClick={() => router.push(`/results/${test.id}/solution`)}
-      className="px-4 py-2 rounded-lg font-black text-[10px] uppercase tracking-widest transition-all hover:brightness-110 hover:scale-[1.02] active:scale-95 flex items-center gap-1.5 bg-slate-700 text-white shadow-lg hover:bg-slate-600"
+      className="px-4 py-2 rounded-lg font-black text-[10px] uppercase tracking-widest transition-all hover:brightness-110 hover:scale-[1.02] active:scale-95 flex items-center gap-1.5 bg-slate-200 text-slate-900 shadow-lg hover:bg-slate-600"
     >
       <FileText size={13}/> Solutions
     </button>

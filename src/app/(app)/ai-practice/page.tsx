@@ -61,7 +61,7 @@ export default function AiPracticePage() {
       {questions && (
         <div className="mt-8 space-y-4">
           <div className="flex items-center justify-between">
-            <p className="text-sm text-muted">{answered} / {questions.length} answered · score <span className="font-bold text-white">{score}</span></p>
+            <p className="text-sm text-muted">{answered} / {questions.length} answered · score <span className="font-bold text-slate-900">{score}</span></p>
             <button onClick={() => generate()} className="btn btn-ghost" disabled={busy}><RotateCcw size={16} /> New set</button>
           </div>
           {questions.map((q, i) => {

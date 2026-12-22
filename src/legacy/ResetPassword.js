@@ -71,7 +71,7 @@ export default function ResetPasswordPage() {
   return (
     <div style={{ 
       minHeight: '100vh',
-      backgroundColor: '#060818',
+      backgroundColor: '#FFFFFF',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
@@ -87,17 +87,17 @@ export default function ResetPasswordPage() {
           <h1 style={{
             fontSize: '2.75rem',
             fontWeight: '800',
-            background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+            background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text',
             marginBottom: '0.5rem',
             letterSpacing: '-0.02em'
           }}>
-            EduNext
+            JEEGPT
           </h1>
           <p style={{ 
-            color: '#9CA3AF', 
+            color: '#64748B', 
             fontSize: '0.875rem',
             fontWeight: '500'
           }}>
@@ -107,11 +107,11 @@ export default function ResetPasswordPage() {
 
         {/* Reset Password Card */}
         <div style={{
-          background: 'rgba(17, 24, 39, 0.6)',
+          background: '#FFFFFF',
           backdropFilter: 'blur(20px)',
           borderRadius: '1.5rem',
           padding: '2rem',
-          border: '1px solid rgba(55, 65, 81, 0.6)',
+          border: '1px solid #E2E8F0',
           boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.6)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1.5rem' }}>
@@ -119,19 +119,19 @@ export default function ResetPasswordPage() {
               width: '2.5rem',
               height: '2.5rem',
               borderRadius: '50%',
-              background: 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+              background: 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               fontSize: '1.25rem',
-              boxShadow: '0 8px 16px -4px rgba(245, 158, 11, 0.4)'
+              boxShadow: '0 8px 16px -4px rgba(29, 78, 216, 0.4)'
             }}>
               🔒
             </div>
             <h2 style={{ 
               fontSize: '1.5rem', 
               fontWeight: '700', 
-              color: 'white', 
+              color: '#0F172A', 
               margin: 0,
               letterSpacing: '-0.01em'
             }}>
@@ -148,7 +148,7 @@ export default function ResetPasswordPage() {
               <h3 style={{ color: '#10B981', fontSize: '1.25rem', marginBottom: '0.5rem', fontWeight: '600' }}>
                 Password Reset Successful!
               </h3>
-              <p style={{ color: '#9CA3AF', fontSize: '0.875rem' }}>
+              <p style={{ color: '#64748B', fontSize: '0.875rem' }}>
                 Redirecting to login...
               </p>
             </div>
@@ -169,7 +169,7 @@ export default function ResetPasswordPage() {
               )}
 
               <div>
-                <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                   New Password
                 </label>
                 <input
@@ -181,26 +181,26 @@ export default function ResetPasswordPage() {
                   style={{
                     width: '100%',
                     padding: '0.75rem 1rem',
-                    background: 'rgba(31, 41, 55, 0.6)',
-                    border: '1px solid rgba(75, 85, 99, 0.6)',
+                    background: '#FFFFFF',
+                    border: '1px solid #E2E8F0',
                     borderRadius: '0.75rem',
-                    color: 'white',
+                    color: '#0F172A',
                     fontSize: '0.875rem',
                     outline: 'none'
                   }}
                   onFocus={(e) => {
-                    e.target.style.borderColor = '#F59E0B';
-                    e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                    e.target.style.borderColor = '#1D4ED8';
+                    e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                   }}
                   onBlur={(e) => {
-                    e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                    e.target.style.borderColor = '#E2E8F0';
                     e.target.style.boxShadow = 'none';
                   }}
                 />
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#D1D5DB', marginBottom: '0.5rem' }}>
+                <label style={{ display: 'block', fontSize: '0.875rem', fontWeight: '600', color: '#334155', marginBottom: '0.5rem' }}>
                   Confirm Password
                 </label>
                 <input
@@ -212,19 +212,19 @@ export default function ResetPasswordPage() {
                   style={{
                     width: '100%',
                     padding: '0.75rem 1rem',
-                    background: 'rgba(31, 41, 55, 0.6)',
-                    border: '1px solid rgba(75, 85, 99, 0.6)',
+                    background: '#FFFFFF',
+                    border: '1px solid #E2E8F0',
                     borderRadius: '0.75rem',
-                    color: 'white',
+                    color: '#0F172A',
                     fontSize: '0.875rem',
                     outline: 'none'
                   }}
                   onFocus={(e) => {
-                    e.target.style.borderColor = '#F59E0B';
-                    e.target.style.boxShadow = '0 0 0 3px rgba(245, 158, 11, 0.1)';
+                    e.target.style.borderColor = '#1D4ED8';
+                    e.target.style.boxShadow = '0 0 0 3px rgba(29, 78, 216, 0.1)';
                   }}
                   onBlur={(e) => {
-                    e.target.style.borderColor = 'rgba(75, 85, 99, 0.6)';
+                    e.target.style.borderColor = '#E2E8F0';
                     e.target.style.boxShadow = 'none';
                   }}
                 />
@@ -236,7 +236,7 @@ export default function ResetPasswordPage() {
                 style={{
                   width: '100%',
                   padding: '1rem',
-                  background: loading ? '#6B7280' : 'linear-gradient(135deg, #F59E0B 0%, #F97316 100%)',
+                  background: loading ? '#6B7280' : 'linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%)',
                   color: 'white',
                   fontWeight: '700',
                   fontSize: '1rem',
@@ -244,18 +244,18 @@ export default function ResetPasswordPage() {
                   border: 'none',
                   cursor: loading ? 'not-allowed' : 'pointer',
                   marginTop: '1rem',
-                  boxShadow: '0 10px 20px -5px rgba(245, 158, 11, 0.4)',
+                  boxShadow: '0 10px 20px -5px rgba(29, 78, 216, 0.4)',
                   transition: 'all 0.3s'
                 }}
                 onMouseEnter={(e) => {
                   if (!loading) {
                     e.target.style.transform = 'translateY(-2px)';
-                    e.target.style.boxShadow = '0 20px 30px -8px rgba(245, 158, 11, 0.5)';
+                    e.target.style.boxShadow = '0 20px 30px -8px rgba(29, 78, 216, 0.5)';
                   }
                 }}
                 onMouseLeave={(e) => {
                   e.target.style.transform = 'translateY(0)';
-                  e.target.style.boxShadow = '0 10px 20px -5px rgba(245, 158, 11, 0.4)';
+                  e.target.style.boxShadow = '0 10px 20px -5px rgba(29, 78, 216, 0.4)';
                 }}
               >
                 {loading ? 'Resetting...' : 'Reset Password'}
@@ -269,7 +269,7 @@ export default function ResetPasswordPage() {
                   width: '100%',
                   fontSize: '0.875rem',
                   fontWeight: '600',
-                  color: '#9CA3AF',
+                  color: '#64748B',
                   background: 'none',
                   border: 'none',
                   cursor: loading ? 'not-allowed' : 'pointer',

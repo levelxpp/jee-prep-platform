@@ -94,7 +94,7 @@ export default function PracticePage() {
               <div className="flex flex-wrap gap-2">
                 {opts.subjects.map((s) => (
                   <button key={s.subject} onClick={() => { setSubjects(toggle(subjects, s.subject)); setChapters([]); }}
-                    className={`chip !px-3 !py-1.5 ${subjects.includes(s.subject) ? "!border-accent !text-white" : ""}`}>
+                    className={`chip !px-3 !py-1.5 ${subjects.includes(s.subject) ? "!border-accent !text-slate-900" : ""}`}>
                     <span className="h-2 w-2 rounded-full" style={{ background: subjectColor(s.subject) }} /> {s.subject} ({s.count})
                   </button>
                 ))}
@@ -105,7 +105,7 @@ export default function PracticePage() {
               <div className="flex max-h-56 flex-wrap gap-2 overflow-y-auto">
                 {visibleChapters.map((c) => (
                   <button key={c.subject + c.chapter} onClick={() => setChapters(toggle(chapters, c.chapter))}
-                    className={`chip ${chapters.includes(c.chapter) ? "!border-accent !text-white" : ""}`}>{c.chapter} ({c.count})</button>
+                    className={`chip ${chapters.includes(c.chapter) ? "!border-accent !text-slate-900" : ""}`}>{c.chapter} ({c.count})</button>
                 ))}
               </div>
             </div>
@@ -115,7 +115,7 @@ export default function PracticePage() {
                 <div className="flex flex-wrap gap-2">
                   {opts.difficulties.map((d) => (
                     <button key={d.difficulty} onClick={() => setDifficulties(toggle(difficulties, d.difficulty))}
-                      className={`chip capitalize ${difficulties.includes(d.difficulty) ? "!border-accent !text-white" : ""}`}>{d.difficulty} ({d.count})</button>
+                      className={`chip capitalize ${difficulties.includes(d.difficulty) ? "!border-accent !text-slate-900" : ""}`}>{d.difficulty} ({d.count})</button>
                   ))}
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function PracticePage() {
                 <div className="flex flex-wrap gap-2">
                   {opts.types.map((t) => (
                     <button key={t.type} onClick={() => setTypes(toggle(types, t.type))}
-                      className={`chip ${types.includes(t.type) ? "!border-accent !text-white" : ""}`}>{questionTypeLabel(t.type)} ({t.count})</button>
+                      className={`chip ${types.includes(t.type) ? "!border-accent !text-slate-900" : ""}`}>{questionTypeLabel(t.type)} ({t.count})</button>
                   ))}
                 </div>
               </div>
@@ -132,8 +132,8 @@ export default function PracticePage() {
           </div>
           <div className="card h-fit space-y-4 p-6">
             <div><label className="label">Name (optional)</label><input className="input" maxLength={80} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Conics revision" /></div>
-            <div><label className="label">Questions: {count}</label><input type="range" min={1} max={90} value={count} onChange={(e) => setCount(Number(e.target.value))} className="w-full accent-amber-500" /></div>
-            <div><label className="label">Time: {minutes} minutes</label><input type="range" min={5} max={180} step={5} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} className="w-full accent-amber-500" /></div>
+            <div><label className="label">Questions: {count}</label><input type="range" min={1} max={90} value={count} onChange={(e) => setCount(Number(e.target.value))} className="w-full accent-blue-500" /></div>
+            <div><label className="label">Time: {minutes} minutes</label><input type="range" min={5} max={180} step={5} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} className="w-full accent-blue-500" /></div>
             <button onClick={create} disabled={busy} className="btn btn-primary w-full !py-3"><Play size={16} /> {busy ? "Building..." : "Start practice"}</button>
             <p className="text-xs text-muted">Questions are picked at random from those that match. Live contest questions are never included.</p>
           </div>

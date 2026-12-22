@@ -56,7 +56,7 @@ export default function LeaderboardPage() {
             </thead>
             <tbody>
               {rows.map((r, i) => (
-                <tr key={i} className={`border-b border-line/60 ${r.is_me ? "bg-amber-500/10" : ""}`}>
+                <tr key={i} className={`border-b border-line/60 ${r.is_me ? "bg-blue-500/10" : ""}`}>
                   <td className="p-4 font-bold">{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</td>
                   <td className="p-4"><span className="font-semibold">{r.username}</span>{r.is_me && <span className="ml-2 text-xs text-accent">(you)</span>}</td>
                   <td className="p-4 text-right font-mono">{r.score} / {r.max_score}</td>

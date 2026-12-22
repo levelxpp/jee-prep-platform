@@ -1,885 +1,465 @@
 'use client';
-import { MathText } from '@/components/MathText';
 
-import { useState, useEffect, useRef, useMemo } from 'react';
+// Solutions screen: blue and white theme.
+// Shows every question with the student's answer, the correct answer, marks and the solution.
+// All results come from the server (loadAttempt); nothing is scored in the browser.
+import { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import {
+  ArrowLeft, BarChart3, CheckCircle2, ChevronLeft, ChevronRight, Clock, Flag, LayoutGrid, Lock,
+  MinusCircle, PieChart, Users, X, XCircle
+} from 'lucide-react';
+import { MathText } from '@/components/MathText';
 import { loadAttempt } from '@/legacy/attemptData';
-import { ChevronUp, Info, Home, ArrowLeft, ArrowRight } from 'lucide-react';
-import 'katex/dist/katex.min.css';
 
-// MathRenderer component with LaTeX support
-const MathRenderer = ({ children }) => {
-  const contentRef = useRef(null);
-  
-  useEffect(() => {
-    if (contentRef.current && typeof window !== 'undefined') {
-      // Load KaTeX if not already loaded
-      if (!window.katex) {
-        const script = document.createElement('script');
-        script.src = 'https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js';
-        script.onload = () => renderMath();
-        document.head.appendChild(script);
-      } else {
-        renderMath();
-      }
-    }
-  }, [children]);
-
-  const renderMath = () => {
-    if (!contentRef.current || !window.katex) return;
-
-    const blockMathElements = contentRef.current.querySelectorAll('.block-math-placeholder');
-    const inlineMathElements = contentRef.current.querySelectorAll('.inline-math-placeholder');
-    
-    blockMathElements.forEach(element => {
-      const formula = element.getAttribute('data-formula');
-      if (formula) {
-        try {
-          window.katex.render(decodeURIComponent(formula), element, { 
-            displayMode: true, 
-            throwOnError: false 
-          });
-        } catch (e) {
-          console.error('KaTeX render error:', e);
-        }
-      }
-    });
-    
-    inlineMathElements.forEach(element => {
-      const formula = element.getAttribute('data-formula');
-      if (formula) {
-        try {
-          window.katex.render(decodeURIComponent(formula), element, { 
-            displayMode: false, 
-            throwOnError: false 
-          });
-        } catch (e) {
-          console.error('KaTeX render error:', e);
-        }
-      }
-    });
-  };
-  
-  return <div ref={contentRef} className="math-content">{children}</div>;
+const C = {
+  blue: '#1D4ED8',
+  blueDark: '#1E3A8A',
+  blueSoft: '#EFF6FF',
+  blueLine: '#BFDBFE',
+  ink: '#0F172A',
+  muted: '#64748B',
+  line: '#E2E8F0',
+  green: '#16A34A',
+  greenSoft: '#F0FDF4',
+  red: '#DC2626',
+  redSoft: '#FEF2F2',
+  violet: '#7C3AED',
+  violetSoft: '#F5F3FF',
+  slate: '#94A3B8',
 };
 
-// Process LaTeX in HTML content
-const processLatexInHTML = (html) => {
-  if (!html) return html;
-  
-  let processed = html.replace(/\$\$([^\$]+)\$\$/g, (match, formula) => {
-    return `<span class="block-math-placeholder" data-formula="${encodeURIComponent(formula)}"></span>`;
-  });
-  
-  processed = processed.replace(/\$([^\$]+)\$/g, (match, formula) => {
-    return `<span class="inline-math-placeholder" data-formula="${encodeURIComponent(formula)}"></span>`;
-  });
-  
-  processed = processed.replace(/\\\[([^\]]+)\\\]/g, (match, formula) => {
-    return `<span class="block-math-placeholder" data-formula="${encodeURIComponent(formula)}"></span>`;
-  });
-  
-  processed = processed.replace(/\\\(([^\)]+)\\\)/g, (match, formula) => {
-    return `<span class="inline-math-placeholder" data-formula="${encodeURIComponent(formula)}"></span>`;
-  });
-  
-  return processed;
+const STATUS = {
+  correct: { label: 'Correct', color: C.green, soft: C.greenSoft, icon: CheckCircle2 },
+  partial: { label: 'Partially correct', color: C.violet, soft: C.violetSoft, icon: PieChart },
+  incorrect: { label: 'Incorrect', color: C.red, soft: C.redSoft, icon: XCircle },
+  unattempted: { label: 'Not attempted', color: C.slate, soft: '#F8FAFC', icon: MinusCircle },
 };
 
-export default function TestSolution({ attemptId, onNavigateToAnalysis }) {
+function statusOf(q) {
+  const r = q.userResponse;
+  if (!r || !r.is_answered) return 'unattempted';
+  if (r.is_correct) return 'correct';
+  if (r.is_partial) return 'partial';
+  return 'incorrect';
+}
+
+const TYPE_LABEL = {
+  mcq: 'Single correct',
+  multiple_correct: 'One or more correct',
+  numerical: 'Numerical answer',
+};
+
+function fmtSecs(s) {
+  const n = Math.round(Number(s) || 0);
+  if (n < 60) return `${n}s`;
+  return `${Math.floor(n / 60)}m ${n % 60}s`;
+}
+
+function fmtMarks(m) {
+  const n = Number(m) || 0;
+  return n > 0 ? `+${n}` : `${n}`;
+}
+
+export default function TestSolution({ attemptId, onNavigateToAnalysis, embedded = false }) {
   const router = useRouter();
-  
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+  const [attempt, setAttempt] = useState(null);
   const [sections, setSections] = useState([]);
   const [questions, setQuestions] = useState([]);
-  const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
-  const [activeSection, setActiveSection] = useState('all');
-  const [showAllQuestions, setShowAllQuestions] = useState(true);
+  const [current, setCurrent] = useState(0);
+  const [sectionFilter, setSectionFilter] = useState('all');
+  const [statusFilter, setStatusFilter] = useState('all');
+  const [paletteOpen, setPaletteOpen] = useState(false);
 
   useEffect(() => {
-    if (attemptId) {
-      fetchSolutionData();
-    }
+    if (!attemptId) return;
+    let cancelled = false;
+    (async () => {
+      try {
+        setLoading(true);
+        const { attempt: a, sections: secs, questions: qs, options, solutions, responses } = await loadAttempt(attemptId);
+        if (cancelled) return;
+        const byQ = Object.fromEntries(responses.map(r => [r.question_id, r]));
+        setAttempt(a);
+        setSections(secs);
+        setQuestions(qs.map((q, i) => {
+          const r = byQ[q.id];
+          return {
+            ...q,
+            number: i + 1,
+            options: options.filter(o => o.question_id === q.id),
+            solution: solutions.find(s => s.question_id === q.id) || null,
+            userResponse: r || null,
+            selectedLabels: r?.selected_option_label || '',
+            numericalAnswer: r?.numerical_answer || '',
+            isMarked: Boolean(r?.is_marked_for_review),
+            timeSpent: r?.time_spent_seconds || 0,
+            marksObtained: r?.marks_obtained || 0,
+          };
+        }));
+      } catch (e) {
+        console.error(e);
+        if (!cancelled) setError(e.message || 'Failed to load solutions');
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    })();
+    return () => { cancelled = true; };
   }, [attemptId]);
 
-  const fetchSolutionData = async () => {
-    try {
-      setLoading(true);
-
-      const { sections: finalSections, questions: questionsData, options: optionsData, solutions: solutionsData, responses } = await loadAttempt(attemptId);
-      const latestResponses = Object.fromEntries(responses.map(r => [r.question_id, r]));
-
-      const enrichedQuestions = questionsData.map(q => {
-        const userResponse = latestResponses[q.id];
-        return {
-          ...q,
-          options: optionsData.filter(opt => opt.question_id === q.id),
-          solution: solutionsData.find(sol => sol.question_id === q.id) || null,
-          userResponse: userResponse || null,
-          isCorrect: userResponse?.is_correct || false,
-          isAttempted: userResponse?.is_answered || false,
-          isMarked: userResponse?.is_marked_for_review || false,
-          timeSpent: userResponse?.time_spent_seconds || 0,
-          selectedOptionId: null,
-          selectedOptionLabel: userResponse?.selected_option_label,
-          numericalAnswer: userResponse?.numerical_answer || '',
-          marksObtained: userResponse?.marks_obtained || 0
-        };
-      });
-
-      setSections(finalSections);
-      setQuestions(enrichedQuestions);
-
-      if (finalSections.length > 0) {
-        setActiveSection('all');
-      }
-
-      setLoading(false);
-    } catch (error) {
-      console.error('Error:', error);
-      alert('Failed to load solutions: ' + error.message);
-      setLoading(false);
-    }
-  };
-
-  // ✅ NEW CODE:
-const getCurrentSectionQuestions = useMemo(() => {
-    if (showAllQuestions || sections.length === 0) {
-      return questions;
-    }
-  
-    if (activeSection === 'all') {
-      return questions;
-    }
-  
-    const currentSection = sections.find(s => s.id === activeSection);
-    if (!currentSection) return [];
-  
-    // ✅ Handle both contest sections (UUID) and custom test sections (subject name)
-    return questions.filter(q => {
-      // Check if it's a contest section (UUID format)
-      if (typeof activeSection === 'string' && activeSection.includes('-')) {
-        return q.contest_section_id === activeSection;
-      } else {
-        // Custom test: Match by subject
-        return q.subject === activeSection;
-      }
+  const counts = useMemo(() => {
+    const c = { correct: 0, partial: 0, incorrect: 0, unattempted: 0, marked: 0 };
+    questions.forEach(q => {
+      c[statusOf(q)]++;
+      if (q.isMarked) c.marked++;
     });
-  }, [sections, activeSection, questions, showAllQuestions]);
+    return c;
+  }, [questions]);
 
-  const currentQuestion = questions[currentQuestionIndex];
+  const visible = useMemo(() => questions.filter(q =>
+    (sectionFilter === 'all' || q.contest_section_id === sectionFilter) &&
+    (statusFilter === 'all' || (statusFilter === 'marked' ? q.isMarked : statusOf(q) === statusFilter))
+  ), [questions, sectionFilter, statusFilter]);
 
-  const getQuestionStatus = (question) => {
-    const isAnswered = question.isAttempted;
-    const isMarked = question.isMarked;
-    const isCorrect = question.isCorrect;
-
-    if (isAnswered && isMarked && isCorrect) return 'correct-marked';
-    if (isAnswered && isMarked && !isCorrect) return 'incorrect-marked';
-    if (isAnswered && isCorrect) return 'correct';
-    if (isAnswered && !isCorrect) return 'incorrect';
-    if (isMarked) return 'marked';
-    if (question.userResponse) return 'not-answered';
-    return 'not-attempted';
-  };
-
-const handleQuestionClick = (globalIndex) => {
-    setCurrentQuestionIndex(globalIndex);
-    
-    // ✅ Update active section based on clicked question (contest or custom)
-    const clickedQuestion = questions[globalIndex];
-    if (clickedQuestion && !showAllQuestions) {
-      // Get section ID (either contest_section_id or subject)
-      const sectionId = clickedQuestion.contest_section_id || clickedQuestion.subject;
-      
-      if (sectionId) {
-        const questionSection = sections.find(s => s.id === sectionId);
-        if (questionSection && activeSection !== sectionId) {
-          setActiveSection(sectionId);
-        }
-      }
+  // Keep the open question inside the current filter.
+  useEffect(() => {
+    if (visible.length && !visible.some(q => q.number - 1 === current)) {
+      setCurrent(visible[0].number - 1);
     }
+  }, [visible, current]);
+
+  const q = questions[current];
+  const posInVisible = visible.findIndex(v => v.number - 1 === current);
+
+  const go = (delta) => {
+    const next = visible[posInVisible + delta];
+    if (next) setCurrent(next.number - 1);
   };
 
- 
-const handleSectionChange = (sectionId) => {
-    setActiveSection(sectionId);
-    setShowAllQuestions(false);
-    
-    // ✅ Find first question of this section (contest or custom)
-    const firstQuestion = questions.find(q => {
-      // Contest section (UUID)
-      if (typeof sectionId === 'string' && sectionId.includes('-')) {
-        return q.contest_section_id === sectionId;
-      } else {
-        // Custom test section (subject name)
-        return q.subject === sectionId;
-      }
-    });
-    
-    if (firstQuestion) {
-      const index = questions.findIndex(q => q.id === firstQuestion.id);
-      if (index !== -1) {
-        setCurrentQuestionIndex(index);
-      }
-    }
+  const backToAnalysis = () => {
+    if (onNavigateToAnalysis) onNavigateToAnalysis();
+    else router.push(`/results/${attemptId}`);
   };
-
-  const handleShowAllQuestions = () => {
-    setShowAllQuestions(true);
-    setActiveSection('all');
-    setCurrentQuestionIndex(0);
-  };
-
-  const handlePrevious = () => {
-    if (currentQuestionIndex > 0) {
-      const newIndex = currentQuestionIndex - 1;
-      setCurrentQuestionIndex(newIndex);
-      
-      // Update section if question belongs to different section
-      const newQuestion = questions[newIndex];
-      if (newQuestion && newQuestion.contest_section_id && !showAllQuestions) {
-        setActiveSection(newQuestion.contest_section_id);
-      }
-    }
-  };
-
-  const handleNext = () => {
-    if (currentQuestionIndex < questions.length - 1) {
-      const newIndex = currentQuestionIndex + 1;
-      setCurrentQuestionIndex(newIndex);
-      
-      // Update section if question belongs to different section
-      const newQuestion = questions[newIndex];
-      if (newQuestion && newQuestion.contest_section_id && !showAllQuestions) {
-        setActiveSection(newQuestion.contest_section_id);
-      }
-    }
-  };
-
-  // Calculate legend counts
-  const correctCount = questions.filter(q => q.isAttempted && q.isCorrect && !q.isMarked).length;
-  const incorrectCount = questions.filter(q => q.isAttempted && !q.isCorrect && !q.isMarked).length;
-  const notAttemptedCount = questions.filter(q => !q.isAttempted && !q.isMarked).length;
-  const markedOnlyCount = questions.filter(q => q.isMarked && !q.isAttempted).length;
-  const correctMarkedCount = questions.filter(q => q.isAttempted && q.isCorrect && q.isMarked).length;
-  const incorrectMarkedCount = questions.filter(q => q.isAttempted && !q.isCorrect && q.isMarked).length;
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center min-h-screen bg-white">
+      <div className="flex items-center justify-center min-h-[60vh] bg-white">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#5B86C5] mx-auto mb-4"></div>
-          <div className="text-xl text-gray-600">Loading solutions...</div>
+          <div className="animate-spin rounded-full h-12 w-12 border-4 border-blue-100 mx-auto mb-4" style={{ borderTopColor: C.blue }} />
+          <p className="text-slate-500 font-medium">Loading solutions...</p>
         </div>
       </div>
     );
   }
 
-  return (
-    <div className="flex h-screen bg-white font-sans overflow-hidden relative">
-
-      {/* Left Side - Question Display */}
-      <div className="flex flex-col flex-1 min-w-0">
-        {/* Top Header */}
-        <div className="bg-white border-b border-gray-300 flex items-center px-3 py-0.5 flex-shrink-0">
-          <button
-            onClick={() => router.back()}
-            className="bg-[#5B86C5] text-white px-3 py-1 text-xs font-medium hover:bg-[#4a75b4] transition-colors flex items-center gap-2"
-            style={{ borderRadius: '4px 4px 0 0' }}
-          >
-            <Home size={14} />
-            Back
-          </button>
-          <div className="bg-[#5B86C5] text-white px-3 py-1 text-xs font-medium ml-2" style={{ borderRadius: '4px 4px 0 0' }}>
-            Test Solutions
-          </div>
-        </div>
-
-        {/* Section Tabs */}
-        <div className="bg-white border-b border-gray-300 flex items-center justify-between px-3 py-1 flex-shrink-0">
-          <div className="flex items-center overflow-x-auto" style={{ gap: '0px' }}>
-            <span className="text-xs font-medium text-gray-700 mr-2">Section</span>
-            
-            {/* ALL QUESTIONS Button - First */}
-            <button
-              onClick={handleShowAllQuestions}
-              className="flex items-center gap-1 px-3 py-1 text-xs font-semibold transition-all whitespace-nowrap"
-              style={{ 
-                fontSize: '10px',
-                backgroundColor: showAllQuestions ? '#5B86C5' : '#EAF1FB',
-                color: showAllQuestions ? '#FFFFFF' : '#2F6FB2',
-                border: showAllQuestions ? 'none' : '1px solid #5B86C5',
-                borderRadius: '0px'
-              }}
-            >
-              ALL QUESTIONS
-            </button>
-
-            {sections.map((section) => (
-              <button
-                key={section.id}
-                onClick={() => handleSectionChange(section.id)}
-                className="flex items-center gap-1 px-3 py-1 text-xs font-semibold transition-all whitespace-nowrap"
-                style={{ 
-                  fontSize: '10px',
-                  backgroundColor: (!showAllQuestions && activeSection === section.id) ? '#5B86C5' : '#EAF1FB',
-                  color: (!showAllQuestions && activeSection === section.id) ? '#FFFFFF' : '#2F6FB2',
-                  border: (!showAllQuestions && activeSection === section.id) ? 'none' : '1px solid #5B86C5',
-                  borderRadius: '0px'
-                }}
-              >
-                {section.section_name.toUpperCase()}
-                <Info size={12} className="opacity-70" />
-              </button>
-            ))}
-          </div>
-        </div>
-
-        {/* Question Content */}
-        <div className="flex-1 overflow-auto p-6 bg-white">
-          {currentQuestion ? (
-            <MathRenderer key={currentQuestion.id}>
-              <div>
-                {/* Question Properties and Score */}
-                <div className="mb-2 text-xs text-gray-600 flex items-center justify-between flex-wrap">
-                  <div className="flex items-center gap-2">
-                    <span>{currentQuestion.subject || 'Subject'}</span>
-                    <span>•</span>
-                    <span>Ch: {currentQuestion.chapter || 'N/A'}</span>
-                    <span>•</span>
-                    <span>Topic: {currentQuestion.topic || 'N/A'}</span>
-                    <span>•</span>
-                    <span className={
-                      currentQuestion.difficulty === 'easy' ? 'text-green-600' :
-                      currentQuestion.difficulty === 'medium' ? 'text-yellow-600' :
-                      'text-red-600'
-                    }>
-                      {currentQuestion.difficulty?.toUpperCase() || 'MEDIUM'}
-                    </span>
-                  </div>
-                  <div className="text-xs font-bold text-purple-700">
-                    Score: {currentQuestion.marksObtained}/{currentQuestion.positive_marks || 4}
-                  </div>
-                </div>
-
-                {/* Question Number */}
-                <div className="mb-4">
-                  <span className="text-lg font-bold text-gray-800">
-                    Question {currentQuestionIndex + 1}
-                  </span>
-                </div>
-
-                {/* Question Text with LaTeX */}
-                <div 
-                  className="text-base mb-6 leading-relaxed"
-                  style={{ fontSize: '14px', color: '#000000', lineHeight: '1.6' }}>
-<span className="legacy-light" style={{ display: 'inline-block', verticalAlign: 'top', maxWidth: '100%' }}><MathText text={currentQuestion.question_text || ''} /></span>
-</div>
-
-                {currentQuestion.question_image_url && (
-                  <div className="my-4">
-                    <img 
-                      src={currentQuestion.question_image_url} 
-                      alt="Question"
-                      className="rounded shadow-sm"
-                      style={{ maxWidth: '400px', maxHeight: '300px', height: 'auto' }}
-                      onError={(e) => e.target.style.display = 'none'}
-                    />
-                  </div>
-                )}
-
-                {/* Options Display - MCQ with LaTeX */}
-                {currentQuestion.question_type !== 'numerical' && currentQuestion.options && currentQuestion.options.length > 0 && (
-                  <div className="space-y-3 mb-6">
-                    {currentQuestion.options.map((option) => {
-                      const isSelected = (currentQuestion.selectedOptionLabel || '').includes(option.option_label);
-                      const isCorrect = option.is_correct;
-
-                      let borderColor = '#D0D0D0';
-                      let bgColor = '#FFFFFF';
-
-                      if (isCorrect) {
-                        borderColor = '#3CB44B';
-                        bgColor = '#3CB44B11';
-                      } else if (isSelected) {
-                        borderColor = '#E4572E';
-                        bgColor = '#E4572E11';
-                      }
-
-                      return (
-                        <label
-                          key={option.id}
-                          className="flex items-start p-4 rounded-lg cursor-default transition-all"
-                          style={{ 
-                            border: `2px solid ${borderColor}`,
-                            backgroundColor: bgColor
-                          }}
-                        >
-                          <input
-                            type="radio"
-                            checked={isSelected}
-                            readOnly
-                            className="mt-1 mr-3 w-4 h-4"
-                          />
-                          <div className="flex-1">
-                            <span className="font-bold mr-2" style={{ fontSize: '16px' }}>
-                              {option.option_label}.
-                            </span>
-                            
-                            <span 
-                              style={{ fontSize: '16px', color: '#000000' }}>
-<span className="legacy-light" style={{ display: 'inline-block', verticalAlign: 'top', maxWidth: '100%' }}><MathText text={option.option_text || ''} /></span>
-</span>
-                            
-                            {option.option_image_url && (
-                              <img 
-                                src={option.option_image_url} 
-                                alt={`Option ${option.option_label}`}
-                                className="mt-2 rounded shadow-sm"
-                                style={{ maxWidth: '300px', maxHeight: '200px', height: 'auto' }}
-                                onError={(e) => e.target.style.display = 'none'}
-                              />
-                            )}
-                          </div>
-                          
-                          {isCorrect && (
-                            <span className="ml-2 px-2 py-1 bg-[#3CB44B] text-white text-xs font-bold rounded">
-                              ✓ Correct
-                            </span>
-                          )}
-                          {isSelected && !isCorrect && (
-                            <span className="ml-2 px-2 py-1 bg-[#E4572E] text-white text-xs font-bold rounded">
-                              ✗ Your Answer
-                            </span>
-                          )}
-                        </label>
-                      );
-                    })}
-                  </div>
-                )}
-
-                {/* Answer Boxes - Numerical */}
-                {currentQuestion.question_type === 'numerical' && (
-                  <div className="flex gap-4 mb-6">
-                    <div className="flex-1">
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">
-                        Your Answer:
-                      </label>
-                      <input
-                        type="text"
-                        value={currentQuestion.numericalAnswer || ''}
-                        readOnly
-                        placeholder="Not answered"
-                        className="w-full px-4 py-3 border-2 rounded-lg text-base"
-                        style={{
-                          borderColor: currentQuestion.isCorrect ? '#3CB44B' : '#E4572E',
-                          backgroundColor: currentQuestion.isCorrect ? '#3CB44B11' : '#E4572E11'
-                        }}
-                      />
-                    </div>
-                    
-                    <div className="flex-1">
-                      <label className="block text-sm font-semibold text-gray-700 mb-2">
-                        Correct Answer:
-                      </label>
-                      <input
-                        type="text"
-                        value={currentQuestion.numerical_answer || 'N/A'}
-                        readOnly
-                        className="w-full px-4 py-3 border-2 border-[#3CB44B] rounded-lg text-base font-semibold text-[#3CB44B]"
-                        style={{ backgroundColor: '#3CB44B11' }}
-                      />
-                    </div>
-                  </div>
-                )}
-
-                {/* Solution - Plain text with LaTeX, no box/border */}
-                <div className="mt-8">
-                  <h3 className="text-base font-bold text-blue-700 mb-3">
-                    💡 Solution
-                  </h3>
-                  
-                  {currentQuestion.solution?.solution_text ? (
-                    <div 
-                      className="text-sm leading-relaxed mb-3"
-                      style={{ color: '#000000', lineHeight: '1.6' }}>
-<span className="legacy-light" style={{ display: 'inline-block', verticalAlign: 'top', maxWidth: '100%' }}><MathText text={currentQuestion.solution.solution_text} /></span>
-</div>
-                  ) : (
-                    <div className="text-sm text-gray-600">Solution not available for this question.</div>
-                  )}
-
-                  {currentQuestion.solution?.solution_image_url && (
-                    <img 
-                      src={currentQuestion.solution.solution_image_url} 
-                      alt="Solution"
-                      className="rounded shadow-sm mb-3 mt-3"
-                      style={{ maxWidth: '400px', maxHeight: '300px' }}
-                    />
-                  )}
-
-                  {currentQuestion.solution?.solution_video_url && (
-                    <video 
-                      controls 
-                      className="rounded shadow-sm mt-3"
-                      style={{ maxWidth: '500px' }}
-                    >
-                      <source src={currentQuestion.solution.solution_video_url} type="video/mp4" />
-                    </video>
-                  )}
-                </div>
-              </div>
-            </MathRenderer>
-          ) : (
-            <div className="text-center text-gray-500 py-12">No question available</div>
-          )}
-        </div>
-
-        {/* Bottom Navigation - View Complete Analysis button between Previous and Next */}
-        <div className="flex items-center justify-between px-4 py-3 bg-white border-t border-gray-200 flex-shrink-0">
-          <button
-            onClick={handlePrevious}
-            disabled={currentQuestionIndex === 0}
-            className="px-4 py-2 bg-white rounded hover:bg-gray-50 font-medium text-xs flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
-            style={{ border: '2px solid #757575', color: '#757575' }}
-          >
-            <ArrowLeft size={16} />
-            Previous
-          </button>
-
-          <button
-            onClick={() => router.push(`/results/${attemptId}`)}
-            className="px-6 py-3 bg-[#5B86C5] text-white rounded-lg hover:bg-[#4a75b4] font-bold text-sm flex items-center gap-2 transition-all shadow-md hover:shadow-lg"
-          >
-            <svg 
-              className="w-5 h-5" 
-              fill="none" 
-              stroke="currentColor" 
-              viewBox="0 0 24 24"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-            </svg>
-            View Complete Analysis
-          </button>
-
-          <button
-            onClick={handleNext}
-            disabled={currentQuestionIndex === questions.length - 1}
-            className="px-4 py-2 bg-white rounded hover:bg-gray-50 font-medium text-xs flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
-            style={{ border: '2px solid #757575', color: '#757575' }}
-          >
-            Next
-            <ArrowRight size={16} />
+  if (error || !q) {
+    return (
+      <div className="flex items-center justify-center min-h-[60vh] bg-white p-6">
+        <div className="text-center max-w-md">
+          <p className="text-lg font-bold" style={{ color: C.ink }}>Could not load solutions</p>
+          <p className="text-sm mt-2" style={{ color: C.muted }}>{error || 'This test has no questions.'}</p>
+          <button onClick={backToAnalysis} className="mt-6 px-5 py-2.5 rounded-lg text-white font-semibold text-sm" style={{ backgroundColor: C.blue }}>
+            Back to analysis
           </button>
         </div>
       </div>
+    );
+  }
 
-      {/* Right Side - Question Palette */}
-      <div className="overflow-y-auto border-l h-screen" style={{ width: '300px', backgroundColor: '#EAF6FA', borderLeftColor: '#D0D0D0' }}>
-        <div style={{ padding: '12px', fontFamily: '"Segoe UI", Arial, Helvetica, sans-serif' }}>
-          
-          <div className="p-3 bg-white rounded-lg shadow-sm" style={{ border: '1px solid #E0E0E0', marginBottom: '16px' }}>
-            <div style={{ fontSize: '11px', color: '#666666', marginBottom: '4px' }}>
-              Test Solutions
-            </div>
-            <div 
-              onClick={() => router.push(`/results/${attemptId}`)}
-              style={{ fontSize: '11px', color: '#1E88E5', cursor: 'pointer' }}
-            >
-              View Analysis
-            </div>
-          </div>
+  const locked = Boolean(attempt?.solutions_locked);
+  const st = STATUS[statusOf(q)];
+  const StIcon = st.icon;
+  const sectionName = sections.find(s => s.id === q.contest_section_id)?.section_name;
+  const othersAttempted = Number(q.others_attempted || 0);
+  const othersCorrectPct = othersAttempted ? Math.round((Number(q.others_correct || 0) / othersAttempted) * 100) : null;
 
-          {/* Legend */}
-          <div className="mb-4">
-            <div className="flex" style={{ gap: '12px', marginBottom: '6px' }}>
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#3CB44B',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    clipPath: 'polygon(0% 0%, 100% 0%, 100% 75%, 50% 100%, 0% 75%)',
-                    borderRadius: '4px 4px 0 0'
-                  }}
-                >
-                  {correctCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Correct</span>
-              </div>
-
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#E4572E',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    clipPath: 'polygon(0% 0%, 100% 0%, 100% 75%, 50% 100%, 0% 75%)',
-                    borderRadius: '4px 4px 0 0'
-                  }}
-                >
-                  {incorrectCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Incorrect</span>
-              </div>
-            </div>
-
-            <div className="flex" style={{ gap: '12px', marginBottom: '6px' }}>
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#F2F2F2',
-                    color: '#4A4A4A',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    borderRadius: '4px',
-                    border: '1px solid #BDBDBD'
-                  }}
-                >
-                  {notAttemptedCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Not Attempted</span>
-              </div>
-
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#5A2CA0',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    borderRadius: '50%'
-                  }}
-                >
-                  {markedOnlyCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Marked for Review</span>
-              </div>
-            </div>
-
-            <div className="flex" style={{ gap: '12px', marginBottom: '6px' }}>
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="relative flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#5A2CA0',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    borderRadius: '50%'
-                  }}
-                >
-                  {correctMarkedCount}
-                  <div 
-                    className="absolute flex items-center justify-center rounded-full"
-                    style={{
-                      width: '10px',
-                      height: '10px',
-                      backgroundColor: '#00C853',
-                      bottom: '1px',
-                      right: '1px',
-                      fontSize: '7px',
-                      fontWeight: 'bold',
-                      color: 'white'
-                    }}
-                  >
-                    ✓
-                  </div>
-                </div>
-                <div style={{ fontSize: '10px', color: '#333333', fontWeight: '500', lineHeight: '1.3' }}>
-                  Correct & Marked
-                </div>
-              </div>
-
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="relative flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#5A2CA0',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    borderRadius: '50%'
-                  }}
-                >
-                  {incorrectMarkedCount}
-                  <div 
-                    className="absolute flex items-center justify-center rounded-full"
-                    style={{
-                      width: '10px',
-                      height: '10px',
-                      backgroundColor: '#DC2626',
-                      bottom: '1px',
-                      right: '1px',
-                      fontSize: '7px',
-                      fontWeight: 'bold',
-                      color: 'white'
-                    }}
-                  >
-                    ✗
-                  </div>
-                </div>
-                <div style={{ fontSize: '10px', color: '#333333', fontWeight: '500', lineHeight: '1.3' }}>
-                  Incorrect & Marked</div>
-              </div>
-            </div>
-          </div>
-<div 
-  className="text-white font-bold"
-  style={{ 
-    backgroundColor: '#5B86C5',
-    fontSize: '15px',
-    fontWeight: '700',
-    padding: '10px 12px',
-    marginBottom: '8px',
-    height: '36px',
-    display: 'flex',
-    alignItems: 'center'
-  }}
->
-  {showAllQuestions 
-    ? 'All Questions' 
-    : (sections.find(s => s.id === activeSection)?.section_name || activeSection || 'Questions')}
-</div>
-
-          <div 
-            style={{ 
-              fontSize: '13px', 
-              fontWeight: '600', 
-              color: '#222222',
-              marginBottom: '8px'
-            }}
-          >
-            Choose a Question
-          </div>
-
-          {/* Question Palette Grid */}
-          <div className="grid grid-cols-4" style={{ gap: '8px 8px', marginBottom: '16px' }}>
-            {getCurrentSectionQuestions.map((question, sectionIndex) => {
-              const globalIndex = questions.findIndex(q => q.id === question.id);
-              const status = getQuestionStatus(question);
-              const isCurrentQuestion = currentQuestionIndex === globalIndex;
-
-              let bgColor = '#F2F2F2';
-              let textColor = '#4A4A4A';
-              let useShield = false;
-              let showBadge = null;
-              let shapeStyle = {};
-              
-              if (status === 'correct') {
-                bgColor = '#3CB44B';
-                textColor = '#FFFFFF';
-                useShield = true;
-              } else if (status === 'incorrect') {
-                bgColor = '#E4572E';
-                textColor = '#FFFFFF';
-                useShield = true;
-              } else if (status === 'correct-marked') {
-                bgColor = '#5A2CA0';
-                textColor = '#FFFFFF';
-                useShield = false;
-                showBadge = 'correct';
-                shapeStyle = { borderRadius: '50%' };
-              } else if (status === 'incorrect-marked') {
-                bgColor = '#5A2CA0';
-                textColor = '#FFFFFF';
-                useShield = false;
-                showBadge = 'incorrect';
-                shapeStyle = { borderRadius: '50%' };
-              } else if (status === 'marked') {
-                bgColor = '#5A2CA0';
-                textColor = '#FFFFFF';
-                useShield = false;
-                shapeStyle = { borderRadius: '50%' };
-              } else if (status === 'not-attempted') {
-                bgColor = '#F2F2F2';
-                textColor = '#4A4A4A';
-                useShield = false;
-                shapeStyle = { borderRadius: '6px' };
-              }
-
-              const displayNumber = showAllQuestions ? globalIndex + 1 : sectionIndex + 1;
-
-              return (
-                <button
-                  key={question.id}
-                  onClick={() => handleQuestionClick(globalIndex)}
-                  className={`relative flex items-center justify-center font-bold transition-all hover:opacity-90 ${
-                    isCurrentQuestion ? 'ring-2 ring-offset-1 ring-blue-500' : ''
-                  }`}
-                  style={{
-                    width: '52px',
-                    height: '52px',
-                    fontSize: '16px',
-                    fontWeight: '700',
-                    backgroundColor: bgColor,
-                    color: textColor,
-                    border: '1px solid #BDBDBD',
-                    clipPath: useShield ? 'polygon(0% 0%, 100% 0%, 100% 75%, 50% 100%, 0% 75%)' : 'none',
-                    ...shapeStyle
-                  }}
-                >
-                  {displayNumber}
-                  {showBadge && (
-                    <div 
-                      className="absolute flex items-center justify-center rounded-full"
-                      style={{
-                        width: '16px',
-                        height: '16px',
-                        backgroundColor: showBadge === 'correct' ? '#00C853' : '#DC2626',
-                        bottom: '4px',
-                        right: '4px',
-                        fontSize: '10px',
-                        fontWeight: 'bold',
-                        color: 'white'
-                      }}
-                    >
-                      {showBadge === 'correct' ? '✓' : '✗'}
-                    </div>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="flex justify-center">
-            <button 
-              onClick={() => {
-                const palette = document.querySelector('[style*="width: 300px"]');
-                if (palette) palette.scrollTop = 0;
-              }}
-              className="flex items-center justify-center text-white rounded-full transition-all shadow-md hover:opacity-90"
-              style={{ 
-                width: '40px', 
-                height: '40px',
-                backgroundColor: '#5B86C5'
+  const palette = (
+    <div className="space-y-5">
+      <div className="rounded-xl border p-4 bg-white" style={{ borderColor: C.line }}>
+        <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: C.muted }}>Your score</p>
+        <p className="mt-1 text-3xl font-extrabold" style={{ color: C.blueDark }}>
+          {Number(attempt?.score ?? 0)}<span className="text-base font-semibold" style={{ color: C.muted }}> / {Number(attempt?.max_score ?? 0)}</span>
+        </p>
+        <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
+          {['correct', 'partial', 'incorrect', 'unattempted'].map(k => (
+            <button
+              key={k}
+              onClick={() => setStatusFilter(statusFilter === k ? 'all' : k)}
+              className="flex items-center justify-between rounded-lg px-2.5 py-2 border text-left transition"
+              style={{
+                borderColor: statusFilter === k ? STATUS[k].color : C.line,
+                backgroundColor: statusFilter === k ? STATUS[k].soft : '#fff',
               }}
             >
-              <ChevronUp size={20} />
+              <span className="flex items-center gap-1.5" style={{ color: C.ink }}>
+                <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: STATUS[k].color }} />
+                {STATUS[k].label}
+              </span>
+              <span className="font-bold" style={{ color: STATUS[k].color }}>{counts[k]}</span>
             </button>
-          </div>
+          ))}
         </div>
+      </div>
+
+      <div>
+        <p className="mb-2 text-xs font-semibold uppercase tracking-wider" style={{ color: C.muted }}>
+          Questions {visible.length !== questions.length && `(${visible.length} shown)`}
+        </p>
+        <div className="grid grid-cols-6 gap-2">
+          {visible.map(v => {
+            const s = STATUS[statusOf(v)];
+            const active = v.number - 1 === current;
+            return (
+              <button
+                key={v.id}
+                onClick={() => { setCurrent(v.number - 1); setPaletteOpen(false); }}
+                className="relative h-9 rounded-lg text-xs font-bold transition hover:scale-105"
+                style={{
+                  backgroundColor: statusOf(v) === 'unattempted' ? '#fff' : s.color,
+                  color: statusOf(v) === 'unattempted' ? C.muted : '#fff',
+                  border: `1.5px solid ${statusOf(v) === 'unattempted' ? C.line : s.color}`,
+                  boxShadow: active ? `0 0 0 2px #fff, 0 0 0 4px ${C.blue}` : 'none',
+                }}
+                aria-label={`Question ${v.number}`}
+              >
+                {v.number}
+                {v.isMarked && <span className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full border-2 border-white" style={{ backgroundColor: C.violet }} />}
+              </button>
+            );
+          })}
+        </div>
+        {visible.length === 0 && <p className="text-sm" style={{ color: C.muted }}>No questions match this filter.</p>}
+        <p className="mt-3 flex items-center gap-1.5 text-[11px]" style={{ color: C.muted }}>
+          <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: C.violet }} /> Dot = marked for review
+        </p>
       </div>
     </div>
   );
+
+  return (
+    <div className={`flex flex-col bg-white ${embedded ? 'h-full' : 'h-screen'}`} style={{ color: C.ink }}>
+      {/* Header */}
+      {!embedded && (
+        <header className="flex flex-wrap items-center gap-3 px-4 sm:px-6 py-3 text-white shrink-0" style={{ background: `linear-gradient(90deg, ${C.blueDark}, ${C.blue})` }}>
+          <button onClick={backToAnalysis} className="flex items-center gap-2 rounded-lg bg-white/10 hover:bg-white/20 px-3 py-2 text-sm font-semibold transition">
+            <ArrowLeft size={16} /> Analysis
+          </button>
+          <div className="min-w-0 flex-1">
+            <p className="text-[11px] font-semibold uppercase tracking-widest text-blue-100">Solutions</p>
+            <h1 className="truncate text-base sm:text-lg font-bold">{attempt?.title}</h1>
+          </div>
+          <span className="hidden sm:flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-sm font-semibold">
+            <BarChart3 size={16} /> {Number(attempt?.score ?? 0)} / {Number(attempt?.max_score ?? 0)}
+          </span>
+          <button onClick={() => setPaletteOpen(true)} className="lg:hidden flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-sm font-semibold">
+            <LayoutGrid size={16} /> Questions
+          </button>
+        </header>
+      )}
+
+      {/* Filters */}
+      <div className="flex items-center gap-2 overflow-x-auto border-b px-4 sm:px-6 py-2.5 shrink-0" style={{ borderColor: C.line, backgroundColor: C.blueSoft }}>
+        {[{ id: 'all', section_name: 'All questions' }, ...sections].map(s => {
+          const active = sectionFilter === s.id;
+          return (
+            <button
+              key={s.id}
+              onClick={() => setSectionFilter(s.id)}
+              className="whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-semibold border transition"
+              style={{
+                backgroundColor: active ? C.blue : '#fff',
+                color: active ? '#fff' : C.blue,
+                borderColor: active ? C.blue : C.blueLine,
+              }}
+            >
+              {s.section_name}
+            </button>
+          );
+        })}
+        <button
+          onClick={() => setStatusFilter(statusFilter === 'marked' ? 'all' : 'marked')}
+          className="ml-auto whitespace-nowrap flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold border transition"
+          style={{
+            backgroundColor: statusFilter === 'marked' ? C.violet : '#fff',
+            color: statusFilter === 'marked' ? '#fff' : C.violet,
+            borderColor: statusFilter === 'marked' ? C.violet : '#DDD6FE',
+          }}
+        >
+          <Flag size={12} /> Marked ({counts.marked})
+        </button>
+        {embedded && (
+          <button onClick={() => setPaletteOpen(true)} className="lg:hidden whitespace-nowrap flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold border" style={{ color: C.blue, borderColor: C.blueLine, backgroundColor: '#fff' }}>
+            <LayoutGrid size={12} /> Questions
+          </button>
+        )}
+      </div>
+
+      {locked && (
+        <div className="flex items-center gap-2 px-4 sm:px-6 py-2.5 text-sm border-b shrink-0" style={{ backgroundColor: '#FEFCE8', borderColor: '#FDE68A', color: '#854D0E' }}>
+          <Lock size={15} /> The contest is still live. Correct answers and solutions unlock when it ends.
+        </div>
+      )}
+
+      <div className="flex min-h-0 flex-1">
+        {/* Question */}
+        <main className="min-w-0 flex-1 overflow-y-auto">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 py-6">
+            {/* Question header */}
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="text-xl font-extrabold" style={{ color: C.blueDark }}>Question {q.number}</h2>
+              <span className="rounded-full px-2.5 py-1 text-[11px] font-semibold" style={{ backgroundColor: C.blueSoft, color: C.blue }}>
+                {TYPE_LABEL[q.question_type] || 'Question'}
+              </span>
+              <span className="ml-auto flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold" style={{ backgroundColor: st.soft, color: st.color }}>
+                <StIcon size={14} /> {st.label} · {fmtMarks(q.marksObtained)} marks
+              </span>
+            </div>
+            <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs" style={{ color: C.muted }}>
+              {sectionName && <span>{sectionName}</span>}
+              {q.chapter && <span>· {q.chapter}</span>}
+              {q.topic && <span>· {q.topic}</span>}
+              {q.difficulty && <span className="capitalize">· {q.difficulty}</span>}
+              <span>· +{q.positive_marks}{q.negative_marks ? ` / ${q.negative_marks}` : ''}</span>
+            </div>
+
+            {/* Question body */}
+            <div className="mt-5 rounded-2xl border bg-white p-5 legacy-light" style={{ borderColor: C.line }}>
+              <div className="text-[15px] leading-relaxed">
+                <MathText text={q.question_text || ''} />
+              </div>
+              {q.question_image_url && (
+                <img src={q.question_image_url} alt={`Figure for question ${q.number}`} className="mt-4 rounded-lg border max-h-[420px] max-w-full h-auto" style={{ borderColor: C.line }} />
+              )}
+            </div>
+
+            {/* Answers */}
+            {q.question_type !== 'numerical' ? (
+              <div className="mt-5 space-y-3">
+                {q.options.map(o => {
+                  const picked = q.selectedLabels.includes(o.option_label);
+                  const right = !locked && o.is_correct;
+                  let border = C.line, bg = '#fff', tag = null;
+                  if (right && picked) { border = C.green; bg = C.greenSoft; tag = { text: 'Your answer · Correct', color: C.green }; }
+                  else if (right) { border = C.green; bg = C.greenSoft; tag = { text: 'Correct answer', color: C.green }; }
+                  else if (picked && !locked) { border = C.red; bg = C.redSoft; tag = { text: 'Your answer', color: C.red }; }
+                  else if (picked) { border = C.blue; bg = C.blueSoft; tag = { text: 'Your answer', color: C.blue }; }
+                  return (
+                    <div key={o.id} className="flex items-start gap-3 rounded-xl border-2 p-4 legacy-light" style={{ borderColor: border, backgroundColor: bg }}>
+                      <span
+                        className="grid h-8 w-8 shrink-0 place-items-center rounded-lg text-sm font-bold"
+                        style={{ backgroundColor: right ? C.green : picked ? (locked ? C.blue : C.red) : C.blueSoft, color: right || picked ? '#fff' : C.blue }}
+                      >
+                        {o.option_label}
+                      </span>
+                      <div className="min-w-0 flex-1 text-[15px]">
+                        {o.option_text && <MathText text={o.option_text} />}
+                        {o.option_image_url && <img src={o.option_image_url} alt={`Option ${o.option_label}`} className="mt-1 max-h-48 max-w-full h-auto" />}
+                      </div>
+                      {tag && (
+                        <span className="shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold" style={{ color: tag.color, backgroundColor: '#fff', border: `1px solid ${tag.color}` }}>
+                          {tag.text}
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                <div className="rounded-xl border-2 p-4" style={{ borderColor: q.userResponse?.is_correct ? C.green : q.numericalAnswer ? C.red : C.line, backgroundColor: q.userResponse?.is_correct ? C.greenSoft : q.numericalAnswer ? C.redSoft : '#fff' }}>
+                  <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: C.muted }}>Your answer</p>
+                  <p className="mt-1 font-mono text-2xl font-bold">{q.numericalAnswer || '—'}</p>
+                </div>
+                <div className="rounded-xl border-2 p-4" style={{ borderColor: C.green, backgroundColor: C.greenSoft }}>
+                  <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: C.muted }}>Correct answer</p>
+                  <p className="mt-1 font-mono text-2xl font-bold" style={{ color: C.green }}>{locked ? 'Locked' : (q.numerical_answer ?? '—')}</p>
+                </div>
+              </div>
+            )}
+
+            {/* Time and how others did */}
+            <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <div className="flex items-center gap-3 rounded-xl border p-3" style={{ borderColor: C.line }}>
+                <Clock size={18} style={{ color: C.blue }} />
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: C.muted }}>Your time</p>
+                  <p className="font-bold">{fmtSecs(q.timeSpent)}</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-3 rounded-xl border p-3" style={{ borderColor: C.line }}>
+                <Clock size={18} style={{ color: C.muted }} />
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: C.muted }}>Average time</p>
+                  <p className="font-bold">{q.others_avg_time ? fmtSecs(q.others_avg_time) : '—'}</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-3 rounded-xl border p-3" style={{ borderColor: C.line }}>
+                <Users size={18} style={{ color: C.muted }} />
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: C.muted }}>Students correct</p>
+                  <p className="font-bold">{othersCorrectPct === null ? '—' : `${othersCorrectPct}% of ${othersAttempted}`}</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Solution */}
+            <section className="mt-5 rounded-2xl border p-5 legacy-light" style={{ borderColor: C.blueLine, backgroundColor: C.blueSoft }}>
+              <h3 className="mb-2 text-sm font-bold uppercase tracking-wider" style={{ color: C.blueDark }}>Solution</h3>
+              {locked ? (
+                <p className="text-sm" style={{ color: C.muted }}>Unlocks when the contest ends.</p>
+              ) : q.solution?.solution_text || q.solution?.solution_image_url || q.solution?.solution_video_url ? (
+                <>
+                  {q.solution.solution_text && <div className="text-[15px] leading-relaxed"><MathText text={q.solution.solution_text} /></div>}
+                  {q.solution.solution_image_url && <img src={q.solution.solution_image_url} alt="Solution" className="mt-3 rounded-lg max-w-full h-auto" />}
+                  {q.solution.solution_video_url && (
+                    <video controls className="mt-3 w-full rounded-lg" src={q.solution.solution_video_url} />
+                  )}
+                </>
+              ) : (
+                <p className="text-sm" style={{ color: C.muted }}>No written solution for this question yet.</p>
+              )}
+            </section>
+
+            {/* Prev / next */}
+            <div className="mt-6 flex items-center justify-between gap-3 pb-6">
+              <button
+                onClick={() => go(-1)}
+                disabled={posInVisible <= 0}
+                className="flex items-center gap-1.5 rounded-lg border px-4 py-2.5 text-sm font-semibold transition disabled:opacity-40"
+                style={{ borderColor: C.blueLine, color: C.blue, backgroundColor: '#fff' }}
+              >
+                <ChevronLeft size={16} /> Previous
+              </button>
+              <span className="text-xs" style={{ color: C.muted }}>{posInVisible + 1} of {visible.length}</span>
+              <button
+                onClick={() => go(1)}
+                disabled={posInVisible >= visible.length - 1}
+                className="flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-sm font-semibold text-white transition disabled:opacity-40"
+                style={{ backgroundColor: C.blue }}
+              >
+                Next <ChevronRight size={16} />
+              </button>
+            </div>
+          </div>
+        </main>
+
+        {/* Question palette (desktop) */}
+        <aside className="hidden lg:block w-80 shrink-0 overflow-y-auto border-l p-5" style={{ borderColor: C.line, backgroundColor: '#F8FAFC' }}>
+          {palette}
+        </aside>
+      </div>
+
+      {/* Question palette (mobile) */}
+      {paletteOpen && (
+        <div className="fixed inset-0 z-50 bg-slate-900/40 lg:hidden" onClick={() => setPaletteOpen(false)}>
+          <div className="absolute right-0 top-0 h-full w-80 max-w-[90vw] overflow-y-auto bg-[#F8FAFC] p-5" onClick={e => e.stopPropagation()}>
+            <button onClick={() => setPaletteOpen(false)} className="mb-3 ml-auto block" style={{ color: C.muted }} aria-label="Close"><X /></button>
+            {palette}
+          </div>
+        </div>
+      )}
+    </div>
+  );
 }
-
-
-
-
-
-

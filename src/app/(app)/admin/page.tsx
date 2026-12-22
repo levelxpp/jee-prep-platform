@@ -22,7 +22,7 @@ export default function AdminPage() {
       <PageTitle title="Admin" subtitle="Manage exams, contests and questions." />
       <div className="mb-6 flex gap-1 overflow-x-auto border-b border-line">
         {TABS.map((t) => (
-          <button key={t} onClick={() => setTab(t)} className={`border-b-2 px-4 py-2.5 text-sm font-semibold ${tab === t ? "border-accent text-white" : "border-transparent text-muted hover:text-white"}`}>{t}</button>
+          <button key={t} onClick={() => setTab(t)} className={`border-b-2 px-4 py-2.5 text-sm font-semibold ${tab === t ? "border-accent text-slate-900" : "border-transparent text-muted hover:text-blue-700"}`}>{t}</button>
         ))}
       </div>
       {tab === "Overview" && <Overview />}

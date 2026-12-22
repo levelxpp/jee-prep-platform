@@ -34,7 +34,7 @@ export function QuestionReview({ q, outcome, locked }: { q: ReviewQuestion; outc
         <span className="hidden text-xs text-muted sm:inline">{q.chapter}</span>
         <span className={`chip capitalize ${BADGE[outcome]}`}>{outcome}</span>
         <span className="ml-auto flex items-center gap-3 text-xs text-muted">
-          <span className="font-mono text-sm text-white">{q.marks !== null && q.marks > 0 ? "+" : ""}{q.marks ?? 0}</span>
+          <span className="font-mono text-sm text-slate-900">{q.marks !== null && q.marks > 0 ? "+" : ""}{q.marks ?? 0}</span>
           <span className="flex items-center gap-1"><Clock size={12} /> {formatShortDuration(q.time_spent_seconds)}</span>
           {others !== null && <span className="flex items-center gap-1"><Users size={12} /> {others}% got it</span>}
           <ChevronDown size={16} className={`transition ${open ? "rotate-180" : ""}`} />

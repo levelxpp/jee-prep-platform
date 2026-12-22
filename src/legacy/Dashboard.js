@@ -8,8 +8,8 @@ import { useRouter } from 'next/navigation';
 
 export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
   const router = useRouter(); 
-  const THEME_PRIMARY = "#F59E0B";
-  const THEME_BG = "#0E172A";
+  const THEME_PRIMARY = "#1D4ED8";
+  const THEME_BG = "#F8FAFC";
 
   const [contests, setContests] = useState([]);
   const [previousContests, setPreviousContests] = useState([]);
@@ -160,9 +160,9 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
       <div className="flex flex-wrap gap-1">
         {dates.map(date => {
           const count = stats.activityHeatmap[date];
-          const color = count === 0 ? 'bg-slate-800' : 
-                        count < 2 ? 'bg-amber-900/50' : 
-                        count < 4 ? 'bg-amber-700' : 'bg-amber-500';
+          const color = count === 0 ? 'bg-slate-100' : 
+                        count < 2 ? 'bg-blue-900/50' : 
+                        count < 4 ? 'bg-blue-700' : 'bg-blue-500';
           return (
             <div key={date} className={`w-3 h-3 rounded-sm ${color}`} title={`${date}: ${count} questions`} />
           );
@@ -174,43 +174,43 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
   const weakTopics = stats.subjectAnalytics?.flatMap(s => s.topics?.filter(t => t.accuracy < 50)) || [];
 
   return (
-    <div className="h-screen flex flex-col text-slate-100 overflow-hidden" style={{ backgroundColor: THEME_BG }}>
+    <div className="h-screen flex flex-col text-slate-800 overflow-hidden" style={{ backgroundColor: THEME_BG }}>
       {/* Confirmation Dialog */}
       {showConfirmDialog && (
-        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50 p-4">
-          <div className="bg-slate-900 border border-white/10 rounded-3xl p-8 max-w-md w-full shadow-2xl">
+        <div className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm flex items-center justify-center z-50 p-4">
+          <div className="bg-white border border-slate-200 rounded-3xl p-8 max-w-md w-full shadow-2xl">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center">
-                <AlertCircle size={24} className="text-amber-500" />
+              <div className="w-12 h-12 rounded-2xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center">
+                <AlertCircle size={24} className="text-blue-500" />
               </div>
               <div>
-                <h3 className="text-xl font-black text-white">Enter Live Contest?</h3>
+                <h3 className="text-xl font-black text-slate-900">Enter Live Contest?</h3>
                 <p className="text-xs text-slate-500 font-medium">You're about to start the test</p>
               </div>
             </div>
             
-            <div className="bg-slate-800/50 rounded-2xl p-4 mb-6 space-y-2">
+            <div className="bg-slate-100 rounded-2xl p-4 mb-6 space-y-2">
               <div className="flex justify-between text-sm">
-                <span className="text-slate-400">Contest:</span>
-                <span className="font-bold text-white">{selectedContest?.title}</span>
+                <span className="text-slate-500">Contest:</span>
+                <span className="font-bold text-slate-900">{selectedContest?.title}</span>
               </div>
               {selectedContest?.contest_number && (
                 <div className="flex justify-between text-sm">
-                  <span className="text-slate-400">Number:</span>
-                  <span className="font-bold text-white">#{selectedContest.contest_number}</span>
+                  <span className="text-slate-500">Number:</span>
+                  <span className="font-bold text-slate-900">#{selectedContest.contest_number}</span>
                 </div>
               )}
               <div className="flex justify-between text-sm">
-                <span className="text-slate-400">Duration:</span>
-                <span className="font-bold text-white">{selectedContest?.duration_minutes} minutes</span>
+                <span className="text-slate-500">Duration:</span>
+                <span className="font-bold text-slate-900">{selectedContest?.duration_minutes} minutes</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-slate-400">Questions:</span>
-                <span className="font-bold text-white">{selectedContest?.total_questions}</span>
+                <span className="text-slate-500">Questions:</span>
+                <span className="font-bold text-slate-900">{selectedContest?.total_questions}</span>
               </div>
               <div className="flex justify-between text-sm">
-                <span className="text-slate-400">Total Marks:</span>
-                <span className="font-bold text-white">{selectedContest?.total_marks}</span>
+                <span className="text-slate-500">Total Marks:</span>
+                <span className="font-bold text-slate-900">{selectedContest?.total_marks}</span>
               </div>
             </div>
 
@@ -220,7 +220,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                   setShowConfirmDialog(false);
                   setSelectedContest(null);
                 }}
-                className="flex-1 px-6 py-3 rounded-2xl font-bold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition-all"
+                className="flex-1 px-6 py-3 rounded-2xl font-bold text-sm bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all"
               >
                 Cancel
               </button>
@@ -237,13 +237,13 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
       )}
 
       {/* Top Navbar */}
-      <nav className="h-16 border-b border-white/5 glass-panel px-6 flex items-center justify-between shrink-0">
+      <nav className="h-16 border-b border-slate-200 glass-panel px-6 flex items-center justify-between shrink-0">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-lg flex items-center justify-center rotate-3 shadow-lg" style={{ backgroundColor: THEME_PRIMARY }}>
-             <Zap size={20} className="text-white fill-white" />
+             <Zap size={20} className="text-slate-900 fill-white" />
           </div>
-          <span className="text-xl font-black tracking-tight text-white uppercase italic">
-            EDUNEXT
+          <span className="text-xl font-black tracking-tight text-slate-900 uppercase italic">
+            JEEGPT
           </span>
         </div>
 
@@ -258,11 +258,11 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
            </div>
            <button 
             onClick={() => router.push('/history')}
-            className="flex items-center gap-2 text-xs font-bold hover:text-amber-400 transition-colors"
+            className="flex items-center gap-2 text-xs font-bold hover:text-blue-400 transition-colors"
            >
              <BarChart3 size={16}/> INSIGHTS
            </button>
-           <div className="w-9 h-9 rounded-full border-2 shadow-lg cursor-pointer" style={{ borderColor: `${THEME_PRIMARY}55`, background: `linear-gradient(45deg, ${THEME_PRIMARY}, #d97706)` }}></div>
+           <div className="w-9 h-9 rounded-full border-2 shadow-lg cursor-pointer" style={{ borderColor: `${THEME_PRIMARY}55`, background: `linear-gradient(45deg, ${THEME_PRIMARY}, #1E40AF)` }}></div>
         </div>
       </nav>
 
@@ -272,8 +272,8 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
           
           {/* Left: Progression */}
           <div className="col-span-12 lg:col-span-3 space-y-6">
-            <div className="glass-panel rounded-3xl p-6 border border-white/10 shadow-2xl relative overflow-hidden group">
-               <div className="absolute top-0 right-0 w-24 h-24 blur-3xl rounded-full -mr-10 -mt-10 group-hover:bg-amber-500/10 transition-all" style={{ backgroundColor: `${THEME_PRIMARY}11` }}></div>
+            <div className="glass-panel rounded-3xl p-6 border border-slate-200 shadow-2xl relative overflow-hidden group">
+               <div className="absolute top-0 right-0 w-24 h-24 blur-3xl rounded-full -mr-10 -mt-10 group-hover:bg-blue-500/10 transition-all" style={{ backgroundColor: `${THEME_PRIMARY}11` }}></div>
                <div className="text-[10px] font-black uppercase tracking-widest mb-2 flex items-center gap-2" style={{ color: THEME_PRIMARY }}>
                  <Target size={12}/> Current Status
                </div>
@@ -282,11 +282,11 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                     🥇
                   </div>
                   <div>
-                    <h2 className="text-2xl font-black text-white leading-none">{stats.league || 'Bronze'} League</h2>
+                    <h2 className="text-2xl font-black text-slate-900 leading-none">{stats.league || 'Bronze'} League</h2>
                     <p className="text-xs text-slate-500 font-medium mt-1">Rank #{stats.globalRank || '--'} Worldwide</p>
                   </div>
                </div>
-               <div className="h-3 bg-slate-900/50 rounded-full overflow-hidden mb-3 p-0.5 border border-white/5">
+               <div className="h-3 bg-white rounded-full overflow-hidden mb-3 p-0.5 border border-slate-200">
                   <div className="h-full rounded-full transition-all duration-1000" style={{ width: `${stats.leagueProgress || 0}%`, backgroundColor: THEME_PRIMARY }} />
                </div>
                <div className="flex justify-between text-[10px] font-bold text-slate-500">
@@ -295,7 +295,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                </div>
             </div>
 
-            <div className="glass-panel rounded-3xl p-6 border border-white/10 shadow-xl">
+            <div className="glass-panel rounded-3xl p-6 border border-slate-200 shadow-xl">
                <div className="flex justify-between items-center mb-4">
                   <div className="text-[10px] font-black text-slate-500 uppercase tracking-widest flex items-center gap-2">
                      <TrendingUp size={12}/> Preparedness
@@ -304,7 +304,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                </div>
                <div className="flex gap-1 h-2 mb-2">
                   {[...Array(10)].map((_, i) => (
-                    <div key={i} className={`flex-1 rounded-full ${i < (stats.preparednessScore || 0) / 10 ? 'bg-amber-500' : 'bg-slate-800'}`}></div>
+                    <div key={i} className={`flex-1 rounded-full ${i < (stats.preparednessScore || 0) / 10 ? 'bg-blue-500' : 'bg-slate-100'}`}></div>
                   ))}
                </div>
                <p className="text-[10px] text-slate-500 leading-tight">Your readiness for the upcoming JEE Main shift based on simulated accuracy and time-pressure metrics.</p>
@@ -332,17 +332,17 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
               {/* Active Contest Cards */}
               <div className="space-y-4">
                  {loading ? (
-                   <div className="glass-panel p-5 rounded-3xl border border-white/5">
+                   <div className="glass-panel p-5 rounded-3xl border border-slate-200">
                      <div className="flex items-center gap-3">
-                       <div className="w-5 h-5 border-2 border-amber-500 border-t-transparent rounded-full animate-spin"></div>
+                       <div className="w-5 h-5 border-2 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
                        <p className="text-slate-500 text-sm">Loading contests...</p>
                      </div>
                    </div>
                  ) : contests.length === 0 ? (
-                   <div className="glass-panel p-8 rounded-3xl border border-white/5 text-center">
-                     <LayoutGrid size={48} className="mx-auto mb-4 text-slate-700" />
+                   <div className="glass-panel p-8 rounded-3xl border border-slate-200 text-center">
+                     <LayoutGrid size={48} className="mx-auto mb-4 text-slate-300" />
                      <p className="text-slate-500 text-sm mb-2">No active contests at the moment</p>
-                     <p className="text-slate-600 text-xs">Check back later for live competitions</p>
+                     <p className="text-slate-400 text-xs">Check back later for live competitions</p>
                    </div>
                  ) : (
                    contests.map(contest => {
@@ -351,7 +351,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                        : getTimeRemaining(contest.startTime);
 
                      return (
-                       <div key={contest.id} className="glass-panel p-5 rounded-3xl border border-white/5 hover:border-amber-500/30 transition-all group relative overflow-hidden">
+                       <div key={contest.id} className="glass-panel p-5 rounded-3xl border border-slate-200 hover:border-blue-500/30 transition-all group relative overflow-hidden">
                           {contest.status === 'LIVE' && (
                             <div className="absolute top-0 right-0 h-1 w-full animate-pulse shadow-lg" style={{ backgroundColor: "#ef4444" }}></div>
                           )}
@@ -359,7 +359,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                             <div className="space-y-2 flex-1">
                                <div className="flex items-center gap-2 flex-wrap">
                                   {contest.contest_number && (
-                                    <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-slate-800 text-slate-400">
+                                    <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-slate-100 text-slate-500">
                                       #{contest.contest_number}
                                     </span>
                                   )}
@@ -376,25 +376,25 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                                </div>
                                
                                {contest.description && (
-                                 <p className="text-xs text-slate-400 leading-relaxed line-clamp-2">
+                                 <p className="text-xs text-slate-500 leading-relaxed line-clamp-2">
                                    {contest.description}
                                  </p>
                                )}
                                
                                <div className="flex items-center gap-4 text-[10px] font-bold flex-wrap">
-                                  <span className="flex items-center gap-1 text-white"><Users size={12}/> {contest.participants?.toLocaleString() || 0} joined</span>
-                                  <span className="flex items-center gap-1 text-white">
+                                  <span className="flex items-center gap-1 text-slate-900"><Users size={12}/> {contest.participants?.toLocaleString() || 0} joined</span>
+                                  <span className="flex items-center gap-1 text-slate-900">
                                     <Clock size={12}/> 
                                     {contest.status === 'LIVE' ? (timeRemaining ? `Ends in ${timeRemaining}` : 'Open anytime') : timeRemaining}
                                   </span>
                                   {contest.total_questions && (
-                                    <span className="text-white">{contest.total_questions} Questions</span>
+                                    <span className="text-slate-900">{contest.total_questions} Questions</span>
                                   )}
                                   {contest.total_marks && (
-                                    <span className="text-white">{contest.total_marks} Marks</span>
+                                    <span className="text-slate-900">{contest.total_marks} Marks</span>
                                   )}
                                   {contest.duration_minutes && (
-                                    <span className="text-white">{contest.duration_minutes} Min</span>
+                                    <span className="text-slate-900">{contest.duration_minutes} Min</span>
                                   )}
                                </div>
                             </div>
@@ -405,7 +405,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                                 className={`px-6 py-2.5 rounded-2xl font-black text-xs uppercase tracking-widest transition-all shadow-lg ${
                                   contest.status === 'LIVE' 
                                     ? 'text-white hover:brightness-110 active:scale-95 cursor-pointer' 
-                                    : 'bg-slate-800 text-slate-400 cursor-not-allowed'
+                                    : 'bg-slate-100 text-slate-500 cursor-not-allowed'
                                 }`}
                                 style={{ backgroundColor: contest.status === 'LIVE' ? THEME_PRIMARY : undefined }}
                                 disabled={contest.status !== 'LIVE'}
@@ -430,15 +430,15 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                   disabled={previousContests.length === 0}
                 >
                    <h2 className={`text-lg font-black flex items-center gap-2 uppercase tracking-tighter transition-colors ${
-                     previousContests.length === 0 ? 'text-slate-600 cursor-not-allowed' : 'text-slate-400 group-hover:text-slate-300'
+                     previousContests.length === 0 ? 'text-slate-500 cursor-not-allowed' : 'text-slate-500 group-hover:text-slate-300'
                    }`}>
                       <CheckCircle size={18}/> PREVIOUS CONTESTS ({previousContests.length})
                    </h2>
                    {previousContests.length > 0 && (
                      showPreviousContests ? (
-                       <ChevronUp size={20} className="text-slate-400 group-hover:text-amber-400 transition-colors" />
+                       <ChevronUp size={20} className="text-slate-500 group-hover:text-blue-400 transition-colors" />
                      ) : (
-                       <ChevronDown size={20} className="text-slate-400 group-hover:text-amber-400 transition-colors" />
+                       <ChevronDown size={20} className="text-slate-500 group-hover:text-blue-400 transition-colors" />
                      )
                    )}
                 </button>
@@ -453,32 +453,32 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                         placeholder="Search by name, number, or description..."
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        className="w-full glass-panel border border-white/5 rounded-2xl pl-12 pr-4 py-3 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-amber-500/30 transition-all"
-                        style={{ backgroundColor: 'rgba(15, 23, 42, 0.6)' }}
+                        className="w-full glass-panel border border-slate-200 rounded-2xl pl-12 pr-4 py-3 text-sm text-slate-800 placeholder-slate-500 focus:outline-none focus:border-blue-500/30 transition-all"
+                        style={{ backgroundColor: '#FFFFFF' }}
                       />
                     </div>
 
                     {/* Contest List */}
                     <div className="space-y-3 max-h-[400px] overflow-y-auto scrollbar-thin pr-2">
                        {filteredPreviousContests.length === 0 ? (
-                         <div className="glass-panel p-6 rounded-2xl border border-white/5 text-center">
+                         <div className="glass-panel p-6 rounded-2xl border border-slate-200 text-center">
                            <p className="text-slate-500 text-sm">No contests match your search</p>
                          </div>
                        ) : (
                          filteredPreviousContests.map(contest => {
 
                            return (
-                             <div key={contest.id} className="glass-panel p-4 rounded-2xl border border-white/5 hover:border-slate-700 transition-all relative">
+                             <div key={contest.id} className="glass-panel p-4 rounded-2xl border border-slate-200 hover:border-slate-200 transition-all relative">
                                 <div className="flex justify-between items-start gap-4">
                                   <div className="space-y-1 flex-1">
                                      {/* Contest Number and Title */}
                                      <div className="flex items-center gap-2">
                                        {contest.contest_number && (
-                                         <span className="text-[10px] font-black px-2 py-0.5 rounded bg-slate-800 text-slate-500">
+                                         <span className="text-[10px] font-black px-2 py-0.5 rounded bg-slate-100 text-slate-500">
                                            #{contest.contest_number}
                                          </span>
                                        )}
-                                       <h3 className="font-bold text-sm text-slate-300">{contest.title || 'Unnamed Contest'}</h3>
+                                       <h3 className="font-bold text-sm text-slate-700">{contest.title || 'Unnamed Contest'}</h3>
                                      </div>
                                      
                                      {/* Description */}
@@ -489,7 +489,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                                      )}
                                      
                                      {/* Contest Stats */}
-                                     <div className="flex items-center gap-3 text-[10px] font-bold text-slate-600 flex-wrap">
+                                     <div className="flex items-center gap-3 text-[10px] font-bold text-slate-400 flex-wrap">
                                         <span className="flex items-center gap-1"><Users size={10}/> {contest.participants?.toLocaleString() || 0}</span>
                                         <span>Ended {new Date(contest.end_time).toLocaleDateString()}</span>
                                         {contest.total_questions && <span>{contest.total_questions} Qs</span>}
@@ -511,7 +511,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                                         }
                                       }}
                                       className="px-4 py-2 rounded-lg font-black text-[9px] uppercase tracking-widest transition-all hover:brightness-110 hover:scale-[1.02] active:scale-95 flex items-center gap-1.5 shadow-lg"
-                                      style={{ backgroundColor: THEME_PRIMARY, color: '#0E172A' }}
+                                      style={{ backgroundColor: THEME_PRIMARY, color: '#FFFFFF' }}
                                     >
                                       <Brain size={12}/> Analysis
                                     </button>
@@ -527,7 +527,7 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                                           alert('You have not attempted this contest yet!');
                                         }
                                       }}
-                                      className="px-4 py-2 rounded-lg font-black text-[9px] uppercase tracking-widest transition-all hover:brightness-110 hover:scale-[1.02] active:scale-95 flex items-center gap-1.5 bg-slate-700 text-white shadow-lg hover:bg-slate-600"
+                                      className="px-4 py-2 rounded-lg font-black text-[9px] uppercase tracking-widest transition-all hover:brightness-110 hover:scale-[1.02] active:scale-95 flex items-center gap-1.5 bg-slate-200 text-slate-900 shadow-lg hover:bg-slate-600"
                                     >
                                       <FileText size={12}/> Solutions
                                     </button>
@@ -546,22 +546,22 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
             {/* Hyper-Personalized Training */}
             <section className="relative group mt-8">
                <div className="absolute inset-0 blur-[60px] rounded-full opacity-0 group-hover:opacity-10 transition-all" style={{ backgroundColor: THEME_PRIMARY }}></div>
-               <div className="glass-panel rounded-[40px] p-8 border border-white/10 relative overflow-hidden bg-gradient-to-br from-amber-950/20 to-slate-900/40">
+               <div className="glass-panel rounded-[40px] p-8 border border-slate-200 relative overflow-hidden bg-gradient-to-br from-blue-50 to-blue-50">
                   <Brain className="absolute -right-10 -bottom-10 w-64 h-64 opacity-5 rotate-12" style={{ color: THEME_PRIMARY }} />
                   <div className="relative z-10">
-                     <h2 className="text-3xl font-black mb-2 text-white">Hyper-Personalized Training</h2>
-                     <p className="text-slate-400 text-sm mb-6 max-w-md font-medium leading-relaxed">
+                     <h2 className="text-3xl font-black mb-2 text-slate-900">Hyper-Personalized Training</h2>
+                     <p className="text-slate-500 text-sm mb-6 max-w-md font-medium leading-relaxed">
                        AI-powered analysis identifies your weak areas. Start targeted practice to improve faster.
                      </p>
                      
                      {stats.recommendedStudy && stats.recommendedStudy.length > 0 && (
                        <div className="mb-8 grid grid-cols-1 md:grid-cols-2 gap-3">
                           {stats.recommendedStudy.slice(0, 2).map((item, idx) => (
-                             <a key={idx} href={item.link} className="flex items-center gap-3 p-3 bg-white/5 border border-white/5 rounded-2xl hover:bg-white/10 transition-all">
-                                <div className="p-2 rounded-xl bg-slate-900"><BookOpen size={16} style={{ color: THEME_PRIMARY }}/></div>
+                             <a key={idx} href={item.link} className="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl hover:bg-slate-100 transition-all">
+                                <div className="p-2 rounded-xl bg-white"><BookOpen size={16} style={{ color: THEME_PRIMARY }}/></div>
                                 <div>
                                    <div className="text-[10px] font-black uppercase text-slate-500">{item.type}</div>
-                                   <div className="text-xs font-bold text-white truncate w-32">{item.title}</div>
+                                   <div className="text-xs font-bold text-slate-900 truncate w-32">{item.title}</div>
                                 </div>
                              </a>
                           ))}
@@ -583,29 +583,29 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
 
           {/* Right Column */}
           <div className="col-span-12 lg:col-span-3 space-y-6">
-             <div className="glass-panel rounded-3xl p-6 border border-white/10">
+             <div className="glass-panel rounded-3xl p-6 border border-slate-200">
                 <div className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-4 flex items-center gap-2">
                    <Star size={14} style={{ color: THEME_PRIMARY }}/> Global Leaders
                 </div>
                 <div className="space-y-4">
                    {stats.topPerformers && stats.topPerformers.length > 0 ? (
                      stats.topPerformers.map((user, idx) => (
-                        <div key={idx} className="flex items-center justify-between p-2 rounded-xl hover:bg-white/5 transition-all group">
+                        <div key={idx} className="flex items-center justify-between p-2 rounded-xl hover:bg-slate-100 transition-all group">
                            <div className="flex items-center gap-3">
                               <span className="text-xs font-black text-slate-500 w-4">{user.rank}.</span>
-                              <div className="w-8 h-8 rounded-full bg-slate-800 border border-white/5 flex items-center justify-center text-[10px] font-bold">
+                              <div className="w-8 h-8 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center text-[10px] font-bold">
                                  {user.name?.charAt(0) || '?'}
                               </div>
-                              <span className="text-xs font-bold text-slate-200">{user.name}</span>
+                              <span className="text-xs font-bold text-slate-800">{user.name}</span>
                            </div>
-                           <div className="text-[10px] font-black group-hover:text-amber-400 transition-colors" style={{ color: THEME_PRIMARY }}>{user.rating}</div>
+                           <div className="text-[10px] font-black group-hover:text-blue-400 transition-colors" style={{ color: THEME_PRIMARY }}>{user.rating}</div>
                         </div>
                      ))
                    ) : (
-                     <p className="text-xs text-slate-600 text-center py-4">No leaderboard data yet</p>
+                     <p className="text-xs text-slate-400 text-center py-4">No leaderboard data yet</p>
                    )}
                 </div>
-                <button className="w-full mt-4 py-2 rounded-xl bg-slate-900 border border-white/5 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-white transition-colors">
+                <button className="w-full mt-4 py-2 rounded-xl bg-white border border-slate-200 text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-blue-700 transition-colors">
                   Full Rankings
                 </button>
              </div>
@@ -619,16 +619,16 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                      stats.subjectAnalytics.map(sub => (
                        <div key={sub.subject} className="space-y-2">
                           <div className="flex justify-between items-end">
-                             <span className="text-xs font-bold text-slate-200">{sub.subject}</span>
+                             <span className="text-xs font-bold text-slate-800">{sub.subject}</span>
                              <span className="text-xs font-black" style={{ color: THEME_PRIMARY }}>{sub.proficiency}%</span>
                           </div>
-                          <div className="h-1.5 bg-slate-900 rounded-full p-0.5 overflow-hidden">
+                          <div className="h-1.5 bg-white rounded-full p-0.5 overflow-hidden">
                              <div className="h-full rounded-full transition-all duration-500" style={{ width: `${sub.proficiency}%`, backgroundColor: THEME_PRIMARY }}></div>
                           </div>
                        </div>
                      ))
                    ) : (
-                     <p className="text-xs text-slate-600 text-center py-4">Start practicing to see your progress</p>
+                     <p className="text-xs text-slate-400 text-center py-4">Start practicing to see your progress</p>
                    )}
                 </div>
              </div>
@@ -640,13 +640,13 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                 <div className="space-y-3">
                    {weakTopics.length > 0 ? (
                      weakTopics.slice(0, 4).map((topic, idx) => (
-                       <div key={idx} className="flex items-center justify-between p-1 rounded-lg hover:bg-white/5 transition-colors group cursor-pointer">
-                          <span className="text-xs text-slate-300 font-medium">{topic.topic}</span>
+                       <div key={idx} className="flex items-center justify-between p-1 rounded-lg hover:bg-slate-100 transition-colors group cursor-pointer">
+                          <span className="text-xs text-slate-700 font-medium">{topic.topic}</span>
                           <div className="text-[10px] font-bold text-red-400 bg-red-400/10 px-2 py-0.5 rounded-full">{topic.accuracy}%</div>
                        </div>
                      ))
                    ) : (
-                     <p className="text-xs text-slate-600 text-center py-4">No weak topics identified yet</p>
+                     <p className="text-xs text-slate-400 text-center py-4">No weak topics identified yet</p>
                    )}
                 </div>
              </div>
@@ -656,14 +656,14 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
 
       <style jsx>{`
         .glass-panel {
-          background: rgba(15, 23, 42, 0.6);
-          backdrop-filter: blur(20px);
+          background: #FFFFFF;
+          box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 16px rgba(15, 23, 42, 0.04);
         }
         .scrollbar-thin::-webkit-scrollbar {
           width: 6px;
         }
         .scrollbar-thin::-webkit-scrollbar-track {
-          background: rgba(15, 23, 42, 0.5);
+          background: #FFFFFF;
         }
         .scrollbar-thin::-webkit-scrollbar-thumb {
           background: rgba(148, 163, 184, 0.3);

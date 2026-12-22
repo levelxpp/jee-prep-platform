@@ -66,10 +66,10 @@ export default function DashboardRoute() {
 
   if (checking) {
     return (
-      <div className="h-screen flex items-center justify-center bg-[#0E172A]">
+      <div className="h-screen flex items-center justify-center bg-[#F8FAFC]">
         <div className="text-center">
-          <div className="w-16 h-16 border-4 border-amber-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-          <p className="text-slate-400 font-medium">Loading dashboard...</p>
+          <div className="w-16 h-16 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+          <p className="text-slate-500 font-medium">Loading dashboard...</p>
         </div>
       </div>
     );

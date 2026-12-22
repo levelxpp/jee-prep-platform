@@ -163,3 +163,9 @@ html { scroll-behavior: smooth; }
 .nta .input { background: #fff; color: #000; border-color: #9fb6d9; }
 .nta .btn-ghost { border-color: #c9d8ee; color: #2f5fa7; background: #fff; }
 .nta .btn-ghost:hover:not(:disabled) { background: #eaf1fb; border-color: #5b86c5; }
+
+/* Original white exam/solution screens */
+.legacy-light .math-text { color: #000; }
+.legacy-light .math-text strong { color: #000; }
+.legacy-light .math-text th { background: #eaf1fb; }
+.legacy-light .math-text th, .legacy-light .math-text td { border-color: #c9d8ee; }

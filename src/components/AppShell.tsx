@@ -120,7 +120,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 )}
               </div>
             ) : (
-              <Link href="/login" className="bg-white text-[#050818] hover:bg-amber-500 hover:text-white font-bold px-6 py-2 text-sm rounded-full transition-all">
+              <Link href="/" className="bg-white text-[#050818] hover:bg-amber-500 hover:text-white font-bold px-6 py-2 text-sm rounded-full transition-all">
                 Login
               </Link>
             )}
@@ -146,7 +146,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 </button>
               </>
             ) : (
-              <Link href="/login" className="flex items-center gap-3 py-2 text-sm text-amber-500">Login</Link>
+              <Link href="/" className="flex items-center gap-3 py-2 text-sm text-amber-500">Login</Link>
             )}
           </nav>
         )}

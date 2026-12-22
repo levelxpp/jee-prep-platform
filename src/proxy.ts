@@ -1,10 +1,10 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-const PROTECTED = ["/dashboard", "/attempt", "/results", "/practice", "/ai-practice", "/admin", "/profile"];
+const PROTECTED = ["/dashboard", "/attempt", "/exam", "/results", "/practice", "/ai-practice", "/admin", "/profile"];
 
 // Refreshes the Supabase session cookie on every request and sends signed-out visitors of
-// private pages to /login. This is only a convenience: the database enforces access itself.
+// private pages to the sign-in page (/). This is only a convenience: the database enforces access itself.
 export async function proxy(request: NextRequest) {
   let response = NextResponse.next({ request });
   const supabase = createServerClient(
@@ -27,7 +27,7 @@ export async function proxy(request: NextRequest) {
   const path = request.nextUrl.pathname;
   if (!signedIn && PROTECTED.some((p) => path === p || path.startsWith(p + "/"))) {
     const url = request.nextUrl.clone();
-    url.pathname = "/login";
+    url.pathname = "/";
     url.search = `?next=${encodeURIComponent(path)}`;
     return NextResponse.redirect(url);
   }

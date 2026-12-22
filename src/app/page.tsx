@@ -1,5 +1,10 @@
-import AuthPage from "@/legacy/AuthPage";
+import { Suspense } from "react";
+import GuestEntry from "@/legacy/GuestEntry";
 
 export default function Page() {
-  return <AuthPage />;
+  return (
+    <Suspense>
+      <GuestEntry />
+    </Suspense>
+  );
 }

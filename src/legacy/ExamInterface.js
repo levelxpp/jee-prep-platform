@@ -5,20 +5,26 @@ import { MathText } from '@/components/MathText';
 import { useState, useEffect, useRef, memo, useMemo, useCallback } from 'react';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import { supabase } from '@/legacy/supabase';
-import { ChevronUp, Info } from 'lucide-react';
+import './nta-exam.css';
 
 // Server question types -> the names the original screen uses.
 const TYPE_MAP = { single: 'mcq', multiple: 'multiple_correct', integer: 'numerical', numerical: 'numerical' };
+const TYPE_LABEL = { single: 'Single Correct', multiple: 'Multiple Correct', integer: 'Numerical', numerical: 'Numerical' };
+const SUBJECT_ORDER = { Physics: 0, Chemistry: 1, Mathematics: 2 };
 
 // Turn the server's paper into the shapes the original screen was written for.
 function adaptPaper(paper) {
   const sectionIds = {};
   const sections = [];
   const questions = paper.questions.map((q) => {
-    const name = q.section || q.subject || 'Questions';
+    // Contest papers name their sections; otherwise group like the NTA screen: "Chemistry Single Correct".
+    const name = q.section || `${q.subject || 'General'} ${TYPE_LABEL[q.type] || 'Single Correct'}`;
     if (!sectionIds[name]) {
       sectionIds[name] = `sec-${sections.length + 1}`;
-      sections.push({ id: sectionIds[name], section_name: name, section_order: sections.length, questions: [] });
+      sections.push({
+        id: sectionIds[name], section_name: name, instructions: q.section_instructions || '',
+        subject: q.subject, type: q.type, explicit: Boolean(q.section), questions: []
+      });
     }
     const adapted = {
       id: q.id,
@@ -43,7 +49,15 @@ function adaptPaper(paper) {
     sections.find((s) => s.id === adapted.contest_section_id).questions.push(adapted);
     return adapted;
   });
-  return { sections, questions };
+  // Grouped sections are ordered Physics, Chemistry, Mathematics, then by type, and the
+  // questions follow the section order so Save & Next walks through a section before the next.
+  if (!sections.some((s) => s.explicit)) {
+    const typeRank = { single: 0, multiple: 1, integer: 2, numerical: 2 };
+    const rank = (s) => (SUBJECT_ORDER[s.subject] ?? 9) * 10 + (typeRank[s.type] ?? 5);
+    sections.sort((a, b) => rank(a) - rank(b));
+  }
+  sections.forEach((s, i) => { s.section_order = i; });
+  return { sections, questions: sections.flatMap((s) => s.questions) };
 }
 
 // What the server stores for a question, from the screen's answer value.
@@ -77,10 +91,15 @@ export default function ExamInterface() {
   const [loading, setLoading] = useState(true);
   const [isInitialized, setIsInitialized] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [language, setLanguage] = useState('English');
   const [numericalInput, setNumericalInput] = useState('');
 
   const [questions, setQuestions] = useState([]);
+  const [profileName, setProfileName] = useState('');
+  const [watermark, setWatermark] = useState('');
+  const [panel, setPanel] = useState(null); // 'instructions' | 'paper'
+  const tabsRef = useRef(null);
+  const paneRef = useRef(null);
+  const sideRef = useRef(null);
 
   const deadlineRef = useRef(0);
   const offsetRef = useRef(0);          // server clock - client clock
@@ -97,6 +116,29 @@ export default function ExamInterface() {
   }, [sections, questions, currentQuestionIndex]);
 
   const currentQuestion = questions[currentQuestionIndex];
+
+  // Candidate name for the profile box and a faint email watermark across the question pane.
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      const { data: { user } } = await supabase.auth.getUser();
+      if (!user || cancelled) return;
+      const { data: prof } = await supabase.from('profiles').select('full_name, username').eq('id', user.id).maybeSingle();
+      if (cancelled) return;
+      setProfileName(prof?.full_name || prof?.username || user.email?.split('@')[0] || '');
+      const mark = (user.email || '').replace(/[<>&"']/g, '');
+      if (mark) {
+        const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='20' y='120' transform='rotate(-24 160 100)' font-family='Arial' font-size='13' fill='rgba(0,0,0,0.045)'>${mark}</text></svg>`;
+        setWatermark(`url("data:image/svg+xml;utf8,${encodeURIComponent(svg)}")`);
+      }
+    })();
+    return () => { cancelled = true; };
+  }, []);
+
+  // Each question opens at the top of the pane.
+  useEffect(() => {
+    if (paneRef.current) paneRef.current.scrollTop = 0;
+  }, [currentQuestionIndex]);
 
   // ------------------------------------------------------------------ load
   useEffect(() => {
@@ -297,12 +339,6 @@ export default function ExamInterface() {
     return () => clearInterval(t);
   }, [isInitialized, doSubmit]);
 
-  const formatTime = (seconds) => {
-    const hours = Math.floor(seconds / 3600);
-    const minutes = Math.floor((seconds % 3600) / 60);
-    const secs = seconds % 60;
-    return `${hours}:${minutes.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
-  };
 
   const getCurrentSectionQuestions = useMemo(() => {
     if (sections.length === 0) return questions;
@@ -463,520 +499,331 @@ export default function ExamInterface() {
     return hasAnswer && isMarked;
   }).length;
 
+  const sectionQs = getCurrentSectionQuestions;
+  const posInSection = currentQuestion ? sectionQs.findIndex(q => q.id === currentQuestion.id) + 1 : 0;
+  const section = sections[activeSection];
+  const typeLabel = currentQuestion ? TYPE_LABEL[currentQuestion.server_type] || 'Single Correct' : '';
+  const negMarks = currentQuestion ? Math.abs(Number(currentQuestion.negative_marks) || 0) : 0;
+
+  const scrollTabs = (dir) => { if (tabsRef.current) tabsRef.current.scrollBy({ left: dir * 220, behavior: 'smooth' }); };
+  const scrollQuestionDown = () => {
+    const el = paneRef.current;
+    if (el) el.scrollTo({ top: el.scrollTop + el.clientHeight - 80 > el.scrollHeight - el.clientHeight ? el.scrollHeight : el.scrollTop + el.clientHeight - 80, behavior: 'smooth' });
+  };
+  const handleBack = () => {
+    if (currentQuestionIndex === 0) return;
+    leaveCurrent();
+    openQuestion(currentQuestionIndex - 1);
+  };
+
   return (
-    <div className="flex h-screen bg-white font-sans overflow-hidden">
-      <div className="flex flex-col flex-1 min-w-0">
-        <div className="bg-white border-b border-gray-300 flex items-center px-3 py-0.5 flex-shrink-0">
-          <div className="bg-[#5B86C5] text-white px-3 py-1 text-xs font-medium" style={{ borderRadius: '4px 4px 0 0' }}>
-            Question Paper(Section Wise)
-          </div>
-        </div>
-
-        <div className="bg-white border-b border-gray-300 flex items-center justify-between px-3 py-1 flex-shrink-0">
-          <div className="flex items-center overflow-x-auto" style={{ gap: '0px' }}>
-            <span className="text-xs font-medium text-gray-700 mr-2">Section</span>
-            
-            {sections.length > 0 ? (
-              sections.map((section, index) => (
-                <button
-                key={section.id}
-  onClick={() => {
-
-
-    handleSectionChange(index);
-  }}
-  className="flex items-center gap-1 px-3 py-1 text-xs font-semibold transition-all whitespace-nowrap"
-  style={{ 
-    fontSize: '10px',
-    backgroundColor: activeSection === index ? '#5B86C5' : '#EAF1FB',
-    color: activeSection === index ? '#FFFFFF' : '#2F6FB2',
-    border: activeSection === index ? 'none' : '1px solid #5B86C5',
-    borderRadius: '0px'
-  }}
->
-  {section.section_name.toUpperCase()}
-  <Info size={12} className="opacity-70" />
-</button>
-              ))
-            ) : (
-              currentQuestion && (
-                <div
-                  className="flex items-center gap-1 px-3 py-1 text-xs font-semibold"
-                  style={{ 
-                    fontSize: '10px',
-                    backgroundColor: '#5B86C5',
-                    color: '#FFFFFF',
-                    borderRadius: '0px'
-                  }}
-                >
-                  {currentQuestion.subject?.toUpperCase() || 'SUBJECT'}
-                </div>
-              )
-            )}
-          </div>
-
-          <div className="text-xs font-bold flex-shrink-0 ml-4" style={{ color: '#333333' }}>
-            Time Left: {formatTime(timeLeft)}
-          </div>
-        </div>
-
-        <div className="flex items-center justify-end px-5 py-1 text-white flex-shrink-0" style={{ backgroundColor: '#5B86C5' }}>
-          <div className="flex items-center gap-2">
-            <span className="text-xs">View in:</span>
-            <select
-              value={language}
-              onChange={(e) => setLanguage(e.target.value)}
-              className="px-2 py-0.5 rounded text-xs border-none outline-none cursor-pointer bg-white text-black"
-            >
-              <option value="English">English</option>
-            </select>
-          </div>
-        </div>
-
-        <div className="flex-1 overflow-auto p-6 bg-white">
-          {currentQuestion ? (
-            <MathRenderer key={currentQuestion.id}>
-            <div>
-              <div className="mb-4">
-                <span className="text-sm text-gray-600">
-                  Question {currentQuestionIndex + 1} of {questions.length}
-                </span>
-              </div>
-
-              {currentQuestion.section_instructions && currentQuestionIndex === questions.findIndex(q => q.contest_section_id === currentQuestion.contest_section_id) && (
-                <div className="mb-4 rounded border border-[#C9D8EE] bg-[#F5F9FF] p-3 text-xs" style={{ color: '#333333' }}>
-                  <MathText text={currentQuestion.section_instructions} />
-                </div>
-              )}
-
-              <div 
-                className="text-base mb-6 leading-relaxed legacy-light"
-                style={{ fontSize: '14px', color: '#000000', lineHeight: '1.6' }}
-              >
-                <MathText text={currentQuestion.question_text || ''} />
-              </div>
-
-              {currentQuestion.question_image_url && (
-                <div className="my-4">
-                  <img 
-                    src={currentQuestion.question_image_url} 
-                    alt="Question"
-                    className="rounded shadow-sm"
-                    style={{ maxWidth: '100%', maxHeight: '420px', height: 'auto' }}
-                    onError={(e) => e.target.style.display = 'none'}
-                  />
-                </div>
-              )}
-
-              {(currentQuestion.question_type === 'mcq' || currentQuestion.question_type === 'multiple_correct') && (
-                <QuestionOptions
-                  question={currentQuestion}
-                  selectedAnswer={answers[currentQuestion.id]}
-                  onSelect={handleAnswerSelect}
-                />
-              )}
-
-              {currentQuestion.question_type === 'numerical' && (
-                <NumericalInput
-                  value={numericalInput}
-                  onChange={setNumericalInput}
-                />
-              )}
-            </div>
-            </MathRenderer>
-          ) : (
-            <div className="text-center text-gray-500 py-12">No questions available</div>
-          )}
-        </div>
-
-        <div className="flex items-center justify-between px-4 py-3 bg-white border-t border-gray-200 flex-shrink-0">
-          <div className="flex gap-2">
-            <button
-              onClick={handleMarkForReview}
-              className="px-3 py-2 bg-white rounded hover:bg-blue-50 font-medium text-xs"
-              style={{ border: '2px solid #5B86C5', color: '#5B86C5' }}
-            >
-              Mark for Review & Next
-            </button>
-            <button
-              onClick={handleClearResponse}
-              className="px-3 py-2 bg-white rounded hover:bg-gray-50 font-medium text-xs"
-              style={{ border: '2px solid #757575', color: '#757575' }}
-            >
-              Clear Response
-            </button>
-
-            {!testConfig?.is_ranked && (
-              <button
-                onClick={handleResetTest}
-                disabled={submitting}
-                className="px-3 py-2 bg-white rounded hover:bg-red-50 font-medium text-xs disabled:opacity-50"
-                style={{ border: '2px solid #C62828', color: '#C62828' }}
-              >
-                Reset Test
-              </button>
-            )}
-          </div>
-
-          <div className="flex gap-2">
-            <button
-              onClick={handleSaveAndNext}
-              disabled={isLastQuestionOfLastSection()}
-              className="px-3 py-2 text-white rounded font-medium disabled:opacity-50 text-xs"
-              style={{ backgroundColor: '#5B86C5' }}
-            >
-              Save & Next
-            </button>
-            <button
-              onClick={handleSubmitTest}
-              disabled={submitting}
-              className="px-3 py-2 text-white rounded font-medium disabled:opacity-50 text-xs"
-              style={{ backgroundColor: '#2F5FA7' }}
-            >
-              {submitting ? 'Submitting...' : 'Submit'}
-            </button>
-          </div>
+    <div className="nta">
+      <div className="nta-topbar">
+        <div className="nta-topbar-title">{(testConfig?.series || testConfig?.title || 'JEEGPT Test Series').toUpperCase()}</div>
+        <div className="nta-topbar-links">
+          <button type="button" onClick={() => setPanel('instructions')}><span className="nta-dot nta-dot-blue">i</span>Instructions</button>
+          <button type="button" onClick={() => setPanel('paper')}><span className="nta-dot nta-dot-green">&#9636;</span>Question Paper</button>
         </div>
       </div>
 
-      <div className="overflow-y-auto border-l h-screen" style={{ width: '300px', backgroundColor: '#EAF6FA', borderLeftColor: '#D0D0D0' }}>
-        <div style={{ padding: '12px', fontFamily: '"Segoe UI", Arial, Helvetica, sans-serif' }}>
-          
-          <div className="p-3 bg-white rounded-lg shadow-sm" style={{ border: '1px solid #E0E0E0', marginBottom: '16px' }}>
-            <div style={{ fontSize: '11px', color: '#666666', marginBottom: '4px' }}>
-              Your photograph appears here
-            </div>
-            <div style={{ fontSize: '11px', color: '#1E88E5', cursor: 'pointer' }}>
-              Profile
-            </div>
+      <div className="nta-body">
+        <div className="nta-main">
+          <div className="nta-pillrow">
+            <div className="nta-pill">{testConfig?.title || 'Test'}<span className="nta-info nta-info-white">i</span></div>
           </div>
 
-          <div className="mb-4">
-            <div className="flex" style={{ gap: '12px', marginBottom: '6px' }}>
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#3CB44B',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    clipPath: 'polygon(0% 0%, 100% 0%, 100% 75%, 50% 100%, 0% 75%)',
-                    borderRadius: '4px 4px 0 0'
-                  }}
+          <div className="nta-sectionhead">
+            <span className="nta-sections-label">Sections</span>
+            <span className="nta-timeleft">Time Left : {formatClock(timeLeft)}</span>
+          </div>
+          <div className="nta-tabs-wrap">
+            <button type="button" className="nta-tab-arrow" onClick={() => scrollTabs(-1)} aria-label="Previous sections">&#8249;</button>
+            <div className="nta-tabs" ref={tabsRef}>
+              {sections.map((sec, index) => (
+                <button
+                  key={sec.id}
+                  type="button"
+                  onClick={() => handleSectionChange(index)}
+                  className={`nta-tab ${activeSection === index ? 'nta-tab-active' : ''}`}
                 >
-                  {answeredCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Answered</span>
-              </div>
-
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#E4572E',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    clipPath: 'polygon(0% 0%, 100% 0%, 100% 75%, 50% 100%, 0% 75%)',
-                    borderRadius: '4px 4px 0 0'
-                  }}
-                >
-                  {notAnsweredCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Not Answered</span>
-              </div>
+                  {sec.section_name}
+                  <span className={`nta-info ${activeSection === index ? 'nta-info-white' : 'nta-info-blue'}`}>i</span>
+                </button>
+              ))}
             </div>
-
-            <div className="flex" style={{ gap: '12px', marginBottom: '6px' }}>
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#F2F2F2',
-                    color: '#4A4A4A',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    borderRadius: '4px',
-                    border: '1px solid #BDBDBD'
-                  }}
-                >
-                  {notVisitedCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Not Visited</span>
-              </div>
-
-              <div className="flex items-center" style={{ gap: '6px' }}>
-                <div 
-                  className="flex items-center justify-center text-white font-bold"
-                  style={{ 
-                    width: '26px', 
-                    height: '26px',
-                    backgroundColor: '#5A2CA0',
-                    fontSize: '12px',
-                    fontWeight: '700',
-                    borderRadius: '50%'
-                  }}
-                >
-                  {markedOnlyCount}
-                </div>
-                <span style={{ fontSize: '11px', color: '#333333', fontWeight: '500' }}>Marked for Review</span>
-              </div>
-            </div>
-
-            <div className="flex items-center" style={{ gap: '6px' }}>
-              <div 
-                className="relative flex items-center justify-center text-white font-bold"
-                style={{ 
-                  width: '26px', 
-                  height: '26px',
-                  backgroundColor: '#5A2CA0',
-                  fontSize: '12px',
-                  fontWeight: '700',
-                  borderRadius: '50%'
-                }}
-              >
-                {answeredMarkedCount}
-                <div 
-                  className="absolute flex items-center justify-center rounded-full"
-                  style={{
-                    width: '10px',
-                    height: '10px',
-                    backgroundColor: '#00C853',
-                    bottom: '1px',
-                    right: '1px',
-                    fontSize: '7px',
-                    fontWeight: 'bold',
-                    color: 'white'
-                  }}
-                >
-                  ✓
-                </div>
-              </div>
-              <div style={{ fontSize: '10px', color: '#333333', fontWeight: '500', lineHeight: '1.3' }}>
-                Answered & Marked for Review
-                <div style={{ fontSize: '9px', color: '#666666', fontWeight: '400' }}>
-                  (will be considered for evaluation)
-                </div>
-              </div>
-            </div>
+            <button type="button" className="nta-tab-arrow" onClick={() => scrollTabs(1)} aria-label="More sections">&#8250;</button>
           </div>
 
-          {sections.length > 0 ? (
-            <div 
-              className="text-white font-bold"
-              style={{ 
-                backgroundColor: '#5B86C5',
-                fontSize: '15px',
-                fontWeight: '700',
-                padding: '10px 12px',
-                marginBottom: '8px',
-                height: '36px',
-                display: 'flex',
-                alignItems: 'center'
-              }}
-            >
-              {sections[activeSection]?.section_name || 'Section'}
+          {currentQuestion && (
+            <div className="nta-typestrip">
+              <span>Question Type: <b>{typeLabel}</b></span>
+              <span>
+                Marks for correct answer: <b className="nta-green">{Number(currentQuestion.positive_marks)}</b>
+                <span className="nta-sep">|</span>
+                Negative Marks: <b className="nta-red">{negMarks ? `-${negMarks.toFixed(1)}` : '0'}</b>
+              </span>
             </div>
-          ) : (
-            currentQuestion && (
-              <div 
-                className="text-white font-bold"
-                style={{ 
-                  backgroundColor: '#5B86C5',
-                  fontSize: '15px',
-                  fontWeight: '700',
-                  padding: '10px 12px',
-                  marginBottom: '8px',
-                  height: '36px',
-                  display: 'flex',
-                  alignItems: 'center'
-                }}
-              >
-                {currentQuestion.subject || 'Subject'}
-              </div>
-            )
           )}
 
-          <div 
-            style={{ 
-              fontSize: '13px', 
-              fontWeight: '600', 
-              color: '#222222',
-              marginBottom: '8px'
-            }}
-          >
-            Choose a Question
+          <div className="nta-pane" ref={paneRef} style={watermark ? { backgroundImage: watermark } : undefined}>
+            {currentQuestion ? (
+              <MathRenderer key={currentQuestion.id}>
+                <div className="nta-qrow">
+                  <span className="nta-qno">Question No. {posInSection}</span>
+                  <span className="nta-qid">#q{posInSection}</span>
+                  <button type="button" className="nta-down" onClick={scrollQuestionDown} aria-label="Scroll down">&#8595;</button>
+                </div>
+
+                {section && <SectionInstructions section={section} />}
+
+                <div className="nta-question">
+                  <MathText text={currentQuestion.question_text || ''} />
+                </div>
+
+                {currentQuestion.question_image_url && (
+                  <div className="nta-qimage">
+                    <img
+                      src={currentQuestion.question_image_url}
+                      alt="Question"
+                      onError={(e) => e.target.style.display = 'none'}
+                    />
+                  </div>
+                )}
+
+                {(currentQuestion.question_type === 'mcq' || currentQuestion.question_type === 'multiple_correct') && (
+                  <QuestionOptions
+                    question={currentQuestion}
+                    selectedAnswer={answers[currentQuestion.id]}
+                    onSelect={handleAnswerSelect}
+                  />
+                )}
+
+                {currentQuestion.question_type === 'numerical' && (
+                  <NumericalInput value={numericalInput} onChange={setNumericalInput} />
+                )}
+              </MathRenderer>
+            ) : (
+              <div className="nta-empty">No questions available</div>
+            )}
           </div>
 
+          <div className="nta-actions">
+            <div className="nta-actions-left">
+              <button type="button" className="nta-btn" onClick={handleMarkForReview}>Mark for Review &amp; Next</button>
+              <button type="button" className="nta-btn" onClick={handleClearResponse}>Clear Response</button>
+              <button type="button" className="nta-btn" onClick={handleBack} disabled={currentQuestionIndex === 0}>Back</button>
+            </div>
+            <div className="nta-actions-right">
+              <button type="button" className="nta-btn nta-btn-blue" onClick={handleSaveAndNext} disabled={isLastQuestionOfLastSection()}>Save &amp; Next</button>
+              <button type="button" className="nta-btn nta-btn-blue" onClick={handleSubmitTest} disabled={submitting}>{submitting ? 'Submitting...' : 'Submit'}</button>
+            </div>
+          </div>
+        </div>
 
+        <aside className="nta-side" ref={sideRef}>
+          <div className="nta-profile">
+            <div className="nta-avatar">
+              <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="8" r="4.2" fill="#8a8a8a" /><path d="M3.5 21c0-4.4 3.8-7.2 8.5-7.2s8.5 2.8 8.5 7.2z" fill="#8a8a8a" /></svg>
+            </div>
+            <div className="nta-name">{profileName || 'Candidate'}</div>
+          </div>
 
-          {/* ✅ MAIN FIX: Use getCurrentSectionQuestions instead of questions */}
-          <div className="grid grid-cols-4" style={{ gap: '8px 8px', marginBottom: '16px' }}>
-            {getCurrentSectionQuestions.map((question, sectionIndex) => {
+          <div className="nta-legend">
+            <div className="nta-legend-item"><span className="nta-badge nta-answered">{answeredCount}</span>Answered</div>
+            <div className="nta-legend-item"><span className="nta-badge nta-notanswered">{notAnsweredCount}</span>Not Answered</div>
+            <div className="nta-legend-item"><span className="nta-badge nta-notvisited">{notVisitedCount}</span>Not Visited</div>
+            <div className="nta-legend-item"><span className="nta-badge nta-marked">{markedOnlyCount}</span>Marked for Review</div>
+            <div className="nta-legend-item nta-legend-wide">
+              <span className="nta-badge nta-marked nta-answeredmarked">{answeredMarkedCount}</span>
+              Answered &amp; Marked for Review (will also be evaluated)
+            </div>
+          </div>
+
+          <div className="nta-side-section">{section?.section_name || currentQuestion?.subject || 'Section'}</div>
+          <div className="nta-choose">Choose a Question</div>
+
+          <div className="nta-palette">
+            {sectionQs.map((question, i) => {
               const globalIndex = questions.findIndex(q => q.id === question.id);
               const status = getQuestionStatus(question);
-              const isAnsweredMarked = status === 'answered-marked';
-              const isCurrentQuestion = currentQuestionIndex === globalIndex;
-
-              let bgColor = '#F2F2F2';
-              let textColor = '#4A4A4A';
-              let useShield = false;
-              
-              if (status === 'answered') {
-                bgColor = '#3CB44B';
-                textColor = '#FFFFFF';
-                useShield = true;
-              } else if (status === 'not-answered') {
-                bgColor = '#E4572E';
-                textColor = '#FFFFFF';
-                useShield = true;
-              } else if (status === 'marked' || status === 'answered-marked') {
-                bgColor = '#5A2CA0';
-                textColor = '#FFFFFF';
-                useShield = true;
-              } else if (status === 'not-visited') {
-                bgColor = '#F2F2F2';
-                textColor = '#4A4A4A';
-                useShield = false;
-              }
-
+              const cls = {
+                'answered': 'nta-answered',
+                'not-answered': 'nta-notanswered',
+                'marked': 'nta-marked',
+                'answered-marked': 'nta-marked nta-answeredmarked',
+                'not-visited': 'nta-notvisited'
+              }[status];
               return (
                 <button
                   key={question.id}
+                  type="button"
                   onClick={() => handleQuestionClick(globalIndex)}
-                  className={`relative flex items-center justify-center font-bold transition-all hover:opacity-90 ${
-                    isCurrentQuestion ? 'ring-2 ring-offset-1 ring-blue-500' : ''
-                  }`}
-                  style={{
-                    width: '52px',
-                    height: '52px',
-                    fontSize: '16px',
-                    fontWeight: '700',
-                    borderRadius: '6px',
-                    backgroundColor: bgColor,
-                    color: textColor,
-                    border: '1px solid #BDBDBD',
-                    clipPath: useShield ? 'polygon(0% 0%, 100% 0%, 100% 75%, 50% 100%, 0% 75%)' : 'none'
-                  }}
+                  className={`nta-badge nta-badge-lg ${cls} ${currentQuestionIndex === globalIndex ? 'nta-current' : ''}`}
                 >
-                  {sectionIndex + 1}
-                  {isAnsweredMarked && (
-                    <div 
-                      className="absolute flex items-center justify-center rounded-full"
-                      style={{
-                        width: '16px',
-                        height: '16px',
-                        backgroundColor: '#00C853',
-                        bottom: '4px',
-                        right: '4px',
-                        fontSize: '10px',
-                        fontWeight: 'bold',
-                        color: 'white'
-                      }}
-                    >
-                      ✓
-                    </div>
-                  )}
+                  {i + 1}
                 </button>
               );
             })}
           </div>
+        </aside>
+      </div>
 
-          <div className="flex justify-center">
-            <button 
-              onClick={() => {
-                const palette = document.querySelector('[style*="width: 300px"]');
-                if (palette) palette.scrollTop = 0;
-              }}
-              className="flex items-center justify-center text-white rounded-full transition-all shadow-md hover:opacity-90"
-              style={{ 
-                width: '40px', 
-                height: '40px',
-                backgroundColor: '#5B86C5'
-              }}
-            >
-              <ChevronUp size={20} />
-            </button>
+      {panel && (
+        <div className="nta-modal-bg" onClick={() => setPanel(null)}>
+          <div className="nta-modal" onClick={(e) => e.stopPropagation()}>
+            <div className="nta-modal-head">
+              <span>{panel === 'instructions' ? 'Instructions' : 'Question Paper'}</span>
+              <button type="button" onClick={() => setPanel(null)} aria-label="Close">&#10005;</button>
+            </div>
+            <div className="nta-modal-body">
+              {panel === 'instructions' ? (
+                <>
+                  {testConfig?.instructions ? <MathText text={testConfig.instructions} /> : (
+                    <ul className="nta-ul">
+                      <li>The clock is set at the server. The countdown timer at the top right shows the time left to complete the test. When it reaches zero, the test ends by itself.</li>
+                      <li>Click a question number in the palette to go to that question directly.</li>
+                      <li>Click <b>Save &amp; Next</b> to save your answer and go to the next question.</li>
+                      <li>Click <b>Mark for Review &amp; Next</b> to mark the question for review and go to the next one. An answered question that is marked for review will also be evaluated.</li>
+                      <li>Click <b>Clear Response</b> to remove the answer to the current question.</li>
+                    </ul>
+                  )}
+                  {sections.map((sec) => <SectionInstructions key={sec.id} section={sec} />)}
+                  {!testConfig?.is_ranked && (
+                    <button type="button" className="nta-btn nta-btn-red" onClick={handleResetTest} disabled={submitting}>Reset Test</button>
+                  )}
+                </>
+              ) : (
+                sections.map((sec) => (
+                  <div key={sec.id} className="nta-paper-section">
+                    <div className="nta-side-section">{sec.section_name}</div>
+                    {sec.questions.map((q, i) => (
+                      <div key={q.id} className="nta-paper-q">
+                        <div className="nta-qno">Question No. {i + 1}</div>
+                        <MathText text={q.question_text || ''} />
+                        {q.question_image_url && <img src={q.question_image_url} alt="" style={{ maxWidth: '100%' }} />}
+                        {q.options.length > 0 && (
+                          <ol className="nta-paper-opts">
+                            {q.options.map((o) => (
+                              <li key={o.id}>
+                                <span>({o.option_label})</span>
+                                <div>{o.option_text && <MathText text={o.option_text} />}{o.option_image_url && <img src={o.option_image_url} alt="" />}</div>
+                              </li>
+                            ))}
+                          </ol>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                ))
+              )}
+            </div>
           </div>
         </div>
-      </div>
+      )}
     </div>
   );
 }
 
+// "179:47" style clock, as on the NTA screen.
+function formatClock(seconds) {
+  const m = Math.floor(seconds / 60);
+  const s = seconds % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
 
-// ✅ FIXED: QuestionOptions component with key prop to prevent blink
+// The bordered box above each question: section name, maximum marks and marking scheme.
+function SectionInstructions({ section }) {
+  const qs = section.questions;
+  const max = qs.reduce((sum, q) => sum + (Number(q.positive_marks) || 0), 0);
+  const first = qs[0] || {};
+  const pos = Number(first.positive_marks) || 4;
+  const neg = Math.abs(Number(first.negative_marks) || 0);
+  const kind = first.server_type;
+  const count = qs.length;
+  return (
+    <div className="nta-instr">
+      <div className="nta-instr-title">{section.section_name} (Maximum Marks: {max})</div>
+      {section.instructions ? (
+        <MathText text={section.instructions} />
+      ) : (
+        <>
+          <ul className="nta-ul">
+            <li>This section contains <b>{count}</b> question{count === 1 ? '' : 's'}.</li>
+            {kind === 'single' && <li>Each question has 4 options A, B, C, D. <b>ONLY ONE</b> of these 4 options is the correct answer.</li>}
+            {kind === 'single' && <li>For each question, choose the option corresponding to the correct answer.</li>}
+            {kind === 'multiple' && <li>Each question has 4 options A, B, C, D. <b>ONE OR MORE THAN ONE</b> of these 4 options is (are) the correct answer(s).</li>}
+            {kind === 'multiple' && <li>For each question, choose the option(s) corresponding to (all) the correct answer(s).</li>}
+            {(kind === 'integer' || kind === 'numerical') && <li>The answer to each question is a <b>NUMERICAL VALUE</b>.</li>}
+            {(kind === 'integer' || kind === 'numerical') && <li>For each question, enter the correct numerical value of the answer in the place designated to enter the answer.</li>}
+            <li>Answer to each question will be evaluated <u>according to the following marking scheme</u>:</li>
+          </ul>
+          <div className="nta-scheme">
+            {kind === 'single' && <div>Full Marks : <b>+{pos}</b> If <b>ONLY</b> the correct option is chosen</div>}
+            {kind === 'multiple' && <div>Full Marks : <b>+{pos}</b> If <b>ONLY</b> (all) the correct option(s) is(are) chosen</div>}
+            {(kind === 'integer' || kind === 'numerical') && <div>Full Marks : <b>+{pos}</b> If <b>ONLY</b> the correct numerical value is entered</div>}
+            {neg > 0 ? (
+              <>
+                <div>Zero Marks : <b>0</b> If the question is unanswered</div>
+                <div>Negative Marks : <b>-{neg}</b> In all other cases.</div>
+              </>
+            ) : (
+              <div>Zero Marks : <b>0</b> In all other cases.</div>
+            )}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 const QuestionOptions = memo(function QuestionOptions({ question, selectedAnswer, onSelect }) {
   const options = question.options || [];
   const multiple = question.question_type === 'multiple_correct';
 
   if (!options.length) {
-    return <div className="text-red-500 text-sm py-2">No options available</div>;
+    return <div className="nta-empty">No options available</div>;
   }
 
   return (
-    <MathRenderer>
-      <div className="space-y-1">
-        {multiple && <p className="text-xs text-gray-500 mb-1">One or more options may be correct. Select all that apply.</p>}
-        {options.map((option) => {
-          const checked = multiple ? (selectedAnswer || '').includes(option.option_label) : selectedAnswer === option.option_label;
-          return (
-            <label
-              key={option.id}
-              className="flex items-start gap-2 px-2 py-1.5 rounded cursor-pointer transition-colors hover:bg-[#F3F7FD] nta-option"
-              style={{ backgroundColor: checked ? '#EAF1FB' : undefined }}
-            >
-              <input
-                type={multiple ? 'checkbox' : 'radio'}
-                name={`question-${question.id}`}
-                checked={checked}
-                onChange={() => onSelect(option.option_label)}
-                className="mt-1 w-3.5 h-3.5 shrink-0 cursor-pointer"
-              />
-              <span className="font-semibold shrink-0" style={{ fontSize: '14px' }}>
-                {option.option_label}.
-              </span>
-              <div className="flex-1 min-w-0 legacy-light" style={{ fontSize: '14px', color: '#000000' }}>
-                {option.option_text && <MathText text={option.option_text} />}
-                {option.option_image_url && (
-                  <img 
-                    src={option.option_image_url} 
-                    alt={`Option ${option.option_label}`}
-                    style={{ maxWidth: '260px', maxHeight: '160px', height: 'auto' }}
-                    onError={(e) => e.target.style.display = 'none'}
-                  />
-                )}
-              </div>
-            </label>
-          );
-        })}
-      </div>
-    </MathRenderer>
+    <div className="nta-options">
+      {options.map((option) => {
+        const checked = multiple ? (selectedAnswer || '').includes(option.option_label) : selectedAnswer === option.option_label;
+        return (
+          <label key={option.id} className="nta-option">
+            <input
+              type={multiple ? 'checkbox' : 'radio'}
+              name={`question-${question.id}`}
+              checked={checked}
+              onChange={() => onSelect(option.option_label)}
+            />
+            <div className="nta-option-body">
+              {option.option_text && <MathText text={option.option_text} />}
+              {option.option_image_url && (
+                <img
+                  src={option.option_image_url}
+                  alt={`Option ${option.option_label}`}
+                  onError={(e) => e.target.style.display = 'none'}
+                />
+              )}
+            </div>
+          </label>
+        );
+      })}
+    </div>
   );
 });
 
 const NumericalInput = memo(function NumericalInput({ value, onChange }) {
   return (
-    <div className="mt-4">
-      <label className="block text-sm font-medium mb-2 text-gray-700">
-Enter your numerical answer:
-</label>
-<input
-type="text"
-value={value}
-onChange={(e) => onChange(e.target.value)}
-placeholder="Type your answer"
-className="px-4 py-2 border-2 border-gray-300 rounded focus:outline-none"
-style={{ fontSize: '14px', width: '250px' }}
-onFocus={(e) => e.target.style.borderColor = '#5B86C5'}
-onBlur={(e) => e.target.style.borderColor = '#D0D0D0'}
-/>
-</div>
-);
+    <div className="nta-numerical">
+      <input
+        type="text"
+        inputMode="decimal"
+        value={value}
+        onChange={(e) => onChange(e.target.value.replace(/[^0-9.\-]/g, ''))}
+        placeholder="Enter your answer"
+        aria-label="Numerical answer"
+      />
+    </div>
+  );
 });
-

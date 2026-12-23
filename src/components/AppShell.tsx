@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { BarChart3, BookOpen, Bot, Home, LayoutDashboard, LogOut, Menu, Shield, Trophy, User as UserIcon, X } from "lucide-react";
+import { BarChart3, BookOpen, Bot, Home, LayoutDashboard, LogOut, Menu, Shield, Target, Trophy, User as UserIcon, X } from "lucide-react";
 import { Logo } from "./Logo";
 import { useSession } from "@/hooks/useSession";
 import { supabaseBrowser } from "@/lib/supabase/client";
@@ -11,6 +11,7 @@ import { supabaseBrowser } from "@/lib/supabase/client";
 const NAV = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { href: "/contests", label: "Tests", icon: Trophy },
+  { href: "/strike-zone", label: "Strike Zone", icon: Target },
   { href: "/practice", label: "Practice", icon: BookOpen },
   { href: "/ai-practice", label: "AI practice", icon: Bot },
   { href: "/history", label: "Insights", icon: BarChart3 },

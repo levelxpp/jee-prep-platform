@@ -1,5 +1,5 @@
-import PracticeRoute from "@/legacy/PracticeRoute";
+import StrikeZone from "@/components/ult/StrikeZone";
 
 export default function Page() {
-  return <PracticeRoute />;
+  return <StrikeZone />;
 }

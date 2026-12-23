@@ -1,5 +1,5 @@
-import DashboardRoute from "@/legacy/DashboardRoute";
+import GrowthDashboard from "@/components/ult/GrowthDashboard";
 
 export default function Page() {
-  return <DashboardRoute />;
+  return <GrowthDashboard />;
 }

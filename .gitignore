@@ -45,3 +45,4 @@ next-env.d.ts
 # Netlify
 .netlify
 pyq-import/
+!.env.production

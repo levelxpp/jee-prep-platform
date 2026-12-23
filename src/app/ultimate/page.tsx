@@ -200,10 +200,10 @@ export default function GrowthDashboard() {
 
 function RatingChart({ history }: { history: Overview["history"] }) {
   if (history.length < 2) {
-    return <div className="chart-empty">Your rating graph appears after drills on two different days. Every Chemistry answer moves your rating.</div>;
+    return <div className="chart-empty">Your rating graph appears after drills on two different days. Everyone starts at 0; every Chemistry answer moves your rating.</div>;
   }
   const values = history.map((h) => h.rating);
-  const lo = Math.floor((Math.min(...values) - 20) / 20) * 20;
+  const lo = Math.max(0, Math.floor((Math.min(...values) - 20) / 20) * 20);
   const hi = Math.ceil((Math.max(...values) + 20) / 20) * 20;
   return (
     <div className="chart-wrap">

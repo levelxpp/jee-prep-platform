@@ -1,5 +1,5 @@
-import GrowthDashboard from "@/components/ult/GrowthDashboard";
+import CommandCenter from "@/components/jg/CommandCenter";
 
 export default function Page() {
-  return <GrowthDashboard />;
+  return <CommandCenter />;
 }

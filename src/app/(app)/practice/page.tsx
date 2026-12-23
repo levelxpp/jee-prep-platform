@@ -3,10 +3,9 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { Play, Trash2 } from "lucide-react";
+import { BookOpen, Check, Play, Trash2 } from "lucide-react";
 import { supabaseBrowser } from "@/lib/supabase/client";
 import { errorMessage, formatDate, questionTypeLabel, subjectColor } from "@/lib/format";
-import { ErrorBox, PageTitle, Spinner } from "@/components/ui";
 
 interface Options {
   total: number;
@@ -80,79 +79,96 @@ export default function PracticePage() {
     loadTests();
   }
 
-  if (!opts && !error) return <Spinner />;
+  if (!opts && !error) return <div className="jg-skel" style={{ height: 420, marginTop: 18 }} />;
 
   return (
     <>
-      <PageTitle title="Custom practice" subtitle={`Build a timed test from ${opts?.total ?? 0} questions by subject, chapter, difficulty and type.`} />
-      {error && <div className="mb-6"><ErrorBox message={error} /></div>}
+      <div className="jg-head">
+        <div>
+          <h1 className="jg-h1">Paper builder</h1>
+          <div className="jg-sub">Make a timed paper from {opts?.total ?? 0} questions by subject, chapter, difficulty and type. It opens in the exam interface and lands in Insights.</div>
+        </div>
+      </div>
+      {error && <div className="jg-error" style={{ marginBottom: 16 }}>{error}</div>}
       {opts && (
-        <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
-          <div className="card space-y-7 p-6">
-            <div>
-              <p className="label">Subjects</p>
-              <div className="flex flex-wrap gap-2">
+        <div className="jg-sz" style={{ marginTop: 0 }}>
+          <div className="jg-panel">
+            <div className="jg-step">
+              <div className="jg-step-head"><span className={`jg-step-n${subjects.length ? " done" : ""}`}>1</span><div><div className="jg-step-t">Subjects</div><div className="jg-step-s">{subjects.length ? `${subjects.length} picked` : "All subjects if you pick none"}</div></div></div>
+              <div className="jg-src-chips">
                 {opts.subjects.map((s) => (
-                  <button key={s.subject} onClick={() => { setSubjects(toggle(subjects, s.subject)); setChapters([]); }}
-                    className={`chip !px-3 !py-1.5 ${subjects.includes(s.subject) ? "!border-accent !text-slate-900" : ""}`}>
-                    <span className="h-2 w-2 rounded-full" style={{ background: subjectColor(s.subject) }} /> {s.subject} ({s.count})
+                  <button key={s.subject} onClick={() => { setSubjects(toggle(subjects, s.subject)); setChapters([]); }} className={`jg-src${subjects.includes(s.subject) ? " on" : ""}`}>
+                    <span className="jg-dot" style={{ background: subjectColor(s.subject) }} /> {s.subject} <small>{s.count}</small>
                   </button>
                 ))}
               </div>
             </div>
-            <div>
-              <p className="label">Chapters {chapters.length ? `(${chapters.length} selected)` : "(all)"}</p>
-              <div className="flex max-h-56 flex-wrap gap-2 overflow-y-auto">
-                {visibleChapters.map((c) => (
-                  <button key={c.subject + c.chapter} onClick={() => setChapters(toggle(chapters, c.chapter))}
-                    className={`chip ${chapters.includes(c.chapter) ? "!border-accent !text-slate-900" : ""}`}>{c.chapter} ({c.count})</button>
-                ))}
+            <div className="jg-step">
+              <div className="jg-step-head"><span className={`jg-step-n${chapters.length ? " done" : ""}`}>2</span><div><div className="jg-step-t">Chapters</div><div className="jg-step-s">{chapters.length ? `${chapters.length} picked` : "All chapters if you pick none"}</div></div>
+                {chapters.length > 0 && <div className="jg-step-act"><button className="jg-btn jg-btn-quiet jg-btn-sm" onClick={() => setChapters([])}>Clear</button></div>}</div>
+              <div className="jg-pick-list">
+                {visibleChapters.map((c) => {
+                  const on = chapters.includes(c.chapter);
+                  return (
+                    <button key={c.subject + c.chapter} onClick={() => setChapters(toggle(chapters, c.chapter))} className={`jg-pick${on ? " on" : ""}`}>
+                      <span className="jg-check">{on && <Check size={12} strokeWidth={3} />}</span>
+                      <span className="jg-pick-name">{c.chapter}</span><span className="jg-pick-count">{c.count}</span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
-            <div className="grid gap-6 sm:grid-cols-2">
-              <div>
-                <p className="label">Difficulty</p>
-                <div className="flex flex-wrap gap-2">
+            <div className="jg-step">
+              <div className="jg-step-head"><span className="jg-step-n done">3</span><div><div className="jg-step-t">Difficulty and type</div><div className="jg-step-s">Optional filters</div></div></div>
+              <div className="jg-rules">
+                <div><span className="jg-label">Difficulty</span><div className="jg-src-chips">
                   {opts.difficulties.map((d) => (
-                    <button key={d.difficulty} onClick={() => setDifficulties(toggle(difficulties, d.difficulty))}
-                      className={`chip capitalize ${difficulties.includes(d.difficulty) ? "!border-accent !text-slate-900" : ""}`}>{d.difficulty} ({d.count})</button>
-                  ))}
-                </div>
-              </div>
-              <div>
-                <p className="label">Question type</p>
-                <div className="flex flex-wrap gap-2">
+                    <button key={d.difficulty} onClick={() => setDifficulties(toggle(difficulties, d.difficulty))} className={`jg-src${difficulties.includes(d.difficulty) ? " on" : ""}`} style={{ textTransform: "capitalize" }}>{d.difficulty} <small>{d.count}</small></button>
+                  ))}</div></div>
+                <div><span className="jg-label">Question type</span><div className="jg-src-chips">
                   {opts.types.map((t) => (
-                    <button key={t.type} onClick={() => setTypes(toggle(types, t.type))}
-                      className={`chip ${types.includes(t.type) ? "!border-accent !text-slate-900" : ""}`}>{questionTypeLabel(t.type)} ({t.count})</button>
-                  ))}
-                </div>
+                    <button key={t.type} onClick={() => setTypes(toggle(types, t.type))} className={`jg-src${types.includes(t.type) ? " on" : ""}`}>{questionTypeLabel(t.type)} <small>{t.count}</small></button>
+                  ))}</div></div>
               </div>
             </div>
           </div>
-          <div className="card h-fit space-y-4 p-6">
-            <div><label className="label">Name (optional)</label><input className="input" maxLength={80} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Conics revision" /></div>
-            <div><label className="label">Questions: {count}</label><input type="range" min={1} max={90} value={count} onChange={(e) => setCount(Number(e.target.value))} className="w-full accent-blue-500" /></div>
-            <div><label className="label">Time: {minutes} minutes</label><input type="range" min={5} max={180} step={5} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} className="w-full accent-blue-500" /></div>
-            <button onClick={create} disabled={busy} className="btn btn-primary w-full !py-3"><Play size={16} /> {busy ? "Building..." : "Start practice"}</button>
-            <p className="text-xs text-muted">Questions are picked at random from those that match. Live contest questions are never included.</p>
-          </div>
+
+          <aside className="jg-ticket">
+            <div className="jg-ticket-card">
+              <div className="jg-ticket-top">
+                <small>Your paper</small>
+                <div className="jg-ticket-n num">{count}<em>questions</em></div>
+              </div>
+              <div className="jg-ticket-tear" />
+              <div className="jg-ticket-body">
+                <label className="jg-label" htmlFor="pp-name">Name (optional)</label>
+                <input id="pp-name" className="jg-input" maxLength={80} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Conics revision" />
+                <label className="jg-label" style={{ marginTop: 14 }}>Questions: {count}</label>
+                <input type="range" min={1} max={90} value={count} onChange={(e) => setCount(Number(e.target.value))} className="jg-range" aria-label="Questions" />
+                <label className="jg-label" style={{ marginTop: 10 }}>Time: {minutes} minutes</label>
+                <input type="range" min={5} max={180} step={5} value={minutes} onChange={(e) => setMinutes(Number(e.target.value))} className="jg-range" aria-label="Minutes" />
+                <button onClick={create} disabled={busy} className="jg-btn jg-btn-primary jg-btn-lg jg-btn-block" style={{ marginTop: 16 }}><Play size={16} /> {busy ? "Building…" : "Start paper"}</button>
+                <div className="jg-ticket-note">Questions are picked at random from those that match. Live contest questions are never included.</div>
+              </div>
+            </div>
+          </aside>
         </div>
       )}
       {tests.length > 0 && (
-        <section className="mt-10">
-          <h2 className="mb-4 font-bold">My practice tests</h2>
-          <div className="card divide-y divide-line">
+        <section className="jg-panel jg-panel-pad jg-section">
+          <div className="jg-panel-head"><div><h2 className="jg-h2">My papers</h2><div className="jg-h2-sub">Results are in <Link href="/history" style={{ color: "var(--brand)", fontWeight: 600 }}>Insights</Link>.</div></div></div>
+          <div className="jg-rows">
             {tests.map((t) => (
-              <div key={t.id} className="flex items-center gap-3 p-4 text-sm">
-                <span className="flex-1 font-medium">{t.name}</span>
-                <span className="text-muted">{t.question_ids.length} Q · {t.duration_minutes} min · {formatDate(t.created_at)}</span>
-                <button onClick={() => startExisting(t.id)} className="btn btn-ghost !px-3 !py-1.5"><Play size={14} /> Start</button>
-                <button onClick={() => remove(t.id)} className="text-muted hover:text-red-400" aria-label="Delete"><Trash2 size={16} /></button>
+              <div key={t.id} className="jg-row" style={{ gridTemplateColumns: "46px minmax(0,1fr) auto" }}>
+                <span className="jg-row-no"><BookOpen size={18} /></span>
+                <div style={{ minWidth: 0 }}><div className="jg-row-title">{t.name}</div><div className="jg-row-meta"><span>{t.question_ids.length} questions</span><span>{t.duration_minutes} min</span><span>{formatDate(t.created_at)}</span></div></div>
+                <div className="jg-row-acts">
+                  <button onClick={() => startExisting(t.id)} className="jg-btn jg-btn-ghost jg-btn-sm"><Play size={13} /> Start</button>
+                  <button onClick={() => remove(t.id)} className="jg-btn jg-btn-quiet jg-btn-sm" aria-label={`Delete ${t.name}`}><Trash2 size={14} /></button>
+                </div>
               </div>
             ))}
           </div>
-          <p className="mt-3 text-xs text-muted">Results of practice tests are in <Link href="/history" className="text-accent">My results</Link>.</p>
         </section>
       )}
     </>

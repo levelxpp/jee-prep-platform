@@ -1,22 +1,15 @@
 "use client";
 
+import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
+import { ArrowLeft, Crown, Medal, Trophy } from "lucide-react";
 import { supabaseBrowser } from "@/lib/supabase/client";
 import { useContests } from "@/hooks/useContests";
-import { EmptyState, ErrorBox, PageTitle, Spinner } from "@/components/ui";
-import { StateBadge } from "@/components/StateBadge";
 import { errorMessage, formatShortDuration } from "@/lib/format";
+import { StatePill } from "@/components/jg/TestBits";
 
-interface Row {
-  rank: number;
-  username: string;
-  full_name: string;
-  score: number;
-  max_score: number;
-  time_spent_seconds: number;
-  is_me: boolean;
-}
+interface Row { rank: number; username: string; full_name: string; score: number; max_score: number; time_spent_seconds: number; is_me: boolean }
 
 export default function LeaderboardPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -35,37 +28,69 @@ export default function LeaderboardPage() {
   useEffect(() => {
     load();
     if (contest?.state !== "live") return;
-    const t = setInterval(load, 15000); // live contests refresh every 15 s
+    const t = setInterval(load, 15000);
     return () => clearInterval(t);
   }, [load, contest?.state]);
 
-  if (contests && !contest) return <ErrorBox message="Contest not found." />;
-  if (error) return <ErrorBox message={error} onRetry={load} />;
-  if (!contest || !rows) return <Spinner />;
+  if (contests && !contest) return <div className="jg-error" style={{ marginTop: 18 }}>Contest not found.</div>;
+  if (error) return <div className="jg-error" style={{ marginTop: 18 }}>{error}</div>;
+  if (!contest || !rows) return <div className="jg-skel" style={{ height: 400, marginTop: 18 }} />;
+
+  const me = rows.find((r) => r.is_me);
+  const top = rows.slice(0, 3);
+  const name = (r: Row) => r.full_name || r.username;
 
   return (
     <>
-      <PageTitle title="Leaderboard" subtitle={contest.title} action={<StateBadge contest={contest} />} />
-      {rows.length === 0 ? (
-        <EmptyState title="No ranked submissions yet" text="Ranks appear as soon as participants submit during the live window." />
-      ) : (
-        <div className="card overflow-x-auto">
-          <table className="w-full text-sm">
-            <thead className="border-b border-line text-left text-xs uppercase tracking-wider text-muted">
-              <tr><th className="p-4">Rank</th><th className="p-4">Student</th><th className="p-4 text-right">Score</th><th className="p-4 text-right">Time</th></tr>
-            </thead>
-            <tbody>
-              {rows.map((r, i) => (
-                <tr key={i} className={`border-b border-line/60 ${r.is_me ? "bg-blue-500/10" : ""}`}>
-                  <td className="p-4 font-bold">{r.rank <= 3 ? ["🥇", "🥈", "🥉"][r.rank - 1] : r.rank}</td>
-                  <td className="p-4"><span className="font-semibold">{r.username}</span>{r.is_me && <span className="ml-2 text-xs text-accent">(you)</span>}</td>
-                  <td className="p-4 text-right font-mono">{r.score} / {r.max_score}</td>
-                  <td className="p-4 text-right text-muted">{formatShortDuration(r.time_spent_seconds)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      <Link href={`/contests/${contest.slug}`} className="jg-btn jg-btn-quiet jg-btn-sm" style={{ marginTop: 14 }}><ArrowLeft size={14} /> {contest.title}</Link>
+      <div className="jg-head" style={{ marginTop: 8 }}>
+        <div>
+          <h1 className="jg-h1">Leaderboard</h1>
+          <div className="jg-sub">{contest.title}. {contest.state === "live" ? "Refreshes every 15 seconds." : `${rows.length} ranked ${rows.length === 1 ? "student" : "students"}.`}</div>
         </div>
+        <StatePill c={contest} />
+      </div>
+
+      {rows.length === 0 ? (
+        <div className="jg-panel"><div className="jg-empty">
+          <span className="jg-empty-icon"><Trophy size={22} /></span>
+          <h3>No ranked submissions yet</h3><p>Ranks appear as soon as students submit during the live window.</p>
+        </div></div>
+      ) : (
+        <>
+          {me && (
+            <div className="jg-ok" style={{ marginBottom: 14, background: "var(--mark-soft)", borderColor: "#f5e19a", color: "var(--ink)" }}>
+              You are <b>#{me.rank}</b> of {rows.length} with <b>{me.score}/{me.max_score}</b> in {formatShortDuration(me.time_spent_seconds)}.
+            </div>
+          )}
+          {top.length === 3 && (
+            <div className="jg-podium">
+              {[top[1], top[0], top[2]].map((r) => (
+                <div key={r.rank} className={`jg-pod p${r.rank}`}>
+                  {r.rank === 1 ? <Crown size={22} color="#c77700" /> : <Medal size={20} color={r.rank === 2 ? "#8a909d" : "#b8693a"} />}
+                  <div className="jg-pod-rank">#{r.rank}</div>
+                  <div className="jg-pod-name">{name(r)}{r.is_me ? " (you)" : ""}</div>
+                  <div className="jg-pod-score">{r.score}/{r.max_score} · {formatShortDuration(r.time_spent_seconds)}</div>
+                </div>
+              ))}
+            </div>
+          )}
+          <div className="jg-panel" style={{ overflowX: "auto" }}>
+            <table className="jg-table">
+              <thead><tr><th style={{ width: 80 }}>Rank</th><th>Student</th><th className="r">Score</th><th className="r">Time</th></tr></thead>
+              <tbody>
+                {rows.map((r) => (
+                  <tr key={`${r.rank}-${r.username}`} className={r.is_me ? "me" : ""}>
+                    <td style={{ fontWeight: 700 }} className="num">#{r.rank}</td>
+                    <td><span style={{ fontWeight: 600 }}>{name(r)}</span> <span style={{ color: "var(--ink-3)" }}>@{r.username}</span>{r.is_me && <span className="jg-pill brand" style={{ marginLeft: 8 }}>You</span>}</td>
+                    <td className="r" style={{ fontWeight: 600 }}>{r.score} / {r.max_score}</td>
+                    <td className="r" style={{ color: "var(--ink-2)" }}>{formatShortDuration(r.time_spent_seconds)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
       )}
     </>
   );

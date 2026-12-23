@@ -42,7 +42,7 @@ export function errorText(e: unknown) {
   if (e && typeof e === "object" && "message" in e) {
     const m = String((e as { message: string }).message);
     if (m.includes("Could not find the function") || m.includes("does not exist")) {
-      return "Ultimate Practice is not set up on the database yet.";
+      return "Personalized training is not set up on the database yet.";
     }
     return m;
   }

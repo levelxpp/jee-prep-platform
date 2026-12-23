@@ -54,7 +54,7 @@ export function UltShell({ children }: { children: React.ReactNode }) {
           <div className="nav-logo">JG</div>
           <div>
             <div className="nav-name">JEEGPT</div>
-            <div className="nav-sub">Adaptive prep workspace</div>
+            <div className="nav-sub">Hyper-Personalized Training</div>
           </div>
         </Link>
         <Link href="/dashboard" className="nav-back"><i className="ti ti-arrow-left" style={{ fontSize: 14 }} /> Back to dashboard</Link>

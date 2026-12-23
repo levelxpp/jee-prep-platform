@@ -1,8 +1,13 @@
 export type DrillSummary = {
   id: string; number: number; title: string; subjects: string[] | null; chapters: string[] | null;
   sources: string[] | null; count: number; duration_min: number; started_at: string; finished_at: string | null;
+  practice_test_id: string; attempt_id: string | null; status: "not_started" | "in_progress" | "submitted";
   correct: number; incorrect: number; partial: number; skipped: number; marks: number; max_marks: number;
+  rating_delta: number | null;
 };
+
+// Drills run in the NTA exam screen as practice tests; analysis and solutions are the usual result pages.
+export const examHref = (d: Pick<DrillSummary, "practice_test_id">) => `/exam/${d.practice_test_id}?type=practice`;
 
 export type SubjectStat = { subject: string; correct: number; wrong: number; skipped: number; accuracy: number | null; rating: number | null };
 

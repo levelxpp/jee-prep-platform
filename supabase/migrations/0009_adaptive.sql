@@ -61,6 +61,7 @@ create table public.adaptive_answers (
   user_after double precision not null,
   question_before double precision not null,
   question_after double precision not null,
+  attempt_id uuid references public.attempts (id) on delete set null,  -- set when it came from a drill
   created_at timestamptz not null default now()
 );
 create index on public.adaptive_answers (user_id, created_at desc);
@@ -254,13 +255,15 @@ begin
 end;
 $$;
 
--- Grades an answer server-side and updates both ratings.
-create or replace function public.adaptive_answer(p_question uuid, p_selected text[], p_numerical text, p_time_ms int)
+-- Grades one answer of a user and updates both ratings. Internal: called by adaptive_answer
+-- (the student's own answer) and by the drill trigger in 0010 (answers of a submitted drill).
+create or replace function public.adaptive_apply(p_user uuid, p_question uuid, p_selected text[], p_numerical text,
+                                                 p_time_ms int, p_attempt uuid default null)
 returns jsonb
 language plpgsql security definer set search_path = ''
 as $$
 declare
-  uid uuid := (select auth.uid());
+  uid uuid := p_user;
   q public.questions;
   ch public.chapters;
   k public.question_keys;
@@ -315,8 +318,8 @@ begin
          correct = correct + (res.outcome = 'correct')::int
    where question_id = q.id;
   insert into public.adaptive_answers (user_id, question_id, chapter_id, outcome, score, silly, time_ms, expected_ms,
-                                       user_before, user_after, question_before, question_after)
-  values (uid, q.id, ch.id, res.outcome, score, v_silly, t, t_exp, ur.rating, nu.rating, qrow.rating, nq.rating);
+                                       user_before, user_after, question_before, question_after, attempt_id)
+  values (uid, q.id, ch.id, res.outcome, score, v_silly, t, t_exp, ur.rating, nu.rating, qrow.rating, nq.rating, p_attempt);
 
   select s.solution_text into sol from public.question_solutions s where s.question_id = q.id;
   return jsonb_build_object(
@@ -332,11 +335,23 @@ begin
 end;
 $$;
 
+-- The student's own answer in single-question adaptive practice.
+create or replace function public.adaptive_answer(p_question uuid, p_selected text[], p_numerical text, p_time_ms int)
+returns jsonb
+language plpgsql security definer set search_path = ''
+as $$
+begin
+  if (select auth.uid()) is null then raise exception 'not signed in'; end if;
+  return public.adaptive_apply((select auth.uid()), p_question, p_selected, p_numerical, p_time_ms, null);
+end;
+$$;
+
 revoke execute on function public.glicko2_update(double precision, double precision, double precision,
   double precision, double precision, double precision) from public, anon, authenticated;
 revoke execute on function public.adaptive_profile(text) from public, anon;
 revoke execute on function public.adaptive_next(text) from public, anon;
 revoke execute on function public.adaptive_answer(uuid, text[], text, int) from public, anon;
+revoke execute on function public.adaptive_apply(uuid, uuid, text[], text, int, uuid) from public, anon, authenticated;
 grant execute on function public.adaptive_profile(text) to authenticated;
 grant execute on function public.adaptive_next(text) to authenticated;
 grant execute on function public.adaptive_answer(uuid, text[], text, int) to authenticated;

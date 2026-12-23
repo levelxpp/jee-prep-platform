@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { supabaseBrowser } from "@/lib/supabase/client";
-import { accClass, drillAccuracy, errorText, fmt, shortSubject, subjectClass, type DrillSummary, type Overview } from "../data";
+import { accClass, drillAccuracy, errorText, examHref, fmt, shortSubject, subjectClass, type DrillSummary, type Overview } from "../data";
 
 type Chapter = { name: string; count: number; sources: Record<string, number>; topics: { name: string; count: number }[] };
 type Catalog = { total: number; subjects: { name: string; count: number; chapters: Chapter[] }[]; sources: { name: string; count: number }[] };
@@ -83,7 +83,7 @@ export default function StrikeZone() {
       p_count: Math.max(1, Math.min(count || 1, 200)), p_duration: Math.max(0, Math.min(duration || 0, 600)),
     });
     if (error) { setLaunching(false); setLaunchErr(errorText(error)); return; }
-    router.push(`/ultimate/drill/${(data as { id: string }).id}`);
+    router.push(examHref(data as { practice_test_id: string }));
   }
 
   if (err) return <div className="card"><div className="card-body"><div className="err" style={{ margin: 0 }}>{err}</div></div></div>;
@@ -224,7 +224,7 @@ export default function StrikeZone() {
           <button className="launch" onClick={launch} disabled={launching}>
             <i className="ti ti-player-play" style={{ fontSize: 16 }} /> {launching ? "Building your drill…" : "Strike Now"}
           </button>
-          <div className="launch-note">Questions picked to target your weak zones</div>
+          <div className="launch-note">Questions picked to target your weak zones · opens in the NTA exam screen</div>
         </div>
       </div>
 
@@ -235,7 +235,7 @@ export default function StrikeZone() {
 
 function timeRange(d: DrillSummary) {
   const t = (s: string) => new Date(s).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", hour12: true }).toUpperCase();
-  return d.finished_at ? `${t(d.started_at)} – ${t(d.finished_at)}` : `${t(d.started_at)} · in progress`;
+  return d.finished_at ? `${t(d.started_at)} – ${t(d.finished_at)}` : t(d.started_at);
 }
 
 function RecentActivity({ drills }: { drills: DrillSummary[] }) {
@@ -306,18 +306,18 @@ function RecentActivity({ drills }: { drills: DrillSummary[] }) {
                       <span className="act-chip">{d.duration_min ? `${d.duration_min} min` : "Untimed"}</span>
                     </div>
                     <div className="act-card-bot">
-                      {d.finished_at ? (
+                      {d.status === "submitted" && d.attempt_id ? (
                         <>
                           <div className="acc-wrap"><div className={`acc-n ${accClass(pct)}`}>{pct}%</div><div className="acc-s">{d.correct} / {d.count}</div></div>
                           <div className="act-btns">
-                            <Link className="btn-primary" href={`/ultimate/drill/${d.id}`}><i className="ti ti-brain" style={{ fontSize: 10 }} /> Analysis</Link>
-                            <Link className="btn-secondary" href={`/ultimate/drill/${d.id}?view=solutions`}><i className="ti ti-file-text" style={{ fontSize: 10 }} /> Solutions</Link>
+                            <Link className="btn-primary" href={`/results/${d.attempt_id}`}><i className="ti ti-brain" style={{ fontSize: 10 }} /> Analysis</Link>
+                            <Link className="btn-secondary" href={`/results/${d.attempt_id}/solution`}><i className="ti ti-file-text" style={{ fontSize: 10 }} /> Solutions</Link>
                           </div>
                         </>
                       ) : (
                         <>
-                          <div className="acc-s">Not submitted</div>
-                          <Link className="btn-primary" href={`/ultimate/drill/${d.id}`}><i className="ti ti-player-play" style={{ fontSize: 10 }} /> Resume</Link>
+                          <div className="acc-s">{d.status === "in_progress" ? "In progress" : "Not started"}</div>
+                          <Link className="btn-primary" href={examHref(d)}><i className="ti ti-player-play" style={{ fontSize: 10 }} /> {d.status === "in_progress" ? "Resume" : "Start"}</Link>
                         </>
                       )}
                     </div>

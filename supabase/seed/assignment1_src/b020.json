@@ -1,0 +1,444 @@
+[
+{
+"n": 153,
+"ch": "Carboxylic acids and derivatives",
+"topic": "Decarboxylation of β,γ-unsaturated acids",
+"stem": "Propene (A) is converted into a β,γ-unsaturated acid, which is gently heated.\n\n- A → B: NBS, hν\n- B → C: KCN\n- C → D: $\\mathrm{H_3O^+}$, Δ\n- D → E: gentle heat",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = 3-bromopropene, C = but-3-enenitrile, D = but-3-enoic acid, E = propene",
+"B = 1,2-dibromopropane, C = butanedinitrile, D = butanedioic acid, E = succinic anhydride",
+"B = 3-bromopropene, C = but-3-enenitrile, D = but-3-enoic acid, E = but-2-enoic acid",
+"B = 2-bromopropane, C = 2-methylpropanenitrile, D = 2-methylpropanoic acid, E = propane"
+],
+"sol": "- **A → B:** NBS in light keeps $\\mathrm{Br_2}$ low, so Br· substitutes the allylic H instead of adding to C=C: B = 3-bromopropene.\n- **B → C:** $\\mathrm{CN^-}$ displaces the allylic Br (fast $\\mathrm{S_N2}$): C = but-3-enenitrile.\n- **C → D:** acid hydrolysis: D = but-3-enoic acid.\n- **D → E:** the acid H moves to the far end of C=C through a six-membered cyclic TS while $\\mathrm{CO_2}$ leaves and the double bond shifts: E = propene."
+},
+{
+"p": "ii",
+"q": "What is the relationship between E and A?",
+"opts": [
+"Identical",
+"Position isomers",
+"Homologues",
+"Functional isomers"
+],
+"sol": "E is propene — **identical** to A. (One carbon is added as CN and removed as $\\mathrm{CO_2}$.)"
+},
+{
+"p": "iii",
+"q": "Multiple correct: Which lose $\\mathrm{CO_2}$ on gentle heating?",
+"opts": [
+"but-3-enoic acid",
+"but-2-enoic acid",
+"3-oxobutanoic acid",
+"propanedioic acid"
+],
+"ans": "ACD",
+"sol": "Easy decarboxylation needs a C=C or C=O at the β-position to accept the H through a six-membered cyclic TS: β,γ-unsaturated acids (A), β-keto acids (C) and malonic acids (D). In but-2-enoic acid the C=C is α,β — no suitable cyclic TS.\n\nAnswer: **(A), (C), (D)**."
+},
+{
+"p": "iv",
+"q": "What volume of $\\mathrm{CO_2}$ at STP is evolved from 8.6 g of D?",
+"opts": [
+"2.24 L",
+"1.12 L",
+"4.48 L",
+"8.6 L"
+],
+"sol": "M(but-3-enoic acid) = 86: 8.6 g = 0.1 mol → 0.1 mol $\\mathrm{CO_2}$ = **2.24 L**."
+},
+{
+"p": "v",
+"q": "Integer: How many carbon atoms does D have?",
+"type": "integer",
+"val": 4,
+"sol": "$\\mathrm{CH_2{=}CH{-}CH_2{-}COOH}$: **4**."
+}
+]
+},
+{
+"n": 154,
+"ch": "Haloalkanes",
+"topic": "S_NAr: 2,4-DNP from chlorobenzene",
+"stem": "Benzene (A) is converted into a hydrazone of propanone through nucleophilic aromatic substitution.\n\n- A → B: $\\mathrm{Cl_2}$, anhyd. $\\mathrm{FeCl_3}$\n- B → C: conc. $\\mathrm{HNO_3}$, conc. $\\mathrm{H_2SO_4}$, Δ\n- C → D: $\\mathrm{NH_2NH_2}$\n- D → E: $\\mathrm{CH_3COCH_3}$, $\\mathrm{H^+}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = chlorobenzene, C = 1-chloro-2,4-dinitrobenzene, D = 2,4-dinitrophenylhydrazine, E = propanone 2,4-dinitrophenylhydrazone",
+"B = chlorobenzene, C = 1-chloro-3,5-dinitrobenzene, D = 3,5-dinitrophenylhydrazine, E = propanone 3,5-dinitrophenylhydrazone",
+"B = chlorobenzene, C = 1-chloro-4-nitrobenzene, D = 4-nitrophenylhydrazine, E = propanone 4-nitrophenylhydrazone",
+"B = chlorobenzene, C = 1-chloro-2,4-dinitrobenzene, D = 2,4-dinitroaniline, E = N-isopropylidene-2,4-dinitroaniline"
+],
+"sol": "- **A → B:** B = chlorobenzene.\n- **B → C:** Cl directs o/p; heating gives the 2,4-dinitro product: C = 1-chloro-2,4-dinitrobenzene.\n- **C → D ($\\mathrm{S_NAr}$):** hydrazine adds to C-1; the negative charge is delocalised onto both –NO₂ groups (Meisenheimer complex); $\\mathrm{Cl^-}$ then leaves: D = 2,4-dinitrophenylhydrazine (Brady's reagent).\n- **D → E:** condensation with propanone: E = propanone 2,4-DNP (orange-yellow solid)."
+},
+{
+"p": "ii",
+"q": "Arrange in increasing reactivity towards aq. NaOH: chlorobenzene, C, 1-chloro-4-nitrobenzene, 2-chloro-1,3,5-trinitrobenzene.",
+"opts": [
+"chlorobenzene < 1-chloro-4-nitrobenzene < C < 2-chloro-1,3,5-trinitrobenzene",
+"2-chloro-1,3,5-trinitrobenzene < C < 1-chloro-4-nitrobenzene < chlorobenzene",
+"chlorobenzene < C < 1-chloro-4-nitrobenzene < 2-chloro-1,3,5-trinitrobenzene",
+"1-chloro-4-nitrobenzene < chlorobenzene < C < 2-chloro-1,3,5-trinitrobenzene"
+],
+"sol": "Each o/p –NO₂ stabilises the anionic intermediate, so reactivity rises with the number of such groups: 0 < 1 < 2 < 3."
+},
+{
+"p": "iii",
+"q": "Name the intermediate of C → D and the type of mechanism.",
+"opts": [
+"Meisenheimer complex; addition–elimination",
+"benzyne; elimination–addition",
+"aryl cation; $\\mathrm{S_N1}$",
+"σ-complex (arenium ion); electrophilic substitution"
+],
+"sol": "The nucleophile adds first, giving a resonance-stabilised anion (**Meisenheimer complex**), and then $\\mathrm{Cl^-}$ is eliminated: **addition–elimination** ($\\mathrm{S_NAr}$)."
+},
+{
+"p": "iv",
+"q": "How many π bonds are present in E?",
+"type": "integer",
+"val": 6,
+"sol": "Ring 3 + C=N 1 + two N=O (one per nitro group) 2 = **6**."
+}
+]
+},
+{
+"n": 155,
+"ch": "Aldehydes and ketones",
+"topic": "Ring expansion; intramolecular aldol of a dialdehyde",
+"stem": "Cyclopentanecarboxylic acid (A) is reduced, and the alcohol undergoes ring expansion. The product is cleaved and recyclised.\n\n- A → B: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_2O}$\n- B → C: conc. $\\mathrm{H_2SO_4}$, Δ\n- C → D: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$\n- D → E: dil. NaOH, Δ\n- E → F: $\\mathrm{NaBH_4}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to F.",
+"opts": [
+"B = cyclopentylmethanol, C = cyclohexene, D = hexanedial, E = cyclopent-1-ene-1-carbaldehyde, F = (cyclopent-1-en-1-yl)methanol",
+"B = cyclopentylmethanol, C = methylenecyclopentane, D = cyclopentanone + HCHO, E = 2-cyclopentylidenecyclopentanone, F = the alcohol",
+"B = cyclopentylmethanol, C = cyclohexene, D = hexanedioic acid, E = cyclopentanone, F = cyclopentanol",
+"B = cyclopentanecarbaldehyde, C = cyclohexanone, D = hexanedial, E = cyclohexenal, F = cyclohexenylmethanol"
+],
+"sol": "- **A → B:** $\\mathrm{LiAlH_4}$: B = cyclopentylmethanol.\n- **B → C (ring expansion):** water leaves to give a 1° cation next to the ring; a ring C–C bond moves to it, enlarging the ring from 5 to 6 (2° cyclohexyl cation). Loss of $\\mathrm{H^+}$: C = cyclohexene.\n- **C → D:** ozonolysis opens the ring; both C=C carbons become –CHO: D = hexanedial.\n- **D → E (intramolecular aldol):** the enolate at C-2 attacks the C-6 aldehyde, closing a five-membered ring; dehydration gives the conjugated enal: E = cyclopent-1-ene-1-carbaldehyde.\n- **E → F:** $\\mathrm{NaBH_4}$ reduces only C=O: F = (cyclopent-1-en-1-yl)methanol."
+},
+{
+"p": "ii",
+"q": "In D → E, which carbon of D forms the enolate and what is the ring size?",
+"opts": [
+"C-2 (α-carbon); 5-membered ring",
+"C-3; 4-membered ring",
+"C-2; 6-membered ring",
+"C-1; 5-membered ring"
+],
+"sol": "The **α-carbon C-2** forms the enolate; it attacks C-6, so the ring contains C-2 to C-6: a **5-membered ring** (the aldehyde at C-1 stays outside the ring)."
+},
+{
+"p": "iii",
+"q": "Which of E and F give (a) Tollens' test (b) decolourise $\\mathrm{Br_2}$ water?",
+"opts": [
+"(a) E only (b) both E and F",
+"(a) both (b) E only",
+"(a) F only (b) both",
+"(a) E only (b) F only"
+],
+"sol": "(a) Only **E** has –CHO. (b) **Both** have a ring C=C, so both decolourise bromine water."
+},
+{
+"p": "iv",
+"q": "What would cyclobutylmethanol give under the conditions of B → C?",
+"opts": [
+"cyclopentene",
+"methylenecyclobutane",
+"cyclobutene",
+"cyclohexene"
+],
+"sol": "The same ring expansion enlarges the strained four-membered ring to a five-membered 2° cation; loss of $\\mathrm{H^+}$ gives **cyclopentene**."
+}
+]
+},
+{
+"n": 156,
+"ch": "Aldehydes and ketones",
+"topic": "Pinacol coupling and ring-expanding pinacol rearrangement",
+"stem": "Cyclopentanone (A) undergoes bimolecular reduction, and the diol rearranges with ring expansion.\n\n- A → B: Mg/Hg, $\\mathrm{H_2O}$\n- B → C: conc. $\\mathrm{H_2SO_4}$\n- C → D: $\\mathrm{NH_2NH_2}$, KOH, ethylene glycol, Δ",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to D.",
+"opts": [
+"B = [1,1′-bi(cyclopentane)]-1,1′-diol, C = spiro[4.5]decan-6-one, D = spiro[4.5]decane",
+"B = cyclopentanol, C = cyclopentene, D = cyclopentane",
+"B = [1,1′-bi(cyclopentane)]-1,1′-diol, C = 1,1′-bi(cyclopentylidene), D = bicyclopentyl",
+"B = [1,1′-bi(cyclopentane)]-1,1′-diol, C = spiro[4.4]nonan-1-one, D = spiro[4.4]nonane"
+],
+"sol": "- **A → B:** Mg/Hg couples two ketone molecules at their C=O carbons: B = the pinacol, [1,1′-bi(cyclopentane)]-1,1′-diol.\n- **B → C (pinacol rearrangement with ring expansion):** $\\mathrm{H^+}$ removes one –OH, giving a 3° cation. A ring C–C bond of the other ring (still holding –OH) shifts to the + carbon; that ring grows from 5 to 6 and the carbon with –OH becomes C=O: C = spiro[4.5]decan-6-one.\n- **C → D (Wolff–Kishner):** C=O → $\\mathrm{CH_2}$: D = spiro[4.5]decane."
+},
+{
+"p": "ii",
+"q": "Integer: What is the size of the ring that contains the C=O group in C?",
+"type": "integer",
+"val": 6,
+"sol": "The ring that took the migrating bond grew from 5 to **6**, and the C=O is in it."
+},
+{
+"p": "iii",
+"q": "How many carbon atoms does D have, and how many are common to both rings?",
+"opts": [
+"10; 1",
+"10; 2",
+"9; 1",
+"11; 1"
+],
+"sol": "Two cyclopentanones give **10** carbons in all. In a spiro compound the two rings share **1** carbon (the spiro atom)."
+},
+{
+"p": "iv",
+"q": "Is C chiral?",
+"opts": [
+"No",
+"Yes — the spiro carbon is a stereocentre",
+"Yes — it has no symmetry at all",
+"Only as the enol"
+],
+"sol": "**No.** The spiro carbon carries two identical $\\mathrm{CH_2}$ arms of the five-membered ring. The plane that contains the six-membered ring (with its C=O) reflects one arm onto the other, so it is a mirror plane and C is achiral."
+},
+{
+"p": "v",
+"q": "Does C give the iodoform test?",
+"opts": [
+"No — it has no CH₃CO– group",
+"Yes — all ketones do",
+"Yes — because it is cyclic",
+"Only after reduction"
+],
+"sol": "**No.** The C=O is flanked by ring carbons, not by a CH₃."
+}
+]
+},
+{
+"n": 157,
+"ch": "Aldehydes and ketones",
+"topic": "Iodoform stoichiometry; chloroform-type coupling with Ag",
+"stem": "**Paragraph:** 4.6 g of ethanol (A) is warmed with excess $\\mathrm{I_2}$ and NaOH. The yellow precipitate is taken through the steps below.\n\n- A → B: $\\mathrm{I_2}$ (excess), NaOH\n- B → C: Ag powder, Δ\n- C → D: $\\mathrm{HgSO_4}$, dil. $\\mathrm{H_2SO_4}$\n- D → E: $\\mathrm{I_2}$, NaOH",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = iodoform (+ HCOONa), C = ethyne, D = ethanal, E = iodoform",
+"B = iodoethane, C = ethane, D = ethanol, E = iodoethane",
+"B = iodoform, C = ethene, D = ethanol, E = iodoform",
+"B = iodoform, C = ethyne, D = ethanoic acid, E = no reaction"
+],
+"sol": "- **A → B:** $\\mathrm{I_2}$/NaOH oxidises ethanol to ethanal, replaces all three α-H by I, and $\\mathrm{OH^-}$ cleaves $\\mathrm{CI_3^-}$ off: B = iodoform (+ sodium formate).\n- **B → C:** silver powder removes all the iodine and joins two CH units by a triple bond: $\\mathrm{2CHI_3 + 6Ag → HC{\\equiv}CH + 6AgI}$.\n- **C → D:** $\\mathrm{Hg^{2+}/H^+}$: the enol tautomerises: D = ethanal.\n- **D → E:** ethanal has $\\mathrm{CH_3CO{-}}$: E = iodoform again."
+},
+{
+"p": "ii",
+"q": "Integer: How many moles of $\\mathrm{I_2}$ are consumed per mole of A?",
+"type": "integer",
+"val": 4,
+"sol": "1 $\\mathrm{I_2}$ oxidises $\\mathrm{CH_3CH_2OH}$ to $\\mathrm{CH_3CHO}$; 3 $\\mathrm{I_2}$ replace the three α-H: **4**."
+},
+{
+"p": "iii",
+"q": "Integer: How many moles of NaOH are consumed per mole of A?",
+"type": "integer",
+"val": 6,
+"sol": "$\\mathrm{C_2H_5OH + 4I_2 + 6NaOH → CHI_3 + HCOONa + 5NaI + 5H_2O}$: **6**."
+},
+{
+"p": "iv",
+"q": "What mass of B is formed from 4.6 g of A, and what volume of C (STP) can it give?",
+"opts": [
+"39.4 g; 1.12 L",
+"39.4 g; 2.24 L",
+"19.7 g; 1.12 L",
+"78.8 g; 2.24 L"
+],
+"sol": "4.6 / 46 = 0.1 mol ethanol → 0.1 mol $\\mathrm{CHI_3}$ × 394 = **39.4 g**. Two $\\mathrm{CHI_3}$ give one ethyne: 0.05 mol × 22.4 = **1.12 L**."
+},
+{
+"p": "v",
+"q": "Multiple correct: Which give a yellow precipitate with $\\mathrm{I_2}$/NaOH?",
+"opts": [
+"propan-2-ol",
+"methanol",
+"ethanal",
+"butan-2-ol"
+],
+"ans": "ACD",
+"sol": "Positive needs $\\mathrm{CH_3CO{-}}$ or $\\mathrm{CH_3CH(OH){-}}$: propan-2-ol ✓, ethanal ✓, butan-2-ol ✓. Methanol ✗.\n\nAnswer: **(A), (C), (D)**."
+}
+]
+},
+{
+"n": 158,
+"ch": "Aldehydes and ketones",
+"topic": "Étard; dibenzalacetone; selective hydrogenation; Wolff–Kishner",
+"stem": "Toluene (A) is oxidised by Étard's reagent, and the product condenses with acetone.\n\n- A → B: $\\mathrm{CrO_2Cl_2}$, then $\\mathrm{H_3O^+}$\n- B → C: $\\mathrm{CH_3COCH_3}$, dil. NaOH (2 eq of B)\n- C → D: $\\mathrm{H_2}$ (2 eq), Pd/C\n- D → E: $\\mathrm{NH_2NH_2}$, KOH, ethylene glycol, Δ",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = benzaldehyde, C = dibenzalacetone, D = 1,5-diphenylpentan-3-one, E = 1,5-diphenylpentane",
+"B = benzoic acid, C = no reaction, D = —, E = —",
+"B = benzaldehyde, C = benzalacetone, D = 4-phenylbutan-2-one, E = butylbenzene",
+"B = benzaldehyde, C = dibenzalacetone, D = 1,5-dicyclohexylpentan-3-one, E = 1,5-dicyclohexylpentane"
+],
+"sol": "- **A → B (Étard):** chromyl chloride forms a chromium complex with CH₃ that is hydrolysed to –CHO: B = benzaldehyde.\n- **B → C:** acetone's enolate attacks two benzaldehyde molecules (one on each side), each followed by dehydration: C = dibenzalacetone.\n- **C → D:** 2 $\\mathrm{H_2}$/Pd–C saturate both C=C, not C=O or the rings: D = 1,5-diphenylpentan-3-one.\n- **D → E (Wolff–Kishner):** C=O → $\\mathrm{CH_2}$: E = 1,5-diphenylpentane."
+},
+{
+"p": "ii",
+"q": "How many π bonds are there in C?",
+"type": "integer",
+"val": 9,
+"sol": "Two rings (6) + two C=C (2) + one C=O (1) = **9**."
+},
+{
+"p": "iii",
+"q": "What does B give with HCHO and conc. NaOH?",
+"opts": [
+"benzyl alcohol + HCOONa",
+"methanol + sodium benzoate",
+"benzoin",
+"cinnamaldehyde"
+],
+"sol": "Crossed Cannizzaro: HCHO is oxidised: **benzyl alcohol + HCOONa**."
+},
+{
+"p": "iv",
+"q": "Name another reagent to prepare B from A.",
+"opts": [
+"$\\mathrm{Cl_2}$/hν (2 eq), then $\\mathrm{H_2O}$; or $\\mathrm{CrO_3/(CH_3CO)_2O}$",
+"hot alkaline $\\mathrm{KMnO_4}$",
+"$\\mathrm{Cl_2}$/$\\mathrm{FeCl_3}$, then aq. NaOH",
+"$\\mathrm{K_2Cr_2O_7/H_2SO_4}$ (excess), heat"
+],
+"sol": "Side-chain chlorination with **$\\mathrm{Cl_2}$/hν (2 eq)** followed by hydrolysis gives benzaldehyde; so does **$\\mathrm{CrO_3}$/acetic anhydride** (via benzylidene diacetate). Hot $\\mathrm{KMnO_4}$ or excess dichromate would go on to benzoic acid."
+}
+]
+},
+{
+"n": 159,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Neopentyl rearrangement; hydroboration; Lucas with hydride shift",
+"stem": "tert-Butyl chloride (A) is extended by one carbon, and the alcohol undergoes two rearrangements.\n\n- A → B: Mg, dry ether\n- B → C: (i) HCHO (ii) $\\mathrm{H_3O^+}$\n- C → D: HBr, Δ\n- D → E: $\\mathrm{C_2H_5ONa}$, $\\mathrm{C_2H_5OH}$, Δ\n- E → F: (i) $\\mathrm{B_2H_6}$ (ii) $\\mathrm{H_2O_2/OH^-}$\n- F → G: conc. HCl, $\\mathrm{ZnCl_2}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to G.",
+"opts": [
+"B = tert-butylmagnesium chloride, C = neopentyl alcohol, D = 2-bromo-2-methylbutane, E = 2-methylbut-2-ene, F = 3-methylbutan-2-ol, G = 2-chloro-2-methylbutane",
+"B = tert-butylmagnesium chloride, C = neopentyl alcohol, D = neopentyl bromide, E = 2,2-dimethylpropene, F = 2,2-dimethylpropan-1-ol, G = neopentyl chloride",
+"B = tert-butylmagnesium chloride, C = 2-methylpropan-2-ol, D = 2-bromo-2-methylpropane, E = 2-methylpropene, F = 2-methylpropan-1-ol, G = 1-chloro-2-methylpropane",
+"B = tert-butylmagnesium chloride, C = neopentyl alcohol, D = 2-bromo-2-methylbutane, E = 2-methylbut-1-ene, F = 2-methylbutan-1-ol, G = 1-chloro-2-methylbutane"
+],
+"sol": "- **A → B:** B = tert-butylmagnesium chloride.\n- **B → C:** Grignard + HCHO: C = 2,2-dimethylpropan-1-ol (neopentyl alcohol).\n- **C → D:** $\\mathrm{S_N2}$ at this $\\mathrm{CH_2}$ is blocked by the bulky $\\mathrm{(CH_3)_3C}$ group. As water leaves, a CH₃ moves to the $\\mathrm{CH_2}$ (1,2-methyl shift), forming a 3° cation, which takes $\\mathrm{Br^-}$: D = 2-bromo-2-methylbutane.\n- **D → E:** ethoxide (Saytzeff): E = 2-methylbut-2-ene.\n- **E → F:** hydroboration puts OH on the less substituted carbon: F = 3-methylbutan-2-ol.\n- **F → G:** Lucas conditions give a 2° cation; a 1,2-hydride shift makes it 3°: G = 2-chloro-2-methylbutane."
+},
+{
+"p": "ii",
+"q": "Which shift occurs in C → D?",
+"opts": [
+"1,2-methyl shift (1° → 3° cation)",
+"1,2-hydride shift (1° → 2° cation)",
+"no shift — direct $\\mathrm{S_N2}$",
+"ring expansion"
+],
+"sol": "A **1,2-methyl shift** converts the (incipient) 1° neopentyl cation into the 3° tert-pentyl cation."
+},
+{
+"p": "iii",
+"q": "How many stereoisomers of F are formed?",
+"opts": [
+"2 (racemic)",
+"1",
+"4",
+"0"
+],
+"sol": "F has one stereocentre (C-2); $\\mathrm{BH_3}$ attacks either face of the planar alkene equally: **2** (racemic)."
+},
+{
+"p": "iv",
+"q": "What would D give with $\\mathrm{(CH_3)_3COK}$?",
+"opts": [
+"2-methylbut-1-ene",
+"2-methylbut-2-ene",
+"3-methylbut-1-ene",
+"2-tert-butoxy-2-methylbutane"
+],
+"sol": "The bulky base removes the most accessible H (from a CH₃): Hofmann product **2-methylbut-1-ene**."
+},
+{
+"p": "v",
+"q": "How many carbocation rearrangements occur in the whole sequence?",
+"type": "integer",
+"val": 2,
+"sol": "C → D (1,2-methyl shift) and F → G (1,2-hydride shift): **2**. Hydroboration and E2 involve no carbocation."
+}
+]
+},
+{
+"n": 160,
+"ch": "Hydrocarbons",
+"topic": "Anti addition/anti elimination; syn dihydroxylation",
+"stem": "(Z)-But-2-ene (A) is brominated and debrominated, and then dihydroxylated and cleaved.\n\n- A → B: $\\mathrm{Br_2}$, $\\mathrm{CCl_4}$\n- B → C: NaI, acetone\n- C → D: (i) $\\mathrm{OsO_4}$ (ii) $\\mathrm{NaHSO_3}$\n- D → E: $\\mathrm{HIO_4}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = (±)-2,3-dibromobutane, C = (Z)-but-2-ene, D = meso-butane-2,3-diol, E = ethanal (2 mol)",
+"B = meso-2,3-dibromobutane, C = (E)-but-2-ene, D = (±)-butane-2,3-diol, E = ethanal (2 mol)",
+"B = (±)-2,3-dibromobutane, C = (E)-but-2-ene, D = (±)-butane-2,3-diol, E = ethanal (2 mol)",
+"B = (±)-2,3-dibromobutane, C = 2-iodobutane, D = butan-2-ol, E = no reaction"
+],
+"sol": "- **A → B:** anti addition to a cis alkene gives the chiral pair: B = (±)-2,3-dibromobutane.\n- **B → C:** $\\mathrm{I^-}$ removes one Br while the other leaves from the anti-periplanar position (anti elimination). In the (R,R)/(S,S) isomers that conformation puts the two CH₃ on the same side: C = **(Z)**-but-2-ene.\n- **C → D:** $\\mathrm{OsO_4}$ adds both O from the same face (syn): syn addition to a cis alkene → D = meso-butane-2,3-diol.\n- **D → E:** $\\mathrm{HIO_4}$: E = 2 mol ethanal."
+},
+{
+"p": "ii",
+"q": "What is the relationship between C and A?",
+"opts": [
+"Identical",
+"Geometrical isomers",
+"Enantiomers",
+"Position isomers"
+],
+"sol": "Anti addition followed by anti elimination returns the original geometry: C is (Z)-but-2-ene — **identical** to A."
+},
+{
+"p": "iii",
+"q": "Single correct: meso-2,3-Dibromobutane with NaI/acetone gives",
+"opts": [
+"Z",
+"E",
+"both equally",
+"but-1-ene"
+],
+"ans": "B",
+"sol": "**(B) E.** In the meso isomer, the anti-periplanar conformation of the two Br puts the two CH₃ groups on opposite sides, so anti elimination gives (E)-but-2-ene."
+},
+{
+"p": "iv",
+"q": "What mass of $\\mathrm{I_2}$ is liberated from 21.6 g of B?",
+"opts": [
+"25.4 g",
+"12.7 g",
+"50.8 g",
+"21.6 g"
+],
+"sol": "M(2,3-dibromobutane) = 216: 21.6 g = 0.1 mol. $\\mathrm{RBr_2 + 2I^- → alkene + 2Br^- + I_2}$: 0.1 mol $\\mathrm{I_2}$ × 254 = **25.4 g**."
+},
+{
+"p": "v",
+"q": "Integer: How many stereoisomers does 2,3-dibromobutane have?",
+"type": "integer",
+"val": 3,
+"sol": "Two identical stereocentres: (R,R), (S,S) and meso = **3**."
+}
+]
+}
+]

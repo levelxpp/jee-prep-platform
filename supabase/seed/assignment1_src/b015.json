@@ -1,0 +1,124 @@
+[
+{"n":113,"ch":"General organic chemistry","topic":"Aromaticity","stem":"Consider: (a) cyclopropenyl cation (b) cyclopropenyl anion (c) cyclopentadienyl cation (d) cyclopentadienyl anion (e) tropylium cation (f) cyclooctatetraene (g) cyclooctatetraene dianion (h) all-cis [10]annulene (i) [14]annulene (j) [18]annulene (k) azulene (l) borazine (m) 4-pyridone (n) cyclobutadiene (o) tropone (p) cyclopentadienone.",
+"parts":[
+{"p":"i","q":"Integer: How many are aromatic?","type":"integer","val":10,
+"sol":"Hückel: cyclic, planar, fully conjugated and (4n + 2) π electrons. Aromatic: (a) 2π, (d) 6π, (e) 6π, (g) 10π planar dianion, (i) 14π, (j) 18π, (k) azulene 10π, (l) borazine 6π, (m) 4-pyridone (polar form is a 6π ring), (o) tropone (polar form is a tropylium-oxide 6π ring) = **10**. Not aromatic: (f) COT is tub-shaped; (h) all-cis [10]annulene cannot be planar."},
+{"p":"ii","q":"Integer: How many are anti-aromatic?","type":"integer","val":4,
+"sol":"Anti-aromatic = planar, cyclic, conjugated with 4n π: (b) cyclopropenyl anion 4π, (c) cyclopentadienyl cation 4π, (n) cyclobutadiene 4π, (p) cyclopentadienone (its polar form has a 4π cyclopentadienyl cation). Total **4**."},
+{"p":"iii","q":"Multiple correct: Which give an aromatic product?","opts":["3-chlorocyclopropene + $\\mathrm{AlCl_3}$","7-bromocyclohepta-1,3,5-triene + $\\mathrm{AlBr_3}$","cyclopentadiene + NaH","cyclooctatetraene + 2Li"],"ans":"ABCD",
+"sol":"(A) Loss of $\\mathrm{Cl^-}$ gives the cyclopropenyl cation (2π) ✓. (B) Loss of $\\mathrm{Br^-}$ gives the tropylium cation (6π) ✓. (C) NaH removes the $\\mathrm{CH_2}$ proton: cyclopentadienyl anion (6π) ✓. (D) Two electrons give the planar COT dianion (10π) ✓.\n\nAnswer: **(A), (B), (C), (D)**."}
+]},
+{"n":114,"ch":"Haloalkanes","topic":"Activated S_NAr route to paracetamol","stem":"Chlorobenzene (A) is converted into paracetamol. The para isomer is used at the nitration step.\n\n- A → B: conc. $\\mathrm{HNO_3}$/conc. $\\mathrm{H_2SO_4}$\n- B → C: (i) aq. NaOH, 443 K (ii) $\\mathrm{H_3O^+}$\n- C → D: Fe/HCl, then neutralise\n- D → E: $\\mathrm{(CH_3CO)_2O}$ (1 eq)",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 1-chloro-4-nitrobenzene, C = 4-nitrophenol, D = 4-aminophenol, E = paracetamol",
+"B = 1-chloro-3-nitrobenzene, C = 3-nitrophenol, D = 3-aminophenol, E = N-(3-hydroxyphenyl)acetamide",
+"B = 1-chloro-4-nitrobenzene, C = 4-chloroaniline, D = 4-chlorophenol, E = 4-chlorophenyl acetate",
+"B = 1-chloro-4-nitrobenzene, C = 4-nitrophenol, D = 4-aminophenol, E = 4-acetamidophenyl acetate"],
+"sol":"- **A → B:** Cl is deactivating but o/p-directing; para is taken: B = 1-chloro-4-nitrobenzene.\n- **B → C:** a para –NO₂ stabilises the negative intermediate (Meisenheimer complex) by resonance, so $\\mathrm{OH^-}$ replaces Cl at only 443 K (not 623 K): C = 4-nitrophenol.\n- **C → D:** Fe/HCl reduces –NO₂: D = 4-aminophenol.\n- **D → E:** one equivalent of acetic anhydride acetylates the more nucleophilic –NH₂: E = paracetamol."}
+]},
+{"n":115,"ch":"Carboxylic acids and derivatives","topic":"Terephthalic acid via Sandmeyer","stem":"Benzene (A) is converted into terephthalic acid. Para products are separated at each step.\n\n- A → B: $\\mathrm{CH_3Cl}$, anhyd. $\\mathrm{AlCl_3}$\n- B → C: conc. $\\mathrm{HNO_3}$/conc. $\\mathrm{H_2SO_4}$\n- C → D: (i) $\\mathrm{KMnO_4}$/KOH, Δ (ii) $\\mathrm{H_3O^+}$\n- D → E: (i) Sn/HCl (ii) neutralise\n- E → F: (i) $\\mathrm{NaNO_2}$/HCl, 273 K (ii) CuCN/KCN\n- F → G: $\\mathrm{H_3O^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = toluene, C = 4-nitrotoluene, D = 4-nitrobenzoic acid, E = 4-aminobenzoic acid, F = 4-cyanobenzoic acid, G = terephthalic acid",
+"B = toluene, C = 3-nitrotoluene, D = 3-nitrobenzoic acid, E = 3-aminobenzoic acid, F = 3-cyanobenzoic acid, G = isophthalic acid",
+"B = toluene, C = 4-nitrotoluene, D = 4-nitrobenzoic acid, E = 4-aminobenzoic acid, F = 4-isocyanobenzoic acid, G = 4-formamidobenzoic acid",
+"B = toluene, C = 4-nitrotoluene, D = 4-methylaniline, E = 4-methylbenzonitrile, F = 4-methylbenzoic acid, G = terephthalic acid"],
+"sol":"- **A → B:** Friedel–Crafts methylation: B = toluene.\n- **B → C:** –CH₃ directs o/p; para is separated: C = 4-nitrotoluene.\n- **C → D:** $\\mathrm{KMnO_4}$ oxidises –CH₃: D = 4-nitrobenzoic acid.\n- **D → E:** Sn/HCl: E = 4-aminobenzoic acid (PABA).\n- **E → F (Sandmeyer):** diazotise, then CuCN/KCN: F = 4-cyanobenzoic acid.\n- **F → G:** hydrolysis of –CN: G = benzene-1,4-dicarboxylic acid (terephthalic acid)."},
+{"p":"ii","ch":"Hydrocarbons","q":"Arrange in decreasing order of reactivity towards nitration: benzene, toluene, chlorobenzene, nitrobenzene.","opts":[
+"toluene > benzene > chlorobenzene > nitrobenzene",
+"benzene > toluene > chlorobenzene > nitrobenzene",
+"chlorobenzene > toluene > benzene > nitrobenzene",
+"toluene > chlorobenzene > benzene > nitrobenzene"],
+"sol":"–CH₃ donates (+I, hyperconjugation) → faster than benzene. Cl withdraws by –I more than it donates by +R → slower. –NO₂ withdraws strongly by –I and –R → slowest."},
+{"p":"iii","q":"How many π bonds are there in G?","type":"integer","val":5,
+"sol":"Benzene ring: 3; two C=O: 2. Total **5**."}
+]},
+{"n":116,"ch":"Aldehydes and ketones","topic":"Cyanohydrin → ester → excess Grignard","stem":"Mains 2023 pattern: 4-chlorobenzaldehyde (A) forms a cyanohydrin, which is converted into an ester and treated with excess Grignard reagent.\n\n- A → B: NaCN, $\\mathrm{CH_3COOH}$\n- B → C: $\\mathrm{C_2H_5OH}$, $\\mathrm{H^+}$, $\\mathrm{H_2O}$\n- C → D: (i) $\\mathrm{CH_3MgBr}$ (excess) (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = 2-(4-chlorophenyl)-2-hydroxyethanenitrile, C = ethyl 2-(4-chlorophenyl)-2-hydroxyethanoate, D = 1-(4-chlorophenyl)-2-methylpropane-1,2-diol",
+"B = 4-chlorobenzonitrile, C = ethyl 4-chlorobenzoate, D = 2-(4-chlorophenyl)propan-2-ol",
+"B = 2-(4-chlorophenyl)-2-hydroxyethanenitrile, C = ethyl 2-(4-chlorophenyl)-2-hydroxyethanoate, D = 1-(4-chlorophenyl)-1-hydroxypropan-2-one",
+"B = 2-(4-chlorophenyl)-2-hydroxyethanenitrile, C = 2-(4-chlorophenyl)-2-hydroxyethanamide, D = 1-(4-chlorophenyl)-2-aminopropan-1-ol"],
+"sol":"- **A → B:** $\\mathrm{CN^-}$ adds to C=O; acetic acid protonates the O⁻: B = the cyanohydrin.\n- **B → C:** in acidic ethanol with water, the nitrile becomes the ethyl ester: C = ethyl 2-(4-chlorophenyl)-2-hydroxyethanoate.\n- **C → D:** excess $\\mathrm{CH_3MgBr}$: one equivalent is destroyed by the acidic O–H (gives $\\mathrm{CH_4}$); two more add to the ester (first giving a ketone, then the 3° alkoxide). Hydrolysis: D = 1-(4-chlorophenyl)-2-methylpropane-1,2-diol."},
+{"p":"ii","q":"Integer: How many moles of $\\mathrm{CH_3MgBr}$ react per mole of C?","type":"integer","val":3,
+"sol":"1 (O–H, acid–base) + 2 (ester → ketone → 3° alcohol) = **3**."},
+{"p":"iii","q":"Is D a vicinal diol? What does it give with $\\mathrm{HIO_4}$?","opts":[
+"Yes; 4-chlorobenzaldehyde + propanone",
+"Yes; 4-chlorobenzoic acid + propan-2-ol",
+"No; no reaction",
+"Yes; 4-chloroacetophenone + methanal"],
+"sol":"**Yes** — the two –OH are on adjacent carbons. $\\mathrm{HIO_4}$ cleaves the C–C bond between them: the CH(OH)Ar carbon becomes **4-chlorobenzaldehyde** and the $\\mathrm{C(OH)(CH_3)_2}$ carbon becomes **propanone**."},
+{"p":"iv","q":"How many stereoisomers does B have?","type":"integer","val":2,
+"sol":"B's carbinol carbon carries H, OH, CN and 4-chlorophenyl — one stereocentre → **2** enantiomers (formed as a racemate)."}
+]},
+{"n":117,"ch":"General organic chemistry","topic":"Counting compounds","stem":"Integer (2024 pattern): count the compounds.",
+"parts":[
+{"p":"i","ch":"Hydrocarbons","q":"How many of the following do not undergo Friedel–Crafts alkylation: benzene, toluene, nitrobenzene, aniline, chlorobenzene, benzoic acid, anisole, N,N-dimethylaniline, acetophenone?","type":"integer","val":5,
+"sol":"Deactivated rings don't react: nitrobenzene, benzoic acid, acetophenone. Amines bind $\\mathrm{AlCl_3}$ through N: aniline, N,N-dimethylaniline. Total **5**. (Chlorobenzene and anisole do react.)"},
+{"p":"ii","ch":"Amines","q":"How many of the following can be made from benzenediazonium chloride by a Sandmeyer reaction: chlorobenzene, bromobenzene, iodobenzene, fluorobenzene, benzonitrile?","type":"integer","val":3,
+"sol":"Sandmeyer uses Cu(I) salts: CuCl → chlorobenzene, CuBr → bromobenzene, CuCN → benzonitrile = **3**. Iodobenzene needs only KI; fluorobenzene needs $\\mathrm{HBF_4}$ then heat."},
+{"p":"iii","ch":"Hydrocarbons","q":"How many monochloro products (including stereoisomers) does 2-methylbutane give?","type":"integer","val":6,
+"sol":"Four structural products: 1-chloro-2-methylbutane (chiral, 2), 2-chloro-2-methylbutane (1), 2-chloro-3-methylbutane (chiral, 2), 1-chloro-3-methylbutane (1). Total **6**."},
+{"p":"iv","ch":"Aldehydes and ketones","q":"How many π bonds are present in dibenzalacetone?","type":"integer","val":9,
+"sol":"$\\mathrm{C_6H_5CH{=}CHCOCH{=}CHC_6H_5}$: two rings (6) + two C=C (2) + one C=O (1) = **9**."},
+{"p":"v","ch":"Haloalkanes","q":"How many of the following give a precipitate with alcoholic $\\mathrm{AgNO_3}$ at room temperature: benzyl chloride, chlorobenzene, vinyl chloride, tert-butyl chloride, allyl chloride, 1-chloropropane?","type":"integer","val":3,
+"sol":"A precipitate forms when the halide ionises easily ($\\mathrm{S_N1}$): benzyl, tert-butyl and allyl chlorides = **3**. Aryl and vinyl chlorides (partial double-bond C–Cl) and 1-chloropropane (1°) do not react at room temperature."}
+]},
+{"n":118,"ch":"Hydrocarbons","topic":"Alkanes: preparation and reactions","stem":"Alkanes: preparation and reactions.",
+"parts":[
+{"p":"i","q":"Multiple correct: Ethane can be prepared from","opts":["$\\mathrm{CH_3CH_2Br}$, Zn/$\\mathrm{H^+}$","sodium propanoate, NaOH/CaO, Δ","electrolysis of aq. sodium ethanoate","$\\mathrm{CH_3Br}$, Na, dry ether"],"ans":"ABCD",
+"sol":"(A) Zn/$\\mathrm{H^+}$ reduces C–Br to C–H: ethane. (B) Soda lime removes $\\mathrm{CO_2}$ from propanoate: $\\mathrm{C_2H_5COONa → C_2H_6}$. (C) Kolbe: $\\mathrm{2CH_3COO^- → C_2H_6 + 2CO_2}$. (D) Wurtz: $\\mathrm{2CH_3Br + 2Na → C_2H_6}$.\n\nAnswer: **(A), (B), (C), (D)**."},
+{"p":"ii","q":"Integer: How many alkanes form when a mixture of $\\mathrm{CH_3Br}$ and $\\mathrm{C_2H_5Br}$ is treated with Na/dry ether?","type":"integer","val":3,
+"sol":"The groups pair randomly: $\\mathrm{CH_3{-}CH_3}$, $\\mathrm{CH_3{-}C_2H_5}$, $\\mathrm{C_2H_5{-}C_2H_5}$ = **3** (ethane, propane, butane) — which is why Wurtz is poor for odd-carbon alkanes."},
+{"p":"iii","q":"What does $\\mathrm{CH_4}$ give with $\\mathrm{O_2}$ over (a) Cu, 523 K, 100 atm (b) $\\mathrm{Mo_2O_3}$, Δ? What does $\\mathrm{(CH_3)_3CH}$ give with $\\mathrm{KMnO_4}$?","opts":[
+"(a) $\\mathrm{CH_3OH}$ (b) HCHO; $\\mathrm{(CH_3)_3COH}$",
+"(a) HCHO (b) $\\mathrm{CH_3OH}$; $\\mathrm{(CH_3)_2CHCOOH}$",
+"(a) $\\mathrm{CO_2}$ (b) CO; no reaction",
+"(a) $\\mathrm{CH_3OH}$ (b) HCOOH; $\\mathrm{(CH_3)_2C{=}CH_2}$"],
+"sol":"Controlled oxidation of methane: (a) Cu, 523 K, 100 atm → **$\\mathrm{CH_3OH}$**; (b) $\\mathrm{Mo_2O_3}$ → **HCHO**. $\\mathrm{KMnO_4}$ oxidises the 3° C–H of isobutane: **$\\mathrm{(CH_3)_3COH}$**."},
+{"p":"iv","q":"What does n-hexane give with (a) anhyd. $\\mathrm{AlCl_3}$/HCl (b) $\\mathrm{Cr_2O_3/Al_2O_3}$, 773 K, 10–20 atm?","opts":[
+"(a) 2- and 3-methylpentane (isomerisation) (b) benzene (aromatisation)",
+"(a) benzene (b) 2-methylpentane",
+"(a) cyclohexane (b) hex-1-ene",
+"(a) 2,2-dimethylbutane only (b) toluene"],
+"sol":"(a) $\\mathrm{AlCl_3}$/HCl **isomerises** n-hexane to its branched isomers (2- and 3-methylpentane). (b) $\\mathrm{Cr_2O_3/Al_2O_3}$ at 773 K **aromatises** it to benzene (loss of 4 $\\mathrm{H_2}$)."},
+{"p":"v","q":"What volume of $\\mathrm{O_2}$ at STP is needed to burn 4.4 g of propane completely?","opts":["11.2 L","22.4 L","5.6 L","15.68 L"],
+"sol":"$\\mathrm{C_3H_8 + 5O_2 → 3CO_2 + 4H_2O}$. 4.4 g ÷ 44 = 0.10 mol propane needs 0.50 mol $\\mathrm{O_2}$ = **11.2 L**."}
+]},
+{"n":119,"ch":"Aldehydes and ketones","topic":"Keto–enol tautomerism","stem":"Tautomerism.",
+"parts":[
+{"p":"i","q":"Integer: On prolonged treatment with NaOD/$\\mathrm{D_2O}$, what is the total number of H atoms replaced by D in butanone, cyclohexanone and 3,3-dimethylbutan-2-one taken together?","type":"integer","val":12,
+"sol":"Only α-H exchange (via the enolate). Butanone: CH₃ (3) + CH₂ (2) = 5. Cyclohexanone: two CH₂ (4). 3,3-Dimethylbutan-2-one: only the CH₃ next to C=O (3); the other side is quaternary. Total **12**."},
+{"p":"ii","q":"Multiple correct: Which cannot show keto–enol tautomerism?","opts":["benzaldehyde","benzophenone","2,2-dimethylpropanal","bicyclo[2.2.1]heptan-7-one"],"ans":"ABCD",
+"sol":"(A) and (B) have no α-carbon with H; (C) has a quaternary α-carbon. In (D) the α-H are on bridgehead carbons; the enol would need a C=C at the bridgehead of a small bicyclic — forbidden (Bredt's rule).\n\nAnswer: **(A), (B), (C), (D)**."},
+{"p":"iii","q":"Arrange in decreasing % enol: pentane-2,4-dione, methyl acetoacetate, dimethyl malonate.","opts":[
+"pentane-2,4-dione > methyl acetoacetate > dimethyl malonate",
+"dimethyl malonate > methyl acetoacetate > pentane-2,4-dione",
+"methyl acetoacetate > pentane-2,4-dione > dimethyl malonate",
+"all three are about 50% enol"],
+"sol":"The enol is stabilised by conjugation and an intramolecular H-bond. An ester C=O is less able to accept this conjugation (the –OR lone pair already donates into it), so each ester group lowers % enol: diketone > keto-ester > diester."},
+{"p":"iv","q":"How does the % enol of pentane-2,4-dione change (a) on going from water to n-hexane (b) on raising temperature?","opts":["(a) increases (b) decreases","(a) decreases (b) increases","(a) increases (b) increases","(a) decreases (b) decreases"],
+"sol":"(a) In water the keto form is H-bonded to solvent; in non-polar hexane the enol's internal H-bond is favoured — **% enol increases**. (b) Enolisation is exothermic, so heating shifts the equilibrium back to keto — **% enol decreases**."},
+{"p":"v","q":"Which tautomer predominates: (a) phenol / cyclohexa-2,4-dienone (b) nitroso / oxime (c) 4-pyridone / 4-hydroxypyridine (in water)?","opts":["(a) phenol (b) oxime (c) 4-pyridone","(a) dienone (b) nitroso (c) 4-hydroxypyridine","(a) phenol (b) nitroso (c) 4-hydroxypyridine","(a) dienone (b) oxime (c) 4-pyridone"],
+"sol":"(a) **Phenol** — the enol form is aromatic. (b) **Oxime** — C=N + O–H is more stable than C–N=O. (c) **4-Pyridone** in water — its polar form is aromatic and is well solvated by water."}
+]},
+{"n":120,"ch":"Aldehydes and ketones","topic":"Preparation of aldehydes and ketones","stem":"Match the column (preparation of aldehydes and ketones).\n\n| List-I | List-II |\n|---|---|\n| (P) RCOCl, $\\mathrm{H_2}$, Pd–$\\mathrm{BaSO_4}$ | (1) Rosenmund |\n| (Q) RCN, $\\mathrm{SnCl_2}$/HCl then $\\mathrm{H_3O^+}$ | (2) Stephen |\n| (R) RCN, DIBAL-H then $\\mathrm{H_2O}$ | (3) Étard |\n| (S) toluene, $\\mathrm{CrO_2Cl_2}$ then $\\mathrm{H_3O^+}$ | (4) Gattermann–Koch |\n| (T) toluene, $\\mathrm{CrO_3/(CH_3CO)_2O}$ then $\\mathrm{H_3O^+}$ | (5) via benzylidene diacetate |\n| (U) benzene, CO + HCl, anhyd. $\\mathrm{AlCl_3}$/CuCl | (6) via the aluminium imine complex |",
+"parts":[
+{"p":"i","q":"Match P–U with List-II.","opts":[
+"P→1, Q→2, R→6, S→3, T→5, U→4",
+"P→1, Q→6, R→2, S→3, T→5, U→4",
+"P→1, Q→2, R→6, S→5, T→3, U→4",
+"P→4, Q→2, R→6, S→3, T→5, U→1"],
+"sol":"P → 1 Rosenmund. Q → 2 Stephen. R → 6 (DIBAL-H via the aluminium imine complex). S → 3 Étard. T → 5 ($\\mathrm{CrO_3}$/acetic anhydride via benzylidene diacetate). U → 4 Gattermann–Koch."},
+{"p":"ii","q":"What ketone is formed from (a) benzoyl chloride + $\\mathrm{(CH_3)_2Cd}$ (b) ethanenitrile + $\\mathrm{CH_3MgBr}$, then $\\mathrm{H_3O^+}$ (c) benzonitrile + $\\mathrm{C_2H_5MgBr}$, then $\\mathrm{H_3O^+}$?","opts":[
+"(a) acetophenone (b) propanone (c) propiophenone",
+"(a) benzophenone (b) butanone (c) acetophenone",
+"(a) acetophenone (b) butanone (c) propiophenone",
+"(a) 1-phenylethanol (b) propanone (c) propiophenone"],
+"sol":"(a) $\\mathrm{(CH_3)_2Cd}$ replaces Cl by CH₃ and stops at the ketone: **acetophenone**. (b) $\\mathrm{CH_3MgBr}$ adds CH₃ to $\\mathrm{CH_3C{\\equiv}N}$; hydrolysis of the imine: **propanone**. (c) C₂H₅ adds to $\\mathrm{C_6H_5C{\\equiv}N}$: **propiophenone**."},
+{"p":"iii","q":"Which reagent converts an ester directly into an aldehyde?","opts":["DIBAL-H (at low temperature)","$\\mathrm{LiAlH_4}$","$\\mathrm{NaBH_4}$","$\\mathrm{H_2}$, Pd–$\\mathrm{BaSO_4}$"],
+"sol":"**DIBAL-H at low temperature** stops at the aldehyde. ($\\mathrm{LiAlH_4}$ goes on to the alcohol; $\\mathrm{NaBH_4}$ barely reduces esters; Rosenmund needs an acid chloride.)"}
+]}
+]

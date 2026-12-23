@@ -1,0 +1,132 @@
+[
+{"n":145,"ch":"Aldehydes and ketones","topic":"Tests and additions of carbonyl compounds","stem":"Tests and additions of carbonyl compounds.",
+"parts":[
+{"p":"i","q":"Multiple correct: Which give a red precipitate with Fehling's solution?","opts":["ethanal","benzaldehyde","methanoic acid","1-hydroxypropan-2-one"],"ans":"ACD",
+"sol":"Fehling's ($\\mathrm{Cu^{2+}}$, mild oxidant) is reduced by aliphatic aldehydes (A), HCOOH (C, it has H–C=O) and α-hydroxy ketones (D, which isomerise through an enediol to an aldehyde). Benzaldehyde is not oxidised by Fehling's.\n\nAnswer: **(A), (C), (D)**."},
+{"p":"ii","ch":"Biomolecules","q":"Which common aldose does not restore the pink colour of Schiff's reagent?","opts":["glucose","glyceraldehyde","erythrose","none — all aldoses do"],
+"sol":"**Glucose** — it exists mainly as the cyclic hemiacetal, so there is too little free –CHO to react with Schiff's reagent (evidence for its ring structure)."},
+{"p":"iii","q":"Integer: How many form a $\\mathrm{NaHSO_3}$ adduct: ethanal, propanone, cyclohexanone, acetophenone, pentan-3-one, benzaldehyde?","type":"integer","val":4,
+"sol":"$\\mathrm{NaHSO_3}$ adds when C=O is not crowded: ethanal, propanone, cyclohexanone (the ring holds the groups back) and benzaldehyde = **4**. Acetophenone (bulky phenyl) and pentan-3-one (two ethyls) do not."},
+{"p":"iv","q":"Multiple correct: Which exist mainly as stable hydrates (gem-diols) in water?","opts":["chloral","ninhydrin","cyclopropanone","propanone"],"ans":"ABC",
+"sol":"(A) Chloral — three Cl (–I) make C=O very electrophilic; the hydrate is stabilised by intramolecular H-bonds. (B) Ninhydrin — the central C=O between two C=O is strongly destabilised. (C) Cyclopropanone — sp² carbon in a 60° ring is badly strained; sp³ (hydrate) relieves it. (D) Propanone stays as the ketone.\n\nAnswer: **(A), (B), (C)**."},
+{"p":"v","q":"How would you reduce only the ester of methyl 4-oxopentanoate with $\\mathrm{LiAlH_4}$?","opts":[
+"Protect the ketone as a cyclic ketal (ethane-1,2-diol, $\\mathrm{H^+}$), reduce, then hydrolyse with $\\mathrm{H_3O^+}$",
+"Use $\\mathrm{NaBH_4}$ instead",
+"Run $\\mathrm{LiAlH_4}$ at 0 °C — it reduces esters faster than ketones",
+"Convert the ester to an acid chloride first"],
+"sol":"$\\mathrm{LiAlH_4}$ reduces ketones faster than esters, so the ketone must be **protected as a cyclic ketal** (ethane-1,2-diol, $\\mathrm{H^+}$) — ketals are stable to base and hydride. Reduce the ester, then remove the ketal with $\\mathrm{H_3O^+}$. ($\\mathrm{NaBH_4}$ would reduce the ketone, not the ester.)"}
+]},
+{"n":146,"ch":"Alcohols, phenols and ethers","topic":"Oxymercuration, hydroboration, Baeyer–Villiger","stem":"Methylenecyclohexane (A) is hydrated, dehydrated, hydroborated and finally oxidised to a lactone.\n\n- A → B: (i) $\\mathrm{Hg(OAc)_2}$, $\\mathrm{H_2O}$ (ii) $\\mathrm{NaBH_4}$\n- B → C: conc. $\\mathrm{H_2SO_4}$, Δ\n- C → D: (i) $\\mathrm{BH_3{\\cdot}THF}$ (ii) $\\mathrm{H_2O_2/OH^-}$\n- D → E: PCC\n- E → F: m-CPBA",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 1-methylcyclohexan-1-ol, C = 1-methylcyclohexene, D = trans-2-methylcyclohexan-1-ol, E = 2-methylcyclohexan-1-one, F = 7-methyloxepan-2-one",
+"B = cyclohexylmethanol, C = methylenecyclohexane, D = cyclohexylmethanol, E = cyclohexanecarbaldehyde, F = cyclohexyl formate",
+"B = 1-methylcyclohexan-1-ol, C = 1-methylcyclohexene, D = cis-2-methylcyclohexan-1-ol, E = 2-methylcyclohexan-1-one, F = 3-methyloxepan-2-one",
+"B = 1-methylcyclohexan-1-ol, C = 1-methylcyclohexene, D = 1-methylcyclohexan-1-ol, E = no reaction, F = —"],
+"sol":"- **A → B (oxymercuration–demercuration):** –OH added Markovnikov (to the ring carbon) without rearrangement: B = 1-methylcyclohexan-1-ol.\n- **B → C:** the 3° cation loses $\\mathrm{H^+}$ from a ring CH₂: C = 1-methylcyclohexene.\n- **C → D:** $\\mathrm{BH_3}$ adds B to the less substituted carbon, H and B on the same face (syn); oxidation keeps that geometry, so CH₃ and OH end up trans: D = trans-2-methylcyclohexan-1-ol.\n- **D → E:** PCC: E = 2-methylcyclohexan-1-one.\n- **E → F (Baeyer–Villiger):** the more substituted CH(CH₃) carbon migrates, so O goes in on that side: F = 7-methyloxepan-2-one (a 7-membered lactone)."},
+{"p":"ii","q":"Match: A with (P) dil. $\\mathrm{H_2SO_4}$ (Q) $\\mathrm{Hg(OAc)_2}$, $\\mathrm{H_2O}$ then $\\mathrm{NaBH_4}$ (R) $\\mathrm{BH_3{\\cdot}THF}$ then $\\mathrm{H_2O_2/OH^-}$; products (1) 1-methylcyclohexanol (2) cyclohexylmethanol (3) 2-methylcyclohexanol.","opts":["P→1, Q→1, R→2","P→1, Q→2, R→3","P→3, Q→1, R→2","P→2, Q→1, R→1"],
+"sol":"P (acid hydration) and Q (oxymercuration) both add –OH Markovnikov to the ring carbon → **1-methylcyclohexanol**. R (hydroboration) puts –OH on the exocyclic $\\mathrm{CH_2}$ → **cyclohexylmethanol**."},
+{"p":"iii","q":"Integer: How many stereoisomers of D are formed in C → D?","type":"integer","val":2,
+"sol":"Syn addition gives only the trans diastereomer, but $\\mathrm{BH_3}$ attacks either face of the planar alkene: a racemic pair — **2**."},
+{"p":"iv","q":"Which carbon migrates in E → F?","opts":["the CH(CH₃) ring carbon (2°)","the CH₂ ring carbon (1°)","the methyl carbon","the carbonyl carbon"],
+"sol":"In Baeyer–Villiger the more substituted group migrates: the **2° CH(CH₃)** ring carbon moves rather than the 1° CH₂."}
+]},
+{"n":147,"ch":"Alcohols, phenols and ethers","topic":"Ester pyrolysis (Ei, syn elimination)","stem":"Butan-2-ol (A) is esterified and the ester is decomposed thermally.\n\n- A → B: $\\mathrm{CH_3COCl}$, pyridine\n- B → C: Δ (773 K)\n- C → D: HBr, peroxide\n- D → E: (i) Mg, ether (ii) $\\mathrm{CO_2}$ (iii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = butan-2-yl ethanoate, C = but-1-ene (+ $\\mathrm{CH_3COOH}$), D = 1-bromobutane, E = pentanoic acid",
+"B = butan-2-yl ethanoate, C = but-2-ene, D = 2-bromobutane, E = 2-methylbutanoic acid",
+"B = butan-2-yl ethanoate, C = but-1-ene, D = 2-bromobutane, E = 2-methylbutanoic acid",
+"B = 2-chlorobutane, C = but-2-ene, D = 2-bromobutane, E = 2-methylbutanoic acid"],
+"sol":"- **A → B:** $\\mathrm{CH_3COCl}$ acetylates –OH; pyridine removes HCl: B = butan-2-yl ethanoate.\n- **B → C (ester pyrolysis):** at 773 K the C=O oxygen takes a β-H through a six-membered ring while the C–O bond breaks (Ei, syn, concerted). The CH₃ side has more H and is more accessible: C = but-1-ene (+ $\\mathrm{CH_3COOH}$).\n- **C → D:** HBr with peroxide: Br to the terminal carbon: D = 1-bromobutane.\n- **D → E:** Grignard + $\\mathrm{CO_2}$, then acid: E = pentanoic acid."},
+{"p":"ii","q":"Multiple correct: Which are true for B → C?","opts":["cyclic 6-membered TS","syn elimination","carbocation intermediate","Hofmann alkene is major"],"ans":"ABD",
+"sol":"(A) True — six-membered cyclic transition state. (B) True — the H and the ester O leave from the same side. (C) False — it is concerted, no carbocation. (D) True — the less substituted alkene (from the CH₃ side) dominates.\n\nAnswer: **(A), (B), (D)**."},
+{"p":"iii","q":"What would 2-bromobutane give with alc. KOH?","opts":["but-2-ene (Saytzeff)","but-1-ene (Hofmann)","butan-2-ol","2-ethoxybutane"],
+"sol":"With a small base (E2), the more substituted alkene forms: **but-2-ene** (Saytzeff) — the opposite of the ester pyrolysis."},
+{"p":"iv","q":"What volume of 0.1 M NaOH neutralises the acid formed by pyrolysis of 11.6 g of B?","opts":["1 L","0.5 L","100 mL","2 L"],
+"sol":"M(B, $\\mathrm{C_6H_{12}O_2}$) = 116: 11.6 g = 0.1 mol → 0.1 mol $\\mathrm{CH_3COOH}$ → 0.1 mol NaOH → 0.1 / 0.1 = **1 L**."},
+{"p":"v","q":"Integer: By how much (g mol⁻¹) does the molar mass increase when 1 mol A is acetylated?","type":"integer","val":42,
+"sol":"–OH → –OCOCH₃: H (1) is replaced by $\\mathrm{COCH_3}$ (43): increase = **42**."}
+]},
+{"n":148,"ch":"Carboxylic acids and derivatives","topic":"Neighbouring-group participation; retention vs inversion","stem":"(S)-Alanine (A) is diazotised in HCl, and the product is converted into a diol and cleaved.\n\n- A → B: $\\mathrm{NaNO_2}$, HCl\n- B → C: (i) conc. NaOH (ii) $\\mathrm{H_3O^+}$\n- C → D: $\\mathrm{CH_3OH}$, $\\mathrm{H^+}$\n- D → E: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_2O}$\n- E → F: $\\mathrm{HIO_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = (S)-2-chloropropanoic acid, C = (R)-lactic acid, D = methyl (R)-2-hydroxypropanoate, E = (R)-propane-1,2-diol, F = ethanal + methanal",
+"B = (R)-2-chloropropanoic acid, C = (S)-lactic acid, D = methyl (S)-2-hydroxypropanoate, E = (S)-propane-1,2-diol, F = ethanal + methanal",
+"B = (±)-2-chloropropanoic acid, C = (±)-lactic acid, D = racemic ester, E = (±)-propane-1,2-diol, F = ethanal + methanal",
+"B = (S)-2-chloropropanoic acid, C = (S)-lactic acid, D = methyl (S)-2-hydroxypropanoate, E = (S)-propane-1,2-diol, F = propanal"],
+"sol":"- **A → B:** the aliphatic diazonium ion loses $\\mathrm{N_2}$, but the neighbouring –COO⁻ attacks from the back first (inversion), forming an α-lactone; $\\mathrm{Cl^-}$ then opens it from the back (second inversion). Two inversions = **retention**: B = (S)-2-chloropropanoic acid.\n- **B → C:** conc. NaOH — high $\\mathrm{[OH^-]}$ attacks directly by $\\mathrm{S_N2}$ (one inversion): C = (R)-2-hydroxypropanoic acid.\n- **C → D:** Fischer esterification (stereocentre untouched).\n- **D → E:** $\\mathrm{LiAlH_4}$ reduces the ester to –CH₂OH: E = (R)-propane-1,2-diol.\n- **E → F:** $\\mathrm{HIO_4}$ cuts C-1–C-2: F = ethanal + methanal."},
+{"p":"ii","q":"Single correct: If B is treated with $\\mathrm{Ag_2O}$/dil. base instead, the hydroxy acid is","opts":["R","S","racemic","meso"],"ans":"B",
+"sol":"**(B) S.** With $\\mathrm{Ag^+}$ and low $\\mathrm{[OH^-]}$, the –COO⁻ again participates: it displaces Cl from the back (α-lactone, inversion), then water opens it from the back (second inversion) — overall **retention**, so the (S) acid."},
+{"p":"iii","q":"What masses of the two carbonyl compounds form from 7.6 g of E?","opts":["4.4 g $\\mathrm{CH_3CHO}$ and 3.0 g HCHO","3.0 g $\\mathrm{CH_3CHO}$ and 4.4 g HCHO","7.6 g $\\mathrm{CH_3CHO}$ only","2.2 g $\\mathrm{CH_3CHO}$ and 1.5 g HCHO"],
+"sol":"M(propane-1,2-diol) = 76: 7.6 g = 0.10 mol → 0.10 mol $\\mathrm{CH_3CHO}$ (× 44 = **4.4 g**) + 0.10 mol HCHO (× 30 = **3.0 g**)."},
+{"p":"iv","q":"Integer: How many chiral centres are there in F?","type":"integer","val":0,
+"sol":"Ethanal and methanal have no stereocentre: **0** — the stereocentre is destroyed by the cleavage."}
+]},
+{"n":149,"ch":"Amines","topic":"Double Hofmann elimination of piperidine","stem":"Piperidine (A) is opened by two successive Hofmann eliminations, and the diene is cleaved and oxidised.\n\n- A → B: $\\mathrm{CH_3I}$ (excess)\n- B → C: (i) moist $\\mathrm{Ag_2O}$ (ii) Δ\n- C → D: (i) $\\mathrm{CH_3I}$ (ii) moist $\\mathrm{Ag_2O}$, Δ\n- D → E: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$\n- E → F: (i) Tollens' reagent (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = N,N-dimethylpiperidinium iodide, C = N,N-dimethylpent-4-en-1-amine, D = penta-1,4-diene, E = propanedial (+ 2 HCHO), F = propanedioic acid",
+"B = N-methylpiperidine, C = pent-1-ene, D = penta-1,3-diene, E = ethanal + propanal, F = ethanoic + propanoic acid",
+"B = N,N-dimethylpiperidinium iodide, C = N,N-dimethylpent-4-en-1-amine, D = penta-1,3-diene, E = propenal + ethanal, F = acrylic acid",
+"B = N,N-dimethylpiperidinium iodide, C = pentane-1,5-diamine, D = cyclopentene, E = pentanedial, F = glutaric acid"],
+"sol":"- **A → B:** excess $\\mathrm{CH_3I}$ methylates N twice: B = N,N-dimethylpiperidinium iodide.\n- **B → C:** moist $\\mathrm{Ag_2O}$ swaps $\\mathrm{I^-}$ for $\\mathrm{OH^-}$; on heating $\\mathrm{OH^-}$ removes a β-H and the C–N bond breaks. N is in a ring, so the ring opens: C = N,N-dimethylpent-4-en-1-amine.\n- **C → D:** a second quaternisation and elimination removes $\\mathrm{(CH_3)_3N}$: D = penta-1,4-diene.\n- **D → E:** ozonolysis: $\\mathrm{OHC{-}CH_2{-}CHO}$ (propanedial) + 2 HCHO.\n- **E → F:** Tollens' oxidises both –CHO: F = propanedioic (malonic) acid."},
+{"p":"ii","q":"How many moles of $\\mathrm{CH_3I}$ are consumed in all per mole of A?","type":"integer","val":3,
+"sol":"Two in A → B (N–H → N–CH₃ → N⁺(CH₃)₂) and one more in C → D (–N(CH₃)₂ → –N⁺(CH₃)₃): **3**."},
+{"p":"iii","q":"Which is more basic in water, A or aniline?","opts":["A (piperidine)","aniline","equal","neither is basic"],
+"sol":"**Piperidine.** It is a 2° alkylamine — its lone pair is localised and pushed by two alkyl groups. Aniline's lone pair is delocalised into the ring."},
+{"p":"iv","q":"Is D a conjugated diene? Which is more stable, D or penta-1,3-diene?","opts":["No; penta-1,3-diene","Yes; D","No; D","Yes; penta-1,3-diene"],
+"sol":"Penta-1,4-diene has isolated C=C (separated by $\\mathrm{CH_2}$) — **not conjugated**. Conjugated **penta-1,3-diene** is more stable (delocalisation)."},
+{"p":"v","q":"How many moles of HCHO are formed per mole of D on ozonolysis?","type":"integer","val":2,
+"sol":"$\\mathrm{CH_2{=}CH{-}CH_2{-}CH{=}CH_2}$: each terminal $\\mathrm{CH_2{=}}$ gives one HCHO — **2**."}
+]},
+{"n":150,"ch":"Hydrocarbons","topic":"Syn dihydroxylation stereochemistry; periodate cleavage","stem":"Calcium carbide (A) is converted into an aldol through the sequence below. Each step gives the major product.\n\n- A → B: $\\mathrm{H_2O}$\n- B → C: (i) $\\mathrm{NaNH_2}$ (ii) $\\mathrm{CH_3I}$\n- C → D: (i) $\\mathrm{NaNH_2}$ (ii) $\\mathrm{CH_3I}$\n- D → E: $\\mathrm{H_2}$, Pd/$\\mathrm{BaSO_4}$, quinoline\n- E → F: cold dil. $\\mathrm{KMnO_4}$\n- F → G: $\\mathrm{HIO_4}$\n- G → H: dil. NaOH, 278 K",
+"parts":[
+{"p":"i","q":"Identify compounds B to H.","opts":[
+"B = ethyne, C = propyne, D = but-2-yne, E = cis-but-2-ene, F = meso-butane-2,3-diol, G = ethanal (2 mol), H = 3-hydroxybutanal",
+"B = ethyne, C = propyne, D = but-2-yne, E = trans-but-2-ene, F = (±)-butane-2,3-diol, G = ethanal (2 mol), H = 3-hydroxybutanal",
+"B = ethyne, C = propyne, D = but-1-yne, E = but-1-ene, F = butane-1,2-diol, G = propanal + HCHO, H = 3-hydroxy-2-methylpentanal",
+"B = ethyne, C = propyne, D = but-2-yne, E = cis-but-2-ene, F = meso-butane-2,3-diol, G = ethanoic acid, H = no reaction"],
+"sol":"- **A → B:** $\\mathrm{CaC_2 + 2H_2O → Ca(OH)_2 + HC{\\equiv}CH}$.\n- **B → C → D:** each $\\mathrm{NaNH_2}$/$\\mathrm{CH_3I}$ replaces one acidic ≡C–H by CH₃: C = propyne, D = but-2-yne.\n- **D → E:** Lindlar (syn): E = cis-but-2-ene.\n- **E → F:** cold dilute $\\mathrm{KMnO_4}$ adds two –OH from the same face (syn). Syn addition to a cis alkene gives F = **meso**-butane-2,3-diol.\n- **F → G:** $\\mathrm{HIO_4}$ cuts the central C–C: G = 2 mol ethanal.\n- **G → H:** dil. NaOH at 278 K: H = 3-hydroxybutanal (aldol)."},
+{"p":"ii","q":"Is F optically active? How many stereoisomers does butane-2,3-diol have in all?","opts":["No (meso); 3","Yes; 4","No (racemic); 2","Yes; 3"],
+"sol":"**No — F is meso.** Butane-2,3-diol has (R,R), (S,S) and meso = **3** stereoisomers."},
+{"p":"iii","q":"If D is reduced with Na/liq. $\\mathrm{NH_3}$ instead and the product is treated with cold dil. $\\mathrm{KMnO_4}$, what is obtained?","opts":["(±)-butane-2,3-diol (racemic)","meso-butane-2,3-diol","butan-2-one","ethanoic acid"],
+"sol":"Na/liq. $\\mathrm{NH_3}$ gives **trans**-but-2-ene; syn dihydroxylation of a trans alkene gives the chiral pair: **(±)-butane-2,3-diol**."},
+{"p":"iv","q":"Which of B, C and D give a white precipitate with ammoniacal $\\mathrm{AgNO_3}$?","opts":["B and C","B only","B, C and D","D only"],
+"sol":"Only terminal alkynes (acidic ≡C–H) form silver acetylides: **B (ethyne) and C (propyne)**. But-2-yne has no ≡C–H."},
+{"p":"v","q":"How many moles of $\\mathrm{HIO_4}$ are consumed per mole of F?","type":"integer","val":1,
+"sol":"F has one vicinal diol C–C bond to cleave: **1** mol $\\mathrm{HIO_4}$."}
+]},
+{"n":151,"ch":"Alcohols, phenols and ethers","topic":"Lactone + excess Grignard; cyclic ether; HI cleavage","stem":"γ-Butyrolactone (A) is opened by a Grignard reagent, and the diol is cyclised and cleaved.\n\n- A → B: (i) $\\mathrm{CH_3MgBr}$ (excess) (ii) $\\mathrm{H_3O^+}$\n- B → C: $\\mathrm{H_2SO_4}$ (cat.), Δ\n- C → D: HI (excess), Δ\n- D → E: alc. KOH (excess), Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 4-methylpentane-1,4-diol, C = 2,2-dimethyloxolane, D = 1,4-diiodo-4-methylpentane, E = 4-methylpenta-1,3-diene",
+"B = pentane-1,4-diol, C = 2-methyloxolane, D = 1,4-diiodopentane, E = penta-1,3-diene",
+"B = 4-methylpentane-1,4-diol, C = 4-methylpent-3-en-1-ol, D = 1-iodo-4-methylpent-3-ene, E = 4-methylpenta-1,3-diene",
+"B = 5-hydroxy-2-methylpentan-2-one, C = 2,2-dimethyloxolane, D = 1,4-diiodo-4-methylpentane, E = 2-methylpenta-1,4-diene"],
+"sol":"- **A → B:** $\\mathrm{CH_3MgBr}$ adds to the lactone C=O; the ring opens to a ketone (alkoxide at the far end). The ketone is more reactive and takes a second CH₃. Hydrolysis: B = 4-methylpentane-1,4-diol.\n- **B → C:** acid makes the 3° –OH leave (3° cation); the 1° –OH at the other end attacks it, closing a five-membered ring: C = 2,2-dimethyloxolane.\n- **C → D:** excess HI breaks both C–O bonds: D = 1,4-diiodo-4-methylpentane.\n- **D → E:** excess alc. KOH removes two HI (Saytzeff at the 3° end, terminal at the 1° end), giving the conjugated diene: E = 4-methylpenta-1,3-diene."},
+{"p":"ii","q":"How many moles of $\\mathrm{CH_3MgBr}$ react per mole of A?","type":"integer","val":2,
+"sol":"**2** — the first forms the ketone, which immediately takes the second."},
+{"p":"iii","q":"Is E conjugated? Does it show geometrical isomerism?","opts":["Yes; no","Yes; yes","No; no","No; yes"],
+"sol":"$\\mathrm{CH_2{=}CH{-}CH{=}C(CH_3)_2}$: the two C=C alternate — **conjugated**. C-1 has two H and C-4 has two CH₃, so neither double bond can show cis/trans: **no** geometrical isomerism."},
+{"p":"iv","q":"How many moles of HI are consumed per mole of C?","type":"integer","val":2,
+"sol":"Each of the two C–O bonds is replaced by C–I (the ring O leaves as water): **2** mol HI."}
+]},
+{"n":152,"ch":"Aldehydes and ketones","topic":"Pinacol coupling and pinacol rearrangement","stem":"Acetophenone (A) undergoes bimolecular reduction, and the diol is rearranged and taken further.\n\n- A → B: Mg/Hg, $\\mathrm{H_2O}$\n- B → C: conc. $\\mathrm{H_2SO_4}$\n- C → D: (i) NaOI (ii) $\\mathrm{H_3O^+}$\n- D → E: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_2O}$\n- E → F: conc. $\\mathrm{H_2SO_4}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 2,3-diphenylbutane-2,3-diol, C = 3,3-diphenylbutan-2-one, D = 2,2-diphenylpropanoic acid, E = 2,2-diphenylpropan-1-ol, F = (E)-1,2-diphenylprop-1-ene",
+"B = 1-phenylethanol, C = styrene, D = benzoic acid, E = benzyl alcohol, F = —",
+"B = 2,3-diphenylbutane-2,3-diol, C = 2,3-diphenylbut-2-ene, D = acetophenone, E = 1-phenylethanol, F = styrene",
+"B = 2,3-diphenylbutane-2,3-diol, C = 3,3-diphenylbutan-2-one, D = 2,2-diphenylpropanoic acid, E = 2,2-diphenylpropan-1-ol, F = 2,2-diphenylpropene"],
+"sol":"- **A → B (pinacol coupling):** Mg/Hg gives one electron to each C=O; the two ketyl radicals couple: B = 2,3-diphenylbutane-2,3-diol.\n- **B → C (pinacol rearrangement):** $\\mathrm{H^+}$ removes one –OH, giving a 3° benzylic cation. A phenyl moves from the neighbouring carbon; the charge moves to the carbon with –OH, which becomes C=O: C = 3,3-diphenylbutan-2-one.\n- **C → D (haloform):** $\\mathrm{CH_3CO{-}}$ → –COOH: D = 2,2-diphenylpropanoic acid.\n- **D → E:** $\\mathrm{LiAlH_4}$: E = 2,2-diphenylpropan-1-ol.\n- **E → F:** the 1° cation would be very unstable; a phenyl shifts (1,2) to give a 3° benzylic cation, which loses $\\mathrm{H^+}$: F = (E)-1,2-diphenylprop-1-ene."},
+{"p":"ii","q":"How many stereoisomers are possible for B?","type":"integer","val":3,
+"sol":"B has two identical stereocentres: (R,R), (S,S) and meso = **3**."},
+{"p":"iii","q":"Which group migrates in B → C?","opts":["phenyl","methyl","hydroxyl","hydride"],
+"sol":"**Phenyl** — it has the higher migratory aptitude (it stabilises the positive charge in the bridged transition state better than CH₃)."},
+{"p":"iv","q":"How many moles of $\\mathrm{CHI_3}$ are formed per mole of C?","type":"integer","val":1,
+"sol":"C has one $\\mathrm{CH_3CO{-}}$ group: **1** mol iodoform."},
+{"p":"v","q":"Name the group that shifts in E → F.","opts":["phenyl (1,2-shift)","methyl (1,2-shift)","hydride (1,2-shift)","no shift — direct E2"],
+"sol":"**Phenyl (1,2-shift).** The 1° carbocation from $\\mathrm{-CH_2OH}$ is very unstable; a neighbouring phenyl migrates to give a 3° benzylic cation, which then loses $\\mathrm{H^+}$."}
+]}
+]

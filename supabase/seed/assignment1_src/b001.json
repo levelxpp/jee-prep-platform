@@ -1,0 +1,411 @@
+[
+{
+"n": 1,
+"ch": "Amines",
+"topic": "Diazotisation and azo coupling",
+"stem": "Benzene (A) is converted into aniline, which is diazotised and coupled with phenol; the dye is then reduced.\n\n- A → B: conc. $\\mathrm{HNO_3}$ / conc. $\\mathrm{H_2SO_4}$\n- B → C: (i) Sn/HCl (ii) NaOH\n- C → D: $\\mathrm{NaNO_2}$/HCl, 273 K\n- D → E: phenol, NaOH\n- E → F: Sn/HCl",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to F.",
+"opts": [
+"B = nitrobenzene, C = aniline, D = benzenediazonium chloride, E = 4-(phenyldiazenyl)phenol (p-hydroxyazobenzene), F = 4-aminophenol (+ aniline)",
+"B = nitrobenzene, C = aniline, D = benzenediazonium chloride, E = 2-(phenyldiazenyl)phenol, F = 2-aminophenol (+ aniline)",
+"B = nitrobenzene, C = aniline, D = benzenediazonium chloride, E = phenyl azo ether (PhN=NOPh), F = phenol (+ aniline)",
+"B = nitrobenzene, C = anilinium chloride, D = phenol, E = 4-hydroxybiphenyl, F = 4-aminobiphenyl"
+],
+"sol": "- **A → B (nitration):** conc. $\\mathrm{H_2SO_4}$ protonates $\\mathrm{HNO_3}$, which loses water to give the electrophile $\\mathrm{NO_2^+}$. It attacks the ring to form the σ-complex; loss of $\\mathrm{H^+}$ restores aromaticity. B = nitrobenzene.\n- **B → C (reduction):** Sn/HCl reduces $\\mathrm{-NO_2}$ to $\\mathrm{-NH_2}$ ($\\mathrm{ArNO_2 + 6[H] → ArNH_2 + 2H_2O}$). In acid the anilinium salt forms; NaOH frees the amine. C = aniline.\n- **C → D (diazotisation):** $\\mathrm{NaNO_2}$/HCl gives $\\mathrm{NO^+}$; the amine N attacks it, the N-nitrosoamine loses water and gives $\\mathrm{-N_2^+}$. Kept at 273–278 K because the diazonium salt decomposes on warming. D = benzenediazonium chloride.\n- **D → E (azo coupling):** in NaOH phenol becomes phenoxide, a strongly activated ring. The weak electrophile $\\mathrm{ArN_2^+}$ attacks the para carbon and the –N=N– link is kept. E = 4-(phenyldiazenyl)phenol, an orange dye.\n- **E → F:** Sn/HCl cleaves –N=N– completely ($\\mathrm{ArN{=}NAr' + 4[H] → ArNH_2 + Ar'NH_2}$). The –OH half becomes 4-aminophenol; the other half is aniline again.\n\nSo B = nitrobenzene, C = aniline, D = benzenediazonium chloride, E = p-hydroxyazobenzene, F = 4-aminophenol (+ aniline)."
+},
+{
+"p": "ii",
+"q": "What does D give with aniline at pH 4–5?",
+"opts": [
+"4-Aminoazobenzene (aniline yellow)",
+"Diazoaminobenzene (PhN=N–NHPh) as the final product",
+"Biphenyl",
+"Phenol and nitrogen gas"
+],
+"sol": "In mildly acidic solution (pH 4–5) the diazonium ion couples at the para carbon of aniline (the –NH₂ group strongly activates the ring), giving the yellow azo dye **4-aminoazobenzene (aniline yellow)**. At this pH enough free aniline is present to react, while the diazonium ion is not destroyed."
+},
+{
+"p": "iii",
+"q": "What does D give with (a) warm water (b) $\\mathrm{H_3PO_2}$?",
+"opts": [
+"(a) phenol (b) benzene",
+"(a) benzene (b) phenol",
+"(a) phenol (b) phenylphosphonic acid",
+"(a) chlorobenzene (b) benzene"
+],
+"sol": "(a) On warming in water, $\\mathrm{N_2}$ leaves and water replaces it: $\\mathrm{C_6H_5N_2^+Cl^- + H_2O → C_6H_5OH + N_2 + HCl}$ — **phenol**.\n\n(b) Hypophosphorous acid is a mild reducing agent: it replaces $\\mathrm{-N_2^+}$ by H, $\\mathrm{C_6H_5N_2Cl + H_3PO_2 + H_2O → C_6H_6 + N_2 + H_3PO_3 + HCl}$ — **benzene**."
+}
+]
+},
+{
+"n": 2,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Picric acid; nucleophilic aromatic substitution",
+"stem": "Benzene (A) is converted into picric acid through an $\\mathrm{S_NAr}$ step.\n\n- A → B: $\\mathrm{Cl_2}$, anhyd. $\\mathrm{FeCl_3}$\n- B → C: fuming $\\mathrm{HNO_3}$ / conc. $\\mathrm{H_2SO_4}$, Δ\n- C → D: (i) aq. $\\mathrm{Na_2CO_3}$, 368 K (ii) $\\mathrm{H_3O^+}$\n- D → E: conc. $\\mathrm{HNO_3}$ / conc. $\\mathrm{H_2SO_4}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = chlorobenzene, C = 1-chloro-2,4-dinitrobenzene, D = 2,4-dinitrophenol, E = 2,4,6-trinitrophenol (picric acid)",
+"B = chlorobenzene, C = 1-chloro-3,5-dinitrobenzene, D = 3,5-dinitrophenol, E = 2,4,6-trinitrophenol (picric acid)",
+"B = chlorobenzene, C = 1-chloro-4-nitrobenzene, D = 4-nitrophenol, E = 2,4-dinitrophenol",
+"B = chlorobenzene, C = 1-chloro-2,4-dinitrobenzene, D = 2,4-dinitrophenol, E = 2,4,6-trinitrotoluene"
+],
+"sol": "- **A → B:** anhyd. $\\mathrm{FeCl_3}$ polarises $\\mathrm{Cl_2}$ and supplies $\\mathrm{Cl^+}$. B = chlorobenzene.\n- **B → C:** Cl deactivates (–I) but directs ortho/para (+R). Under forcing conditions two $\\mathrm{-NO_2}$ groups enter ortho and para to Cl. C = 1-chloro-2,4-dinitrobenzene.\n- **C → D:** Cl on a benzene ring is normally not replaced by $\\mathrm{OH^-}$, but o/p $\\mathrm{-NO_2}$ groups stabilise the negative addition intermediate (addition–elimination, $\\mathrm{S_NAr}$), so hydrolysis works at only 368 K. Acidification gives D = 2,4-dinitrophenol.\n- **D → E:** –OH strongly activates the ring, so the last ortho position is nitrated easily. E = 2,4,6-trinitrophenol (picric acid)."
+},
+{
+"p": "ii",
+"q": "Arrange in increasing order of $\\mathrm{p}K_a$: E, D, 4-nitrophenol, phenol, ethanol.",
+"opts": [
+"E < D < 4-nitrophenol < phenol < ethanol",
+"ethanol < phenol < 4-nitrophenol < D < E",
+"D < E < 4-nitrophenol < phenol < ethanol",
+"E < D < phenol < 4-nitrophenol < ethanol"
+],
+"sol": "Lower $\\mathrm{p}K_a$ = stronger acid. Each o/p $\\mathrm{-NO_2}$ group withdraws electrons by –R and –I and stabilises the phenoxide ion, so acidity rises with the number of nitro groups: picric acid (E, three) > 2,4-dinitrophenol (D, two) > 4-nitrophenol (one) > phenol > ethanol (alkoxide not resonance-stabilised).\n\nIncreasing $\\mathrm{p}K_a$: **E < D < 4-nitrophenol < phenol < ethanol**."
+},
+{
+"p": "iii",
+"q": "Order of reactivity towards aq. NaOH: chlorobenzene, 1-chloro-4-nitrobenzene, C, 2,4,6-trinitrochlorobenzene.",
+"opts": [
+"2,4,6-trinitrochlorobenzene > C > 1-chloro-4-nitrobenzene > chlorobenzene",
+"chlorobenzene > 1-chloro-4-nitrobenzene > C > 2,4,6-trinitrochlorobenzene",
+"C > 2,4,6-trinitrochlorobenzene > 1-chloro-4-nitrobenzene > chlorobenzene",
+"1-chloro-4-nitrobenzene > C > 2,4,6-trinitrochlorobenzene > chlorobenzene"
+],
+"sol": "In $\\mathrm{S_NAr}$ the rate depends on how well the negative intermediate is stabilised. Every $\\mathrm{-NO_2}$ group ortho or para to Cl delocalises that charge. Three such groups (trinitro) > two (C) > one (4-nitro) > none (chlorobenzene, needs 623 K and high pressure).\n\nOrder: **trinitro > C > 4-nitro > chlorobenzene**."
+},
+{
+"p": "iv",
+"q": "True or false: picric acid is 2,4,6-trinitrotoluene.",
+"opts": [
+"False — picric acid is 2,4,6-trinitrophenol",
+"True — picric acid is 2,4,6-trinitrotoluene",
+"False — picric acid is 2,4-dinitrophenol",
+"False — picric acid is 1,3,5-trinitrobenzene"
+],
+"sol": "**False.** Picric acid is 2,4,6-trinitrophenol (compound E). 2,4,6-Trinitrotoluene is TNT, a different explosive with a –CH₃ group in place of –OH."
+}
+]
+},
+{
+"n": 3,
+"ch": "Amines",
+"topic": "Gattermann–Koch, oximes and the carbylamine reaction",
+"stem": "Benzene (A) is formylated, and the aldehyde is converted into benzyl isocyanide.\n\n- A → B: CO, HCl, anhyd. $\\mathrm{AlCl_3}$/CuCl\n- B → C: $\\mathrm{NH_2OH}$\n- C → D: $\\mathrm{H_2}$, Ni\n- D → E: $\\mathrm{CHCl_3}$, alc. KOH, Δ",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"ch": "Aldehydes and ketones",
+"opts": [
+"B = benzaldehyde, C = benzaldoxime, D = benzylamine, E = benzyl isocyanide",
+"B = benzaldehyde, C = benzaldoxime, D = aniline, E = phenyl isocyanide",
+"B = benzoyl chloride, C = benzamide, D = benzylamine, E = benzyl cyanide",
+"B = benzaldehyde, C = benzaldehyde hydrazone, D = benzylamine, E = benzyl cyanide"
+],
+"sol": "- **A → B (Gattermann–Koch):** CO + HCl with anhyd. $\\mathrm{AlCl_3}$/CuCl act like formyl chloride; the electrophile $\\mathrm{HCO^+}$ substitutes a ring H. B = benzaldehyde.\n- **B → C:** hydroxylamine adds to C=O and water is lost, giving C=N–OH. C = benzaldoxime.\n- **C → D:** $\\mathrm{H_2}$/Ni reduces C=N and cleaves N–O, giving the 1° amine D = benzylamine ($\\mathrm{C_6H_5CH_2NH_2}$).\n- **D → E (carbylamine):** $\\mathrm{CHCl_3}$ + alc. KOH give dichlorocarbene, which turns a 1° amine into a foul-smelling isocyanide. E = benzyl isocyanide ($\\mathrm{C_6H_5CH_2N{\\equiv}C}$)."
+},
+{
+"p": "ii",
+"q": "How many geometrical isomers does C have?",
+"sol": "The C=N carbon carries two different groups (H and $\\mathrm{C_6H_5}$), and the N carries –OH and a lone pair. So E/Z (syn/anti) isomers exist about C=N: **2**.",
+"type": "integer",
+"val": 2
+},
+{
+"p": "iii",
+"q": "Which can give E: (a) D + $\\mathrm{CHCl_3}$/KOH (b) N-methylbenzylamine + $\\mathrm{CHCl_3}$/KOH (c) benzyl tosylate + KCN?",
+"opts": [
+"(a) only",
+"(a) and (b)",
+"(a) and (c)",
+"(a), (b) and (c)"
+],
+"sol": "(a) Yes — the carbylamine reaction works only with **primary** amines, and D is primary.\n(b) No — N-methylbenzylamine is a 2° amine and does not give the carbylamine reaction.\n(c) No — KCN is ionic, so $\\mathrm{CN^-}$ attacks through carbon and gives benzyl **cyanide** (nitrile), not the isocyanide.\n\nAnswer: **(a) only**."
+},
+{
+"p": "iv",
+"q": "Can D be made by Gabriel synthesis?",
+"opts": [
+"Yes — potassium phthalimide + benzyl chloride, then hydrolysis gives benzylamine",
+"No — Gabriel synthesis gives only aromatic amines",
+"No — Gabriel synthesis gives only secondary amines",
+"No — benzyl halides do not react with potassium phthalimide"
+],
+"sol": "**Yes.** Gabriel synthesis makes primary amines from alkyl halides that undergo $\\mathrm{S_N2}$. Benzyl chloride reacts readily with potassium phthalimide; hydrolysis (or hydrazinolysis) then releases benzylamine. (It fails only for aryl amines, because aryl halides do not undergo $\\mathrm{S_N2}$.)"
+}
+]
+},
+{
+"n": 4,
+"ch": "Amines",
+"topic": "Protecting –NH₂ by acetylation",
+"stem": "Acetanilide (A) is brominated and the product is hydrolysed.\n\n- A → B: $\\mathrm{Br_2}$, $\\mathrm{CH_3COOH}$\n- B → C: $\\mathrm{H_3O^+}$, Δ",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B and C.",
+"opts": [
+"B = 4-bromoacetanilide, C = 4-bromoaniline",
+"B = 2,4,6-tribromoacetanilide, C = 2,4,6-tribromoaniline",
+"B = 3-bromoacetanilide, C = 3-bromoaniline",
+"B = N-bromoacetanilide, C = aniline"
+],
+"sol": "- **A → B:** –NHCOCH₃ is o/p-directing and activating, but weaker than –NH₂ because the N lone pair is also delocalised into C=O. Bromination stops at one Br, and the bulky group favours para. B = 4-bromoacetanilide.\n- **B → C:** acid hydrolysis of the amide removes the acetyl group. C = 4-bromoaniline — the standard way to make a mono-bromoaniline."
+},
+{
+"p": "ii",
+"q": "What does A give with $\\mathrm{LiAlH_4}$?",
+"opts": [
+"N-ethylaniline",
+"Aniline + ethanol",
+"N-methylaniline",
+"Benzylamine"
+],
+"sol": "$\\mathrm{LiAlH_4}$ reduces an amide C=O to $\\mathrm{CH_2}$ without removing any carbon: $\\mathrm{C_6H_5NH{-}CO{-}CH_3 → C_6H_5NH{-}CH_2{-}CH_3}$. Product: **N-ethylaniline**, a 2° amine."
+},
+{
+"p": "iii",
+"q": "What does C give with $\\mathrm{NaNO_2}$/HCl and then CuCN?",
+"opts": [
+"4-Bromobenzonitrile",
+"4-Bromophenyl isocyanide",
+"4-Bromobenzamide",
+"Benzonitrile"
+],
+"sol": "$\\mathrm{NaNO_2}$/HCl at 273 K diazotises –NH₂ to give 4-bromobenzenediazonium chloride; CuCN then replaces $\\mathrm{-N_2^+}$ by –CN (Sandmeyer). Product: **4-bromobenzonitrile**."
+}
+]
+},
+{
+"n": 5,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Cumene process, Kolbe reaction, aspirin",
+"stem": "Aspirin is made industrially from benzene via the cumene process. 7.8 g of benzene is used and the overall yield is 50%.\n\n- A → B: $\\mathrm{CH_2{=}CHCH_3}$, $\\mathrm{H_3PO_4}$\n- B → C: $\\mathrm{O_2}$, air\n- C → D: $\\mathrm{H_3O^+}$\n- D → E: (i) NaOH (ii) $\\mathrm{CO_2}$, 400 K (iii) $\\mathrm{H_3O^+}$\n- E → F: $\\mathrm{(CH_3CO)_2O}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to F.",
+"opts": [
+"B = cumene, C = cumene hydroperoxide, D = phenol (+ propanone), E = salicylic acid, F = aspirin",
+"B = n-propylbenzene, C = 1-phenylpropyl hydroperoxide, D = phenol (+ propanal), E = salicylic acid, F = aspirin",
+"B = cumene, C = cumene hydroperoxide, D = phenol (+ propanone), E = 4-hydroxybenzoic acid, F = 4-acetoxybenzoic acid",
+"B = cumene, C = 2-phenylpropan-2-ol, D = acetophenone (+ methanol), E = benzoic acid, F = benzoic anhydride"
+],
+"sol": "- **A → B:** $\\mathrm{H_3PO_4}$ protonates propene to the more stable 2° isopropyl cation, which alkylates benzene (Friedel–Crafts). B = cumene.\n- **B → C:** air oxidises the benzylic 3° C–H by a radical chain. C = cumene hydroperoxide.\n- **C → D:** acid protonates –OOH; as water leaves, phenyl migrates to oxygen. Water attacks the cation and the hemiketal splits into D = phenol + propanone.\n- **D → E (Kolbe):** phenoxide + $\\mathrm{CO_2}$ at 400 K, then acid: –COOH enters ortho to –OH. E = salicylic acid.\n- **E → F:** acetic anhydride acetylates the phenolic –OH. F = acetylsalicylic acid (aspirin)."
+},
+{
+"p": "ii",
+"q": "What mass of aspirin (M = 180) is obtained?",
+"opts": [
+"9.0 g",
+"18.0 g",
+"4.5 g",
+"7.8 g"
+],
+"sol": "Moles of benzene = 7.8 ÷ 78 = 0.10 mol. Every step is 1 : 1, so 0.10 mol aspirin at 100% yield; at 50% overall yield, 0.050 mol.\n\nMass = 0.050 × 180 = **9.0 g**."
+},
+{
+"p": "iii",
+"q": "What mass of propanone is formed per 12.0 g of B?",
+"opts": [
+"5.8 g",
+"2.9 g",
+"11.6 g",
+"6.0 g"
+],
+"sol": "B is cumene, $\\mathrm{C_9H_{12}}$, M = 120. 12.0 ÷ 120 = 0.10 mol cumene → 0.10 mol propanone (one acetone per cumene).\n\nMass = 0.10 × 58 = **5.8 g**."
+},
+{
+"p": "iv",
+"q": "Single correct: In C → D, the group that migrates to oxygen is",
+"opts": [
+"$\\mathrm{CH_3}$",
+"phenyl",
+"H",
+"isopropyl"
+],
+"ans": "B",
+"sol": "**(B) phenyl.** When water leaves the protonated hydroperoxide, the group with the highest migratory aptitude (best able to stabilise the positive charge in the transition state) moves to oxygen. Aryl migrates in preference to methyl. If $\\mathrm{CH_3}$ migrated, the products would be acetophenone + methanol, which are not formed."
+}
+]
+},
+{
+"n": 6,
+"ch": "General organic chemistry",
+"topic": "Statement I / Statement II",
+"stem": "Statement I / Statement II (2023–24 pattern). For each pair, state whether each statement is true or false.",
+"parts": [
+{
+"p": "i",
+"ch": "Haloalkanes",
+"q": "I: KCN gives alkyl cyanides and AgCN gives isocyanides.\n\nII: Both KCN and AgCN are ionic.",
+"opts": [
+"I true, II false",
+"I true, II true",
+"I false, II true",
+"I false, II false"
+],
+"sol": "**I true, II false.** KCN is ionic: free $\\mathrm{CN^-}$ attacks through carbon (the more nucleophilic end) and gives R–CN. AgCN is largely covalent (Ag–C bond): carbon is tied up, so nitrogen's lone pair attacks and R–NC forms. Statement II wrongly calls AgCN ionic."
+},
+{
+"p": "ii",
+"ch": "Alcohols, phenols and ethers",
+"q": "I: Bromination of phenol in $\\mathrm{CS_2}$ needs a Lewis acid.\n\nII: –OH strongly activates the ring.",
+"opts": [
+"I false, II true",
+"I true, II true",
+"I true, II false",
+"I false, II false"
+],
+"sol": "**I false, II true.** Phenol is so strongly activated by –OH that $\\mathrm{Br_2}$ reacts without any Lewis acid: in $\\mathrm{CS_2}$/$\\mathrm{CHCl_3}$ at low temperature monobromophenols form, and with bromine water 2,4,6-tribromophenol precipitates."
+},
+{
+"p": "iii",
+"ch": "Aldehydes and ketones",
+"q": "I: Clemmensen reduction can be used for β-hydroxy ketones.\n\nII: Wolff–Kishner reduction can be used for α-chloro ketones.",
+"opts": [
+"I false, II false",
+"I true, II true",
+"I true, II false",
+"I false, II true"
+],
+"sol": "**I false, II false.** Clemmensen uses Zn–Hg/conc. HCl: a β-hydroxy group would be substituted or eliminated by the hot acid. Wolff–Kishner uses hydrazine/KOH at high temperature: an α-chloro ketone would undergo elimination/substitution with the base. Choose Clemmensen for base-sensitive and Wolff–Kishner for acid-sensitive molecules."
+},
+{
+"p": "iv",
+"ch": "Alcohols, phenols and ethers",
+"q": "I: Aryl halides cannot be prepared from phenols and HX.\n\nII: The C–O bond of phenol has partial double-bond character.",
+"opts": [
+"I true, II true, and II explains I",
+"I true, II true, but II does not explain I",
+"I true, II false",
+"I false, II true"
+],
+"sol": "**Both true, and II explains I.** The O lone pair is in resonance with the ring, so the C–O bond has partial double-bond character and is hard to break; hence phenols cannot be converted into aryl halides by HX."
+},
+{
+"p": "v",
+"ch": "Hydrocarbons",
+"q": "I: cis-But-2-ene has a lower dipole moment than trans-but-2-ene.\n\nII: trans-But-2-ene is more stable than cis-but-2-ene.",
+"opts": [
+"I false, II true",
+"I true, II true",
+"I true, II false",
+"I false, II false"
+],
+"sol": "**I false, II true.** In trans-but-2-ene the two C–CH₃ bond dipoles point opposite ways and cancel (μ ≈ 0); in cis they add, so cis has the higher dipole moment. trans is more stable because the two $\\mathrm{CH_3}$ groups are far apart (less steric strain)."
+},
+{
+"p": "vi",
+"ch": "Aldehydes and ketones",
+"q": "I: An acetal is stable in basic medium.\n\nII: An acetal is hydrolysed by aqueous base.",
+"opts": [
+"I true, II false",
+"I true, II true",
+"I false, II true",
+"I false, II false"
+],
+"sol": "**I true, II false.** An acetal has no acidic H and no good leaving group under basic conditions, so it survives base — which is why acetals protect C=O during reactions with Grignard reagents, $\\mathrm{LiAlH_4}$ or bases. It is hydrolysed only by aqueous **acid**."
+}
+]
+},
+{
+"n": 7,
+"ch": "Hydrocarbons",
+"topic": "Kolbe electrolysis, Wurtz, Saytzeff, ozonolysis",
+"stem": "An aqueous solution of sodium succinate (A) is electrolysed, and the gas formed at the anode is used further.\n\n- A → B: electrolysis\n- B → C: HBr\n- C → D: Na, dry ether\n- D → E: $\\mathrm{Br_2}$, hν\n- E → F: alc. KOH, Δ\n- F → G: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to G.",
+"opts": [
+"B = ethene, C = bromoethane, D = butane, E = 2-bromobutane, F = but-2-ene, G = ethanal",
+"B = ethene, C = bromoethane, D = butane, E = 1-bromobutane, F = but-1-ene, G = propanal + methanal",
+"B = ethane, C = bromoethane, D = butane, E = 2-bromobutane, F = but-2-ene, G = ethanal",
+"B = ethyne, C = 1,1-dibromoethane, D = but-2-yne, E = 2-bromobutane, F = but-2-ene, G = ethanoic acid"
+],
+"sol": "- **A → B (Kolbe):** at the anode each –COO⁻ loses an electron and then $\\mathrm{CO_2}$; the two radical centres are on adjacent carbons, so they form a π bond. B = ethene.\n- **B → C:** HBr adds across the symmetrical C=C. C = bromoethane.\n- **C → D (Wurtz):** $\\mathrm{2C_2H_5Br + 2Na → C_4H_{10} + 2NaBr}$. D = butane.\n- **D → E:** the bromine radical is very selective for the more stable 2° radical. E = 2-bromobutane.\n- **E → F:** alc. KOH eliminates HBr (E2) towards the more substituted alkene (Saytzeff). F = but-2-ene.\n- **F → G:** reductive ozonolysis cuts C=C: $\\mathrm{CH_3CH{=}CHCH_3 → 2CH_3CHO}$. G = ethanal."
+},
+{
+"p": "ii",
+"q": "Name the gases evolved at the anode and the cathode in the first step.",
+"opts": [
+"Anode: $\\mathrm{C_2H_4}$ + $\\mathrm{CO_2}$; cathode: $\\mathrm{H_2}$",
+"Anode: $\\mathrm{H_2}$; cathode: $\\mathrm{C_2H_4}$ + $\\mathrm{CO_2}$",
+"Anode: $\\mathrm{O_2}$; cathode: $\\mathrm{H_2}$",
+"Anode: $\\mathrm{C_2H_6}$ + $\\mathrm{CO_2}$; cathode: $\\mathrm{H_2}$"
+],
+"sol": "Anode (oxidation): the succinate ion loses 2e⁻ and 2 $\\mathrm{CO_2}$, giving **ethene + $\\mathrm{CO_2}$**. Cathode (reduction): $\\mathrm{2H_2O + 2e^- → H_2 + 2OH^-}$, giving **$\\mathrm{H_2}$**; the solution becomes alkaline."
+},
+{
+"p": "iii",
+"q": "How many alkanes are formed when a mixture of $\\mathrm{CH_3COONa}$ and $\\mathrm{C_2H_5COONa}$ is electrolysed?",
+"type": "integer",
+"val": 3,
+"sol": "Two different radicals, $\\mathrm{CH_3·}$ and $\\mathrm{C_2H_5·}$, form at the anode and combine in every possible way: R–R (ethane), R–R′ (propane) and R′–R′ (butane). So **3** alkanes."
+}
+]
+},
+{
+"n": 8,
+"ch": "General organic chemistry",
+"topic": "Resonance energy",
+"stem": "**Paragraph (resonance energy).** Heats of hydrogenation (kcal mol⁻¹): cyclohexene 28.6, cyclohexa-1,3-diene 54.6, benzene 49.8.",
+"parts": [
+{
+"p": "i",
+"q": "Integer: Calculate the resonance energy of benzene (kcal mol⁻¹).",
+"type": "integer",
+"val": 36,
+"sol": "If benzene had three isolated C=C bonds, its heat of hydrogenation would be 3 × 28.6 = 85.8 kcal mol⁻¹. The observed value is 49.8, so benzene is more stable than expected by 85.8 − 49.8 = **36 kcal mol⁻¹** — its resonance energy."
+},
+{
+"p": "ii",
+"q": "Calculate the resonance energy of cyclohexa-1,3-diene.",
+"opts": [
+"2.6 kcal mol⁻¹",
+"26 kcal mol⁻¹",
+"5.2 kcal mol⁻¹",
+"8.4 kcal mol⁻¹"
+],
+"sol": "Expected for two isolated C=C: 2 × 28.6 = 57.2 kcal mol⁻¹; observed 54.6. Resonance energy = 57.2 − 54.6 = **2.6 kcal mol⁻¹**. A conjugated diene is only slightly stabilised, far less than an aromatic ring."
+},
+{
+"p": "iii",
+"q": "Integer: Give the sum of the numbers of benzenoid (Kekulé) resonating structures of naphthalene, anthracene and phenanthrene.",
+"type": "integer",
+"val": 12,
+"sol": "Count the arrangements of alternating double bonds: naphthalene 3, anthracene 4, phenanthrene 5. Sum = **12**. (Phenanthrene, with more Kekulé structures, is more stable than anthracene.)"
+},
+{
+"p": "iv",
+"q": "Multiple correct: Which make a resonating structure more stable?",
+"opts": [
+"all atoms with complete octets",
+"more covalent bonds",
+"negative charge on the more electronegative atom",
+"like charges on adjacent atoms"
+],
+"ans": "ABC",
+"sol": "A more stable (more important) canonical structure has (A) all atoms with complete octets, (B) more covalent bonds, and (C) negative charge on the more electronegative atom. (D) Like charges on adjacent atoms repel, so that structure is **less** stable.\n\nAnswer: **(A), (B), (C)**."
+},
+{
+"p": "v",
+"q": "Which has the greater resonance energy, the allyl cation or the benzyl cation?",
+"opts": [
+"Benzyl cation",
+"Allyl cation",
+"Both are equal",
+"Neither is resonance-stabilised"
+],
+"sol": "In the benzyl cation the positive charge is delocalised over the $\\mathrm{CH_2}$ carbon and the ortho and para ring carbons (5 contributing structures counting Kekulé forms), against only 2 for the allyl cation. More delocalisation → larger resonance energy: **benzyl cation**."
+}
+]
+}
+]

@@ -1,0 +1,136 @@
+[
+{"n":49,"ch":"Alcohols, phenols and ethers","topic":"Phenol from sulphonic acid; bromination; Grignard on HCHO","stem":"Benzene (A) is sulphonated and converted into phenol, which is brominated in a non-polar solvent.\n\n- A → B: conc. $\\mathrm{H_2SO_4}$ (fuming)\n- B → C: (i) NaOH (fused) (ii) $\\mathrm{H_3O^+}$\n- C → D: $\\mathrm{Br_2}$ in $\\mathrm{CS_2}$, 273 K\n- D → E: (i) NaOH (ii) $\\mathrm{CH_3I}$\n- E → F: (i) Mg, dry ether (ii) HCHO (iii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = benzenesulphonic acid, C = phenol, D = 4-bromophenol, E = 4-bromoanisole, F = (4-methoxyphenyl)methanol",
+"B = benzenesulphonic acid, C = phenol, D = 2,4,6-tribromophenol, E = 2,4,6-tribromoanisole, F = (2,4,6-tribromophenyl)methanol",
+"B = benzenesulphonic acid, C = phenol, D = 4-bromophenol, E = 4-bromoanisole, F = 4-methoxybenzoic acid",
+"B = benzenesulphonic acid, C = sodium benzenesulphonate, D = 3-bromobenzenesulphonic acid, E = methyl 3-bromobenzenesulphonate, F = no reaction"],
+"sol":"- **A → B:** fuming $\\mathrm{H_2SO_4}$ ($\\mathrm{SO_3}$ as electrophile): B = benzenesulphonic acid.\n- **B → C:** fusing the sodium salt with NaOH replaces –SO₃Na by –ONa; acid gives C = phenol.\n- **C → D:** in non-polar $\\mathrm{CS_2}$ at 273 K phenol is not ionised and $\\mathrm{Br_2}$ is only weakly polarised, so one Br enters, mainly para: D = 4-bromophenol. No Lewis acid is needed.\n- **D → E (Williamson):** phenoxide + $\\mathrm{CH_3I}$: E = 4-bromoanisole.\n- **E → F:** Mg forms the aryl Grignard; it adds to HCHO and hydrolysis gives a 1° alcohol with one more carbon: F = (4-methoxyphenyl)methanol (anisyl alcohol)."},
+{"p":"ii","q":"What does C give with bromine water?","opts":["2,4,6-tribromophenol (white precipitate)","4-bromophenol only","2-bromophenol + 4-bromophenol","bromobenzene"],
+"sol":"In water phenol partly ionises to the even more reactive phenoxide, and water polarises $\\mathrm{Br_2}$, so all o/p positions are substituted: **2,4,6-tribromophenol**, a white precipitate."},
+{"p":"iii","q":"Statement I: bromination of phenol in $\\mathrm{CHCl_3/CS_2}$ needs a Lewis acid. Statement II: a Lewis acid polarises $\\mathrm{Br_2}$.","opts":["I false, II true","I true, II true; II explains I","I true, II false","Both false"],
+"sol":"**I false, II true.** –OH activates the ring so strongly that bromine reacts without any Lewis acid. Statement II is a correct general fact — a Lewis acid does polarise $\\mathrm{Br_2}$ — but it is not needed here."},
+{"p":"iv","q":"Is sulphonation of benzene reversible?","opts":[
+"Yes — heating benzenesulphonic acid with dilute acid/steam removes –SO₃H",
+"No — it is completely irreversible",
+"Only in the presence of $\\mathrm{AlCl_3}$",
+"Only for nitrobenzene"],
+"sol":"**Yes.** Sulphonation is reversible: heating benzenesulphonic acid with dilute $\\mathrm{H_2SO_4}$ or superheated steam gives back benzene. This is why –SO₃H can be used as a temporary blocking group."}
+]},
+{"n":50,"ch":"Aldehydes and ketones","topic":"Nitrile to aldehyde (DIBAL-H); haloform","stem":"Aniline (A) is converted into a nitrile, then an aldehyde and a methyl ketone.\n\n- A → B: $\\mathrm{NaNO_2}$, HCl, 273–278 K\n- B → C: CuCN/KCN\n- C → D: (i) DIBAL-H (ii) $\\mathrm{H_2O}$\n- D → E: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_3O^+}$\n- E → F: PCC\n- F → G: (i) NaOI (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = benzenediazonium chloride, C = benzonitrile, D = benzaldehyde, E = 1-phenylethanol, F = acetophenone, G = benzoic acid (+ $\\mathrm{CHI_3}$)",
+"B = benzenediazonium chloride, C = phenyl isocyanide, D = N-methylaniline, E = N,N-dimethylaniline, F = no reaction, G = aniline",
+"B = benzenediazonium chloride, C = benzonitrile, D = benzylamine, E = N-methylbenzylamine, F = benzaldehyde, G = benzoic acid",
+"B = benzenediazonium chloride, C = benzonitrile, D = benzaldehyde, E = 2-phenylethanol, F = phenylacetaldehyde, G = phenylacetic acid"],
+"sol":"- **A → B:** $\\mathrm{NaNO_2}$/HCl at 273–278 K diazotises the aromatic 1° amine: B = benzenediazonium chloride.\n- **B → C (Sandmeyer):** CuCN/KCN: C = benzonitrile.\n- **C → D:** DIBAL-H reduces the nitrile only to the imine, which water hydrolyses to the aldehyde: D = benzaldehyde.\n- **D → E:** $\\mathrm{CH_3MgBr}$ then hydrolysis: E = 1-phenylethanol (2°).\n- **E → F:** PCC: F = acetophenone.\n- **F → G (haloform):** NaOI turns $\\mathrm{CH_3CO{-}}$ into –COO⁻ and removes CH₃ as $\\mathrm{CHI_3}$; acid gives G = benzoic acid."},
+{"p":"ii","q":"Give two other reactions that convert benzoyl chloride or C into D.","opts":[
+"Rosenmund (benzoyl chloride: $\\mathrm{H_2}$, Pd/$\\mathrm{BaSO_4}$); Stephen (C: $\\mathrm{SnCl_2}$/HCl, then $\\mathrm{H_3O^+}$)",
+"Clemmensen (benzoyl chloride: Zn–Hg/HCl); Wolff–Kishner (C: $\\mathrm{NH_2NH_2}$/KOH)",
+"Étard (benzoyl chloride: $\\mathrm{CrO_2Cl_2}$); Gattermann–Koch (C: CO/HCl)",
+"Cannizzaro (benzoyl chloride: conc. KOH); Hofmann (C: $\\mathrm{Br_2}$/NaOH)"],
+"sol":"**Rosenmund reduction** of benzoyl chloride ($\\mathrm{H_2}$, Pd/$\\mathrm{BaSO_4}$) and **Stephen reduction** of C ($\\mathrm{SnCl_2}$/HCl, then $\\mathrm{H_3O^+}$) both give benzaldehyde."},
+{"p":"iii","q":"What does C give on complete hydrolysis with $\\mathrm{H_3O^+}$?","opts":["benzoic acid","benzamide","benzaldehyde","aniline"],
+"sol":"–C≡N is hydrolysed first to the amide and then to the acid: **benzoic acid**."},
+{"p":"iv","q":"Which of D, E and F give the iodoform test?","opts":["E and F","D, E and F","F only","D only"],
+"sol":"The test needs $\\mathrm{CH_3CO{-}}$ or $\\mathrm{CH_3CH(OH){-}}$. **E** (1-phenylethanol, $\\mathrm{CH_3CH(OH)Ph}$) and **F** (acetophenone, $\\mathrm{CH_3COPh}$) qualify; D (benzaldehyde) has neither."}
+]},
+{"n":51,"ch":"Aldehydes and ketones","topic":"Cyclic trimerisation; Rosenmund; Cannizzaro","stem":"Ethyne (A) is trimerised, and the arene is carried through to a Cannizzaro reaction.\n\n- A → B: red-hot Fe tube, 873 K\n- B → C: $\\mathrm{CH_3Cl}$, anhyd. $\\mathrm{AlCl_3}$\n- C → D: $\\mathrm{Cl_2}$, anhyd. $\\mathrm{FeCl_3}$\n- D → E: (i) $\\mathrm{KMnO_4}$/KOH, Δ (ii) $\\mathrm{H_3O^+}$\n- E → F: (i) $\\mathrm{SOCl_2}$ (ii) $\\mathrm{H_2}$, Pd/$\\mathrm{BaSO_4}$\n- F → G: conc. KOH",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = benzene, C = toluene, D = 4-chlorotoluene, E = 4-chlorobenzoic acid, F = 4-chlorobenzaldehyde, G = (4-chlorophenyl)methanol",
+"B = benzene, C = toluene, D = benzyl chloride, E = benzoic acid, F = benzaldehyde, G = benzyl alcohol",
+"B = benzene, C = toluene, D = 3-chlorotoluene, E = 3-chlorobenzoic acid, F = 3-chlorobenzaldehyde, G = 3-chlorobenzyl alcohol",
+"B = cyclooctatetraene, C = methylcyclooctatetraene, D = chloro derivative, E = cyclooctanecarboxylic acid, F = aldehyde, G = alcohol"],
+"sol":"- **A → B:** ethyne through a red-hot iron tube at 873 K trimerises: B = benzene.\n- **B → C (Friedel–Crafts):** C = toluene.\n- **C → D:** $\\mathrm{Cl_2/FeCl_3}$ chlorinates o/p to CH₃; para is used: D = 4-chlorotoluene.\n- **D → E:** hot alkaline $\\mathrm{KMnO_4}$ oxidises CH₃ to –COOH; Cl is untouched: E = 4-chlorobenzoic acid.\n- **E → F:** $\\mathrm{SOCl_2}$ gives the acid chloride; Rosenmund stops at the aldehyde: F = 4-chlorobenzaldehyde.\n- **F → G (Cannizzaro):** F has no α-H; one molecule transfers hydride to another. The acceptor becomes G = (4-chlorophenyl)methanol."},
+{"p":"ii","q":"What is the other product of the last step?","opts":["potassium 4-chlorobenzoate","4-chlorotoluene","4-chlorobenzyl chloride","4-chlorophenol"],
+"sol":"Cannizzaro is a disproportionation: one aldehyde molecule is reduced to the alcohol and the other is oxidised to the carboxylate — **potassium 4-chlorobenzoate**."}
+]},
+{"n":52,"ch":"General organic chemistry","topic":"Polarimetry and enantiomeric excess","stem":"**Paragraph (polarimetry):** $[\\alpha] = \\alpha_{obs}/(l \\times c)$, with $l$ in dm and $c$ in g mL⁻¹.",
+"parts":[
+{"p":"i","q":"A 0.5 M solution of butan-2-ol in a 100 cm tube shows $\\alpha_{obs}$ = +30°. Calculate $[\\alpha]$.","opts":["≈ +81°","+60°","+3.0°","≈ +8.1°"],
+"sol":"l = 100 cm = 10 dm; c = 0.5 mol L⁻¹ × 74 g mol⁻¹ = 37 g L⁻¹ = 0.037 g mL⁻¹.\n\n$[\\alpha]$ = 30 / (10 × 0.037) ≈ **+81°**."},
+{"p":"ii","q":"What are $\\alpha_{obs}$ and $[\\alpha]$ if the tube length is halved?","opts":["+15°; +81°","+15°; +40.5°","+30°; +162°","+60°; +81°"],
+"sol":"Observed rotation is proportional to path length, so halving l halves $\\alpha_{obs}$ → **+15°**. $[\\alpha]$ is a property of the compound and stays **+81°**."},
+{"p":"iii","q":"A mixture shows α = +12° when the pure (+)-isomer shows +20°. Find the optical purity and % of each enantiomer.","opts":["60%; 80% (+), 20% (−)","60%; 60% (+), 40% (−)","40%; 70% (+), 30% (−)","60%; 100% (+), 0% (−)"],
+"sol":"Optical purity = 12/20 × 100 = **60%**. This 60% excess is (+); the other 40% is racemic (20% + and 20% −). So (+) = 60 + 20 = **80%**, (−) = **20%**. Formula: % major = (100 + OP)/2."},
+{"p":"iv","q":"Calculate the enantiomeric excess of a mixture of 10 mol (+) and 4 mol (−).","opts":["42.9%","60%","71.4%","28.6%"],
+"sol":"ee = (major − minor)/total × 100 = (10 − 4)/14 × 100 = **42.9%**."},
+{"p":"v","q":"Multiple correct: Which can resolve (±)-2-methylbutanoic acid by forming diastereomers?","opts":["(R)-butan-2-ol","(±)-butan-2-ol","(S)-1-phenylethanamine","3-methylbutan-1-ol"],"ans":"AC",
+"sol":"Resolution needs a **single enantiomer** of a chiral reagent: it converts the two enantiomers of the acid into two diastereomers (esters or salts) with different physical properties.\n(A) (R)-butan-2-ol ✓ (chiral, one enantiomer) — diastereomeric esters.\n(B) racemic butan-2-ol ✗ — gives a mixture of four esters, no separation of the acid's enantiomers.\n(C) (S)-1-phenylethanamine ✓ — diastereomeric salts.\n(D) 3-methylbutan-1-ol ✗ — achiral.\n\nAnswer: **(A), (C)**."}
+]},
+{"n":53,"ch":"Haloalkanes","topic":"Assertion–Reason","stem":"Assertion–Reason (2023–24 pattern). Choose:\n\n(A) Both A and R are true, and R explains A\n(B) Both A and R are true, but R does not explain A\n(C) A is true, R is false\n(D) A is false, R is true",
+"parts":[
+{"p":"i","q":"A: Benzyl bromide undergoes $\\mathrm{S_N2}$ faster than 1-bromopropane.\n\nR: The $\\mathrm{S_N2}$ transition state is stabilised by conjugation with the ring.","opts":["(A)","(B)","(C)","(D)"],"ans":"A",
+"sol":"**(A).** In the $\\mathrm{S_N2}$ transition state the partially bonded carbon's p-orbital overlaps with the ring π-system, lowering its energy, so benzyl bromide reacts faster than an ordinary 1° bromide."},
+{"p":"ii","q":"A: Hydrolysis of RCl with aq. NaOH is faster in the presence of a little NaI.\n\nR: $\\mathrm{I^-}$ is both a good nucleophile and a good leaving group.","opts":["(A)","(B)","(C)","(D)"],"ans":"A",
+"sol":"**(A).** $\\mathrm{I^-}$ first replaces Cl (better nucleophile than $\\mathrm{OH^-}$), then $\\mathrm{OH^-}$ replaces I (better leaving group than $\\mathrm{Cl^-}$). Both steps are faster than the direct reaction, so iodide acts as a catalyst."},
+{"p":"iii","ch":"Alcohols, phenols and ethers","q":"A: Phenol is more acidic than ethanol.\n\nR: $\\mathrm{p}K_a$ of phenol is 10 and that of ethanol is 15.9.","opts":["(A)","(B)","(C)","(D)"],"ans":"B",
+"sol":"**(B).** Both statements are true, but $\\mathrm{p}K_a$ values only *describe* the acidity. The *reason* is that the phenoxide ion is resonance-stabilised (charge delocalised into the ring) while ethoxide is not."},
+{"p":"iv","q":"A: $\\mathrm{CH_2{=}CH{-}CH_2{-}Cl}$ is an allyl halide.\n\nR: In allyl halides the halogen is on an sp² carbon.","opts":["(A)","(B)","(C)","(D)"],"ans":"C",
+"sol":"**(C).** A is true. R is false: in an allyl halide the halogen is on the **sp³** carbon next to C=C. A halogen on an sp² carbon is a vinyl halide."},
+{"p":"v","ch":"Hydrocarbons","q":"A: HCl does not show the peroxide effect.\n\nR: One propagation step for HCl is endothermic.","opts":["(A)","(B)","(C)","(D)"],"ans":"A",
+"sol":"**(A).** For HCl the H–Cl bond is too strong: the step in which the carbon radical abstracts H from HCl is endothermic, so the radical chain does not run. (For HI, the I· + alkene step is endothermic.) Only HBr shows the peroxide effect."}
+]},
+{"n":54,"ch":"Hydrocarbons","topic":"Carbocation rearrangements; hydroboration stereochemistry","stem":"Mains 2023–24 pattern: carbocations in alcohol and alkene reactions.",
+"parts":[
+{"p":"i","ch":"Alcohols, phenols and ethers","q":"What is the major alkene formed when 3,3-dimethylbutan-2-ol is heated with conc. $\\mathrm{H_2SO_4}$?","opts":["2,3-dimethylbut-2-ene","3,3-dimethylbut-1-ene","2,3-dimethylbut-1-ene","2-methylpent-2-ene"],
+"sol":"Protonated –OH leaves to give a 2° cation next to a quaternary carbon. A CH₃ moves with its electron pair (1,2-methyl shift), giving a more stable 3° cation. Loss of $\\mathrm{H^+}$ gives the most substituted alkene: **2,3-dimethylbut-2-ene**."},
+{"p":"ii","q":"What does 1-methylcyclohexene give with (a) $\\mathrm{H_2O/H^+}$ (b) $\\mathrm{B_2H_6}$ then $\\mathrm{H_2O_2/OH^-}$?","opts":[
+"(a) 1-methylcyclohexan-1-ol (b) trans-2-methylcyclohexan-1-ol",
+"(a) 2-methylcyclohexan-1-ol (b) 1-methylcyclohexan-1-ol",
+"(a) 1-methylcyclohexan-1-ol (b) cis-2-methylcyclohexan-1-ol",
+"(a) trans-2-methylcyclohexan-1-ol (b) 1-methylcyclohexan-1-ol"],
+"sol":"(a) Acid hydration is Markovnikov via the 3° cation: **1-methylcyclohexan-1-ol**.\n(b) Hydroboration adds H and B **syn** and anti-Markovnikov. Because H and OH add from the same face, CH₃ and OH end up trans: **trans-2-methylcyclohexan-1-ol**."},
+{"p":"iii","q":"What does 3-methylbut-1-ene give with HCl? With HBr/peroxide?","opts":[
+"2-chloro-2-methylbutane (hydride shift); 1-bromo-3-methylbutane (no rearrangement)",
+"2-chloro-3-methylbutane; 2-bromo-3-methylbutane",
+"1-chloro-3-methylbutane; 2-bromo-2-methylbutane",
+"2-chloro-2-methylbutane; 2-bromo-2-methylbutane"],
+"sol":"HCl: $\\mathrm{H^+}$ adds to C-1 to give a 2° cation next to a C–H on a 3° carbon; a 1,2-hydride shift makes the 3° cation, which takes $\\mathrm{Cl^-}$: **2-chloro-2-methylbutane**. HBr/peroxide goes through radicals, which do not rearrange; Br goes to the terminal carbon: **1-bromo-3-methylbutane**."},
+{"p":"iv","q":"Integer: How many stereoisomers form when 3-methylhex-2-ene reacts with HBr in the presence of peroxide?","type":"integer","val":4,
+"sol":"Br· adds to C-2 (giving the more stable 3° radical at C-3), and H is then added at C-3: product $\\mathrm{CH_3CHBr{-}CH(CH_3){-}C_3H_7}$ = 2-bromo-3-methylhexane. C-2 and C-3 are both stereocentres, and the radical steps are not stereospecific, so all **4** stereoisomers (2 pairs of enantiomers) form."},
+{"p":"v","q":"What does vinylcyclopentane give with $\\mathrm{H_2O/H^+}$?","opts":["1-methylcyclohexan-1-ol (ring expansion)","1-cyclopentylethan-1-ol","2-cyclopentylethan-1-ol","cyclohexanol"],
+"sol":"$\\mathrm{H^+}$ adds to the terminal $\\mathrm{CH_2}$, giving a 2° cation next to the ring. A ring C–C bond migrates (ring expansion), turning the strained five-membered ring into a six-membered ring with a 3° cation bearing CH₃; water captures it: **1-methylcyclohexan-1-ol**."}
+]},
+{"n":55,"ch":"Carboxylic acids and derivatives","topic":"Grignard carboxylation; reduction of acids","stem":"Bromobenzene (A) is converted into benzoic acid with a Grignard reagent, and then reduced and oxidised.\n\n- A → B: Mg, dry ether\n- B → C: (i) $\\mathrm{CO_2}$ (dry ice) (ii) $\\mathrm{H_3O^+}$\n- C → D: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_3O^+}$\n- D → E: PCC",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = phenylmagnesium bromide, C = benzoic acid, D = benzyl alcohol, E = benzaldehyde",
+"B = phenylmagnesium bromide, C = benzaldehyde, D = benzyl alcohol, E = benzoic acid",
+"B = phenylmagnesium bromide, C = benzoic acid, D = toluene, E = benzaldehyde",
+"B = phenylmagnesium bromide, C = phenol, D = cyclohexanol, E = cyclohexanone"],
+"sol":"- **A → B:** Mg inserts into C–Br in dry ether: B = phenylmagnesium bromide.\n- **B → C:** the carbanion-like carbon attacks $\\mathrm{CO_2}$; acid gives C = benzoic acid.\n- **C → D:** $\\mathrm{LiAlH_4}$ reduces –COOH to –CH₂OH: D = benzyl alcohol.\n- **D → E:** PCC stops the 1° alcohol at the aldehyde: E = benzaldehyde."},
+{"p":"ii","q":"Which reagents reduce –COOH to –CH₂OH? Which do not?","opts":[
+"$\\mathrm{LiAlH_4}$ or $\\mathrm{B_2H_6}$ do; $\\mathrm{NaBH_4}$ does not",
+"$\\mathrm{NaBH_4}$ does; $\\mathrm{LiAlH_4}$ does not",
+"$\\mathrm{H_2}$/Lindlar does; $\\mathrm{B_2H_6}$ does not",
+"Zn–Hg/HCl does; $\\mathrm{LiAlH_4}$ does not"],
+"sol":"**$\\mathrm{LiAlH_4}$ or diborane** reduce –COOH to –CH₂OH. **$\\mathrm{NaBH_4}$** does not (too mild). Diborane reduces acids easily but leaves esters, nitro and halo groups alone, so it is selective."},
+{"p":"iii","q":"What does sodium benzoate give with soda lime, Δ? What does sodium ethanoate give on electrolysis?","opts":["benzene; ethane (Kolbe)","toluene; methane","benzene; methane","phenol; ethene"],
+"sol":"Soda lime removes the carboxyl carbon as $\\mathrm{CO_2}$: sodium benzoate → **benzene**. Kolbe electrolysis of sodium ethanoate: each $\\mathrm{CH_3COO^-}$ loses $\\mathrm{CO_2}$ at the anode and two CH₃· join → **ethane**."},
+{"p":"iv","q":"What does B give with water? With $\\mathrm{CH_3CHO}$ then $\\mathrm{H_2O}$?","opts":["benzene; 1-phenylethanol","phenol; 2-phenylethanol","benzene; acetophenone","phenol; 1-phenylethanol"],
+"sol":"Water protonates the carbanion carbon: **benzene**. With ethanal, $\\mathrm{C_6H_5^-}$ adds to C=O; hydrolysis gives the 2° alcohol **1-phenylethanol**."},
+{"p":"v","q":"What volume of $\\mathrm{CO_2}$ at STP is evolved when 12.2 g of C reacts with excess $\\mathrm{NaHCO_3}$?","opts":["2.24 L","1.12 L","4.48 L","22.4 L"],
+"sol":"M(benzoic acid) = 122, so 12.2 g = 0.10 mol. $\\mathrm{C_6H_5COOH + NaHCO_3 → C_6H_5COONa + H_2O + CO_2}$: 0.10 mol $\\mathrm{CO_2}$ = **2.24 L** at STP."}
+]},
+{"n":56,"ch":"Carboxylic acids and derivatives","topic":"Acidity of carboxylic acids (NCERT)","stem":"Acidity of carboxylic acids (NCERT).",
+"parts":[
+{"p":"i","q":"Arrange in increasing acidity: $\\mathrm{(CH_3)_2CHCOOH}$, $\\mathrm{CH_3CH_2CH_2COOH}$, $\\mathrm{CH_3CH(Br)CH_2COOH}$, $\\mathrm{CH_3CH_2CH(Br)COOH}$.","opts":[
+"$\\mathrm{(CH_3)_2CHCOOH < CH_3CH_2CH_2COOH < CH_3CH(Br)CH_2COOH < CH_3CH_2CH(Br)COOH}$",
+"$\\mathrm{CH_3CH_2CH(Br)COOH < CH_3CH(Br)CH_2COOH < CH_3CH_2CH_2COOH < (CH_3)_2CHCOOH}$",
+"$\\mathrm{CH_3CH_2CH_2COOH < (CH_3)_2CHCOOH < CH_3CH_2CH(Br)COOH < CH_3CH(Br)CH_2COOH}$",
+"$\\mathrm{(CH_3)_2CHCOOH < CH_3CH_2CH_2COOH < CH_3CH_2CH(Br)COOH < CH_3CH(Br)CH_2COOH}$"],
+"sol":"Alkyl groups (+I) weaken the acid; Br (–I) strengthens it, more strongly when closer to –COOH. The branched isopropyl group is slightly more electron-donating (weakest acid); butanoic acid next; Br at β is weaker than Br at α."},
+{"p":"ii","q":"Arrange in decreasing acidity: $\\mathrm{FCH_2COOH}$, $\\mathrm{ClCH_2COOH}$, $\\mathrm{CF_3COOH}$, $\\mathrm{CH_3COOH}$, HCOOH.","opts":[
+"$\\mathrm{CF_3COOH > FCH_2COOH > ClCH_2COOH > HCOOH > CH_3COOH}$",
+"$\\mathrm{CF_3COOH > ClCH_2COOH > FCH_2COOH > HCOOH > CH_3COOH}$",
+"$\\mathrm{FCH_2COOH > CF_3COOH > ClCH_2COOH > CH_3COOH > HCOOH}$",
+"$\\mathrm{CF_3COOH > FCH_2COOH > ClCH_2COOH > CH_3COOH > HCOOH}$"],
+"sol":"$\\mathrm{CF_3}$ has three F (strongest –I); F > Cl in electronegativity; HCOOH has no alkyl group (no +I) and is stronger than $\\mathrm{CH_3COOH}$."},
+{"p":"iii","q":"What do ethanoic acid molecules give with $\\mathrm{P_2O_5}$, Δ? With ethanol and conc. $\\mathrm{H_2SO_4}$?","opts":["ethanoic anhydride; ethyl ethanoate","ethanal; diethyl ether","ketene only; ethene","ethanoyl chloride; ethyl ethanoate"],
+"sol":"$\\mathrm{P_2O_5}$ removes one $\\mathrm{H_2O}$ from two molecules of acid: **ethanoic anhydride** $\\mathrm{(CH_3CO)_2O}$. With ethanol and conc. $\\mathrm{H_2SO_4}$ the acid is esterified: **ethyl ethanoate**."}
+]}
+]

@@ -1,0 +1,413 @@
+[
+{
+"n": 65,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Building a 3° alcohol; Cu at 573 K; Lucas test",
+"stem": "Ethanol (A) is converted into a 3° alcohol and then into an alkene.\n\n- A → B: Cu, 573 K\n- B → C: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_3O^+}$\n- C → D: $\\mathrm{K_2Cr_2O_7/H_2SO_4}$\n- D → E: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_3O^+}$\n- E → F: Cu, 573 K",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to F.",
+"opts": [
+"B = ethanal, C = propan-2-ol, D = propanone, E = 2-methylpropan-2-ol, F = 2-methylpropene",
+"B = ethanal, C = propan-1-ol, D = propanal, E = butan-2-ol, F = butan-2-one",
+"B = ethene, C = propan-2-ol, D = propanone, E = 2-methylpropan-2-ol, F = 2-methylpropan-2-one",
+"B = ethanal, C = propan-2-ol, D = propanone, E = 2-methylpropan-2-ol, F = no reaction"
+],
+"sol": "- **A → B:** hot copper removes $\\mathrm{H_2}$ from a 1° alcohol: B = ethanal.\n- **B → C:** $\\mathrm{CH_3MgBr}$ then hydrolysis: C = propan-2-ol (2°).\n- **C → D:** acidified dichromate oxidises the 2° alcohol: D = propanone.\n- **D → E:** a second $\\mathrm{CH_3MgBr}$ on the ketone: E = 2-methylpropan-2-ol (3°).\n- **E → F:** a 3° alcohol has no H on the carbinol carbon, so hot Cu cannot dehydrogenate it; it loses water instead: F = 2-methylpropene."
+},
+{
+"p": "ii",
+"q": "Arrange A, C and E by time taken to give turbidity with Lucas reagent.",
+"opts": [
+"E (immediate) < C (about 5 min) < A (none at room temperature)",
+"A (immediate) < C (about 5 min) < E (none)",
+"C (immediate) < E (about 5 min) < A (none)",
+"All three turn turbid at once"
+],
+"sol": "Lucas reagent works through the carbocation, so the more stable the cation, the faster the turbidity: **E (3°, at once) < C (2°, about 5 min) < A (1°, none at room temperature)**."
+},
+{
+"p": "iii",
+"q": "What does A give with conc. $\\mathrm{H_2SO_4}$ at 413 K and at 443 K?",
+"opts": [
+"413 K: diethyl ether; 443 K: ethene",
+"413 K: ethene; 443 K: diethyl ether",
+"413 K: ethyl hydrogensulphate; 443 K: ethanal",
+"both: ethene"
+],
+"sol": "At **413 K** a second ethanol molecule attacks the protonated alcohol ($\\mathrm{S_N2}$): **diethyl ether**. At **443 K** elimination wins: **ethene**."
+},
+{
+"p": "iv",
+"q": "Which of A–E give the iodoform test?",
+"opts": [
+"A, B, C, D",
+"B and D only",
+"A, C and E",
+"all of A–E"
+],
+"sol": "Positive with $\\mathrm{CH_3CO{-}}$ or $\\mathrm{CH_3CH(OH){-}}$: A (ethanol), B (ethanal), C (propan-2-ol), D (propanone) — **A, B, C, D**. E (3° alcohol) cannot be oxidised to a methyl ketone."
+}
+]
+},
+{
+"n": 66,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Phenol: preparation, nitration, steam distillation",
+"stem": "Benzene (A) is converted into phenol by sulphonation and alkali fusion, and the phenol is nitrated and reduced.\n\n- A → B: oleum\n- B → C: (i) NaOH, fuse (ii) $\\mathrm{H^+}$\n- C → D: dil. $\\mathrm{HNO_3}$, 298 K\n- D → E: Sn, HCl",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E (take the ortho isomer at D).",
+"opts": [
+"B = benzenesulphonic acid, C = phenol, D = 2-nitrophenol, E = 2-aminophenol",
+"B = benzenesulphonic acid, C = phenol, D = 3-nitrophenol, E = 3-aminophenol",
+"B = benzenesulphonic acid, C = phenol, D = picric acid, E = 2,4,6-triaminophenol",
+"B = benzenesulphonic acid, C = sodium phenoxide, D = nitrobenzene, E = aniline"
+],
+"sol": "- **A → B:** oleum supplies $\\mathrm{SO_3}$: B = benzenesulphonic acid.\n- **B → C:** fusion with NaOH replaces –SO₃Na by –ONa; acid gives C = phenol.\n- **C → D:** –OH strongly activates, so dilute $\\mathrm{HNO_3}$ at room temperature suffices; o- and p-nitrophenol form, and the ortho isomer is taken: D = 2-nitrophenol.\n- **D → E:** Sn/HCl reduces –NO₂: E = 2-aminophenol."
+},
+{
+"p": "ii",
+"q": "How are 2- and 4-nitrophenol separated, and which one distils?",
+"opts": [
+"Steam distillation; 2-nitrophenol is steam volatile",
+"Steam distillation; 4-nitrophenol is steam volatile",
+"Fractional crystallisation; 2-nitrophenol crystallises first",
+"Extraction with $\\mathrm{NaHCO_3}$; 4-nitrophenol dissolves"
+],
+"sol": "**Steam distillation; 2-nitrophenol distils.** In the ortho isomer the –OH H-bonds to the neighbouring –NO₂ within the same molecule (intramolecular), so molecules don't stick together and it is volatile. The para isomer forms intermolecular H-bonds and is not steam volatile."
+},
+{
+"p": "iii",
+"q": "What does C give with (a) $\\mathrm{Br_2}$ in $\\mathrm{CS_2}$, 273 K (b) bromine water (c) chromic acid (d) Zn dust?",
+"opts": [
+"(a) 4-bromophenol (major) (b) 2,4,6-tribromophenol (c) benzo-1,4-quinone (d) benzene",
+"(a) 2,4,6-tribromophenol (b) 4-bromophenol (c) benzoic acid (d) cyclohexanol",
+"(a) 3-bromophenol (b) 2,4,6-tribromophenol (c) benzo-1,4-quinone (d) benzene",
+"(a) 4-bromophenol (b) 2,4,6-tribromophenol (c) catechol (d) biphenyl"
+],
+"sol": "(a) In non-polar $\\mathrm{CS_2}$ at low temperature, mono-bromination: **4-bromophenol** (major).\n(b) In water, all o/p positions: **2,4,6-tribromophenol** (white precipitate).\n(c) Chromic acid oxidises phenol to **benzo-1,4-quinone**.\n(d) Zn dust removes the oxygen: **benzene**."
+},
+{
+"p": "iv",
+"q": "Arrange in decreasing acidity: phenol, 4-nitrophenol, 4-methylphenol, ethanol.",
+"opts": [
+"4-nitrophenol > phenol > 4-methylphenol > ethanol",
+"phenol > 4-nitrophenol > 4-methylphenol > ethanol",
+"4-methylphenol > phenol > 4-nitrophenol > ethanol",
+"ethanol > 4-methylphenol > phenol > 4-nitrophenol"
+],
+"sol": "–NO₂ stabilises the phenoxide (–R, –I); –CH₃ destabilises it (+I, hyperconjugation); ethoxide has no resonance.\n\n**4-nitrophenol > phenol > 4-methylphenol > ethanol**"
+},
+{
+"p": "v",
+"q": "Name two other NCERT methods of making phenol.",
+"opts": [
+"From chlorobenzene (NaOH, 623 K, 300 atm); from cumene; from diazonium salts (warm water)",
+"From benzene + $\\mathrm{H_2O_2}$; from toluene + $\\mathrm{KMnO_4}$",
+"From cyclohexanol + Cu; from benzaldehyde + NaOH",
+"From benzoic acid + soda lime; from aniline + HCl"
+],
+"sol": "NCERT methods: from **haloarenes** (chlorobenzene + NaOH at 623 K, 300 atm — Dow process), from **cumene** (cumene hydroperoxide + acid), and from **diazonium salts** (warm water), besides the sulphonic acid route used here."
+}
+]
+},
+{
+"n": 67,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Reimer–Tiemann; Kolbe; oil of wintergreen",
+"stem": "Phenol (A) is formylated and converted into oil of wintergreen.\n\n- A → B: $\\mathrm{CHCl_3}$, NaOH, then $\\mathrm{H_3O^+}$\n- B → C: Tollens' reagent, then $\\mathrm{H^+}$\n- C → D: $\\mathrm{CH_3OH}$, conc. $\\mathrm{H_2SO_4}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to D.",
+"opts": [
+"B = salicylaldehyde, C = salicylic acid, D = methyl salicylate (oil of wintergreen)",
+"B = 4-hydroxybenzaldehyde, C = 4-hydroxybenzoic acid, D = methyl 4-hydroxybenzoate",
+"B = salicylaldehyde, C = salicylic acid, D = aspirin",
+"B = salicylaldehyde, C = catechol, D = 2-methoxyphenol"
+],
+"sol": "- **A → B (Reimer–Tiemann):** $\\mathrm{CHCl_3}$ + $\\mathrm{OH^-}$ gives :CCl₂, which attacks the ortho position of phenoxide; the –CHCl₂ group is hydrolysed to –CHO: B = salicylaldehyde.\n- **B → C:** Tollens' reagent oxidises –CHO to –COO⁻; acidify: C = salicylic acid.\n- **C → D:** Fischer esterification with methanol: D = methyl salicylate (oil of wintergreen)."
+},
+{
+"p": "ii",
+"q": "Name the electrophile in the first step.",
+"opts": [
+"dichlorocarbene (:CCl₂)",
+"$\\mathrm{CHCl_2^+}$",
+"$\\mathrm{CCl_3^-}$",
+"$\\mathrm{Cl^+}$"
+],
+"sol": "**Dichlorocarbene, :CCl₂.** $\\mathrm{OH^-}$ removes $\\mathrm{H^+}$ from $\\mathrm{CHCl_3}$, and $\\mathrm{CCl_3^-}$ loses $\\mathrm{Cl^-}$. The carbene carbon has only six electrons, so it is electron-deficient (an electrophile)."
+},
+{
+"p": "iii",
+"q": "How can C be obtained from A in one step?",
+"opts": [
+"Kolbe: NaOH, $\\mathrm{CO_2}$ (400 K, 4–7 atm), then $\\mathrm{H^+}$",
+"$\\mathrm{CCl_4}$/NaOH, then $\\mathrm{H^+}$ only at room temperature",
+"$\\mathrm{KMnO_4}$, then $\\mathrm{H^+}$",
+"$\\mathrm{CH_3COCl}$/$\\mathrm{AlCl_3}$"
+],
+"sol": "**Kolbe's reaction:** sodium phenoxide + $\\mathrm{CO_2}$ (about 400 K, 4–7 atm), then acid gives salicylic acid directly."
+},
+{
+"p": "iv",
+"q": "What does C give with $\\mathrm{(CH_3CO)_2O}$?",
+"opts": [
+"aspirin (acetylsalicylic acid)",
+"methyl salicylate",
+"salicylaldehyde",
+"phenyl acetate"
+],
+"sol": "The phenolic –OH is acetylated: **aspirin** (acetylsalicylic acid)."
+},
+{
+"p": "v",
+"q": "Which of B, C and D give effervescence with aqueous $\\mathrm{NaHCO_3}$?",
+"opts": [
+"C only",
+"B and C",
+"C and D",
+"B, C and D"
+],
+"sol": "Only a carboxylic acid is stronger than $\\mathrm{H_2CO_3}$: **C (salicylic acid)** gives $\\mathrm{CO_2}$. B (phenol + aldehyde) and D (phenol + ester) do not."
+}
+]
+},
+{
+"n": 68,
+"ch": "General organic chemistry",
+"topic": "Electronic effects",
+"stem": "GOC (2024 pattern): electronic effects.",
+"parts": [
+{
+"p": "i",
+"q": "Integer: How many of the following show −R effect: –NO₂, –CHO, –OH, –CN, –NH₂, –COOH, –OCH₃, –SO₃H?",
+"type": "integer",
+"val": 5,
+"sol": "−R groups pull π-electrons: they have a multiple bond to a more electronegative atom. –NO₂, –CHO, –CN, –COOH, –SO₃H show −R (**5**). –OH, –NH₂, –OCH₃ donate their lone pair (+R)."
+},
+{
+"p": "ii",
+"q": "Which of these shows +E effect when it attacks a C=C: $\\mathrm{H^+}$ or $\\mathrm{CN^-}$?",
+"opts": [
+"$\\mathrm{H^+}$",
+"$\\mathrm{CN^-}$",
+"Both",
+"Neither"
+],
+"sol": "In the electromeric effect the π-electrons move to the atom the reagent attacks. With **$\\mathrm{H^+}$** (an electrophile) the electrons move towards it: +E. With $\\mathrm{CN^-}$ they would move away (−E)."
+},
+{
+"p": "iii",
+"q": "Arrange in decreasing stability: $\\mathrm{(CH_3)_3C^+}$, $\\mathrm{(CH_3)_2CH^+}$, $\\mathrm{CH_3CH_2^+}$, $\\mathrm{CH_3^+}$.",
+"opts": [
+"3° > 2° > 1° > methyl",
+"methyl > 1° > 2° > 3°",
+"2° > 3° > 1° > methyl",
+"3° > 1° > 2° > methyl"
+],
+"sol": "More alkyl groups mean more hyperconjugation and +I donation into the empty p orbital: **3° > 2° > 1° > $\\mathrm{CH_3^+}$**."
+},
+{
+"p": "iv",
+"q": "Arrange in decreasing stability of free radicals: benzyl, tert-butyl, isopropyl, ethyl, methyl.",
+"opts": [
+"benzyl > tert-butyl > isopropyl > ethyl > methyl",
+"tert-butyl > benzyl > isopropyl > ethyl > methyl",
+"methyl > ethyl > isopropyl > tert-butyl > benzyl",
+"benzyl > isopropyl > tert-butyl > ethyl > methyl"
+],
+"sol": "Benzyl is resonance-stabilised (the unpaired electron spreads over the ring) — most stable. The rest follow hyperconjugation: 3° > 2° > 1° > methyl.\n\n**benzyl > tert-butyl > isopropyl > ethyl > methyl**"
+}
+]
+},
+{
+"n": 69,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Dow process; Williamson; deamination",
+"stem": "Chlorobenzene (A) is converted into phenol by the Dow process and then into anisole via an amine.\n\n- A → B: (i) NaOH, 623 K, 300 atm (ii) $\\mathrm{H_3O^+}$\n- B → C: dil. $\\mathrm{HNO_3}$, 298 K\n- C → D: (i) NaOH (ii) $\\mathrm{CH_3I}$\n- D → E: Sn/HCl, then NaOH\n- E → F: (i) $\\mathrm{NaNO_2}$/HCl, 273 K (ii) $\\mathrm{H_3PO_2}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to F (take the ortho isomer at C).",
+"opts": [
+"B = phenol, C = 2-nitrophenol, D = 2-nitroanisole, E = 2-methoxyaniline, F = anisole",
+"B = phenol, C = 2-nitrophenol, D = 2-nitroanisole, E = 2-methoxyaniline, F = 2-methoxyphenol",
+"B = phenol, C = 3-nitrophenol, D = 3-nitroanisole, E = 3-methoxyaniline, F = anisole",
+"B = phenol, C = 2-nitrophenol, D = 2-nitrotoluene, E = o-toluidine, F = toluene"
+],
+"sol": "- **A → B (Dow):** at 623 K and 300 atm $\\mathrm{OH^-}$ replaces Cl; acid gives B = phenol.\n- **B → C:** dilute $\\mathrm{HNO_3}$ at 298 K; the ortho isomer is taken: C = 2-nitrophenol.\n- **C → D (Williamson):** phenoxide + $\\mathrm{CH_3I}$: D = 2-nitroanisole.\n- **D → E:** Sn/HCl reduces –NO₂; NaOH frees the amine: E = 2-methoxyaniline.\n- **E → F:** diazotisation, then $\\mathrm{H_3PO_2}$ replaces $\\mathrm{-N_2^+}$ by H: F = anisole."
+},
+{
+"p": "ii",
+"q": "What is the other product of B with dil. $\\mathrm{HNO_3}$?",
+"opts": [
+"4-nitrophenol",
+"3-nitrophenol",
+"picric acid",
+"benzoquinone"
+],
+"sol": "–OH directs ortho and para: the other product is **4-nitrophenol**."
+},
+{
+"p": "iii",
+"q": "What does B give when distilled with zinc dust?",
+"opts": [
+"benzene",
+"cyclohexanol",
+"biphenyl",
+"zinc phenoxide only"
+],
+"sol": "Zinc dust removes the oxygen: $\\mathrm{C_6H_5OH + Zn → C_6H_6 + ZnO}$ — **benzene**."
+}
+]
+},
+{
+"n": 70,
+"ch": "Amines",
+"topic": "1,3,5-Tribromobenzene via deamination",
+"stem": "Nitrobenzene (A) is reduced, and the amine is brominated and deaminated.\n\n- A → B: Sn/HCl, then NaOH\n- B → C: $\\mathrm{Br_2}$ / $\\mathrm{H_2O}$\n- C → D: $\\mathrm{NaNO_2}$/HCl, 273 K\n- D → E: $\\mathrm{H_3PO_2}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = aniline, C = 2,4,6-tribromoaniline, D = 2,4,6-tribromobenzenediazonium chloride, E = 1,3,5-tribromobenzene",
+"B = aniline, C = 4-bromoaniline, D = 4-bromobenzenediazonium chloride, E = bromobenzene",
+"B = aniline, C = 2,4,6-tribromoaniline, D = 2,4,6-tribromobenzenediazonium chloride, E = 2,4,6-tribromophenol",
+"B = aniline, C = 3-bromoaniline, D = 3-bromobenzenediazonium chloride, E = bromobenzene"
+],
+"sol": "- **A → B:** Sn/HCl reduces –NO₂ to $\\mathrm{-NH_3^+}$; NaOH frees B = aniline.\n- **B → C:** –NH₂ activates so strongly that bromine water substitutes all o/p positions: C = 2,4,6-tribromoaniline.\n- **C → D:** $\\mathrm{NaNO_2}$/HCl at 273 K: D = 2,4,6-tribromobenzenediazonium chloride.\n- **D → E:** $\\mathrm{H_3PO_2}$ replaces $\\mathrm{-N_2^+}$ by H: E = **1,3,5-tribromobenzene** — a meta pattern that direct bromination of benzene cannot give."
+},
+{
+"p": "ii",
+"q": "How is only 4-bromoaniline obtained from B?",
+"opts": [
+"Acetylate, brominate, then hydrolyse",
+"Use bromine water at 0 °C",
+"Brominate in conc. $\\mathrm{H_2SO_4}$",
+"Use excess $\\mathrm{Br_2}$ with $\\mathrm{FeBr_3}$"
+],
+"sol": "**Acetylate, brominate, hydrolyse.** $\\mathrm{(CH_3CO)_2O}$ converts –NH₂ to –NHCOCH₃; the N lone pair is now shared with C=O, so the group is only a moderate activator and gives mainly the para mono-bromo product. Hydrolysis restores –NH₂: 4-bromoaniline."
+}
+]
+},
+{
+"n": 71,
+"ch": "Amines",
+"topic": "Preparation of amines (NCERT)",
+"stem": "Preparation of amines (NCERT).",
+"parts": [
+{
+"p": "i",
+"q": "How is the 1° amine favoured in ammonolysis of alkyl halides?",
+"opts": [
+"Use a large excess of $\\mathrm{NH_3}$",
+"Use excess alkyl halide",
+"Add $\\mathrm{AlCl_3}$",
+"Use $\\mathrm{NH_3}$ in limited amount at high temperature"
+],
+"sol": "Ammonolysis gives a mixture (1°, 2°, 3°, quaternary salt) because the product amine is itself a nucleophile. A **large excess of $\\mathrm{NH_3}$** makes an alkyl halide molecule far more likely to meet $\\mathrm{NH_3}$ than the amine."
+},
+{
+"p": "ii",
+"q": "Which methods give an amine with (a) one carbon more (b) the same number of carbons (c) one carbon less than the starting compound?",
+"opts": [
+"(a) RCN + $\\mathrm{LiAlH_4}$ (b) $\\mathrm{RCONH_2}$ + $\\mathrm{LiAlH_4}$ (c) Hofmann bromamide",
+"(a) Hofmann bromamide (b) RCN + $\\mathrm{LiAlH_4}$ (c) $\\mathrm{RCONH_2}$ + $\\mathrm{LiAlH_4}$",
+"(a) Gabriel synthesis (b) Hofmann bromamide (c) RCN + $\\mathrm{LiAlH_4}$",
+"(a) $\\mathrm{RCONH_2}$ + $\\mathrm{LiAlH_4}$ (b) Gabriel synthesis (c) RCN + $\\mathrm{LiAlH_4}$"
+],
+"sol": "(a) Starting from RX, KCN then nitrile reduction adds the CN carbon: **RCN + $\\mathrm{LiAlH_4}$** (or $\\mathrm{H_2}$/Ni).\n(b) **Amide reduction** keeps all carbons.\n(c) **Hofmann bromamide** removes the carbonyl carbon."
+},
+{
+"p": "iii-a",
+"q": "How would you convert (a) ethanoic acid into methanamine (b) hexanenitrile into 1-aminopentane?",
+"opts": [
+"(a) $\\mathrm{SOCl_2}$, $\\mathrm{NH_3}$, then $\\mathrm{Br_2}$/NaOH (b) $\\mathrm{H_3O^+}$, $\\mathrm{SOCl_2}$, $\\mathrm{NH_3}$, $\\mathrm{Br_2}$/NaOH",
+"(a) $\\mathrm{LiAlH_4}$ (b) $\\mathrm{LiAlH_4}$",
+"(a) $\\mathrm{NH_3}$, heat, then $\\mathrm{LiAlH_4}$ (b) $\\mathrm{H_2}$/Ni",
+"(a) $\\mathrm{SOCl_2}$, $\\mathrm{NH_3}$, $\\mathrm{LiAlH_4}$ (b) $\\mathrm{H_3O^+}$, $\\mathrm{LiAlH_4}$"
+],
+"sol": "(a) $\\mathrm{CH_3COOH}$ → ($\\mathrm{SOCl_2}$) $\\mathrm{CH_3COCl}$ → ($\\mathrm{NH_3}$) $\\mathrm{CH_3CONH_2}$ → ($\\mathrm{Br_2}$/NaOH) $\\mathrm{CH_3NH_2}$ (one C lost).\n(b) Hydrolyse the nitrile to hexanoic acid, then $\\mathrm{SOCl_2}$, $\\mathrm{NH_3}$ and $\\mathrm{Br_2}$/NaOH remove one C: pentan-1-amine. ($\\mathrm{LiAlH_4}$ on the nitrile would give hexan-1-amine — one C too many.)"
+},
+{
+"p": "iii-b",
+"q": "How would you convert (c) ethanamine into methanamine (d) methanamine into ethanamine?",
+"opts": [
+"(c) $\\mathrm{HNO_2}$ → ethanol, [O] → ethanoic acid, then $\\mathrm{SOCl_2}$/$\\mathrm{NH_3}$/$\\mathrm{Br_2}$–NaOH (d) $\\mathrm{HNO_2}$ → methanol, $\\mathrm{PBr_3}$, KCN, $\\mathrm{LiAlH_4}$",
+"(c) $\\mathrm{CH_3I}$, then heat (d) $\\mathrm{CH_3I}$, then $\\mathrm{LiAlH_4}$",
+"(c) $\\mathrm{Br_2}$/NaOH directly (d) KCN directly",
+"(c) $\\mathrm{HNO_2}$ → ethanol, $\\mathrm{PBr_3}$, KCN, $\\mathrm{LiAlH_4}$ (d) $\\mathrm{HNO_2}$ → methanol, [O], $\\mathrm{SOCl_2}$/$\\mathrm{NH_3}$/$\\mathrm{Br_2}$–NaOH"
+],
+"sol": "(c) Step down by one C: $\\mathrm{C_2H_5NH_2}$ + $\\mathrm{HNO_2}$ → $\\mathrm{C_2H_5OH}$ → [O] → $\\mathrm{CH_3COOH}$, then as in (a) → $\\mathrm{CH_3NH_2}$.\n(d) Step up by one C: $\\mathrm{CH_3NH_2}$ + $\\mathrm{HNO_2}$ → $\\mathrm{CH_3OH}$ → ($\\mathrm{PBr_3}$) $\\mathrm{CH_3Br}$ → (KCN) $\\mathrm{CH_3CN}$ → ($\\mathrm{LiAlH_4}$) $\\mathrm{CH_3CH_2NH_2}$."
+}
+]
+},
+{
+"n": 72,
+"ch": "Carboxylic acids and derivatives",
+"topic": "Acid–base reactions; separating a mixture",
+"stem": "**Paragraph (acid–base reactions):** An acid–base reaction proceeds towards the weaker acid and weaker base. With aq. $\\mathrm{NaHCO_3}$, the $\\mathrm{CO_2}$ comes from the base.",
+"parts": [
+{
+"p": "i",
+"q": "Integer: How many give brisk effervescence with aq. $\\mathrm{NaHCO_3}$: benzenesulphonic acid, picric acid, 2,4-dinitrophenol, squaric acid, benzoic acid, phenol, 4-nitrophenol, ethanol, ethyne?",
+"type": "integer",
+"val": 5,
+"sol": "Effervescence needs an acid stronger than $\\mathrm{H_2CO_3}$ ($\\mathrm{p}K_a$ 6.4). Benzenesulphonic acid, picric acid, 2,4-dinitrophenol ($\\mathrm{p}K_a$ ≈ 4), squaric acid and benzoic acid qualify; phenol, 4-nitrophenol (7.1), ethanol and ethyne do not. Answer **5**."
+},
+{
+"p": "ii",
+"q": "Single correct: $\\mathrm{R{-}^{14}COOH}$ + $\\mathrm{NaHCO_3}$ gives",
+"opts": [
+"$\\mathrm{^{14}CO_2}$",
+"$\\mathrm{CO_2}$ (unlabelled)",
+"both equally",
+"no gas"
+],
+"ans": "B",
+"sol": "**(B).** RCOOH gives $\\mathrm{H^+}$ to $\\mathrm{HCO_3^-}$, forming $\\mathrm{H_2CO_3}$, which splits into $\\mathrm{H_2O + CO_2}$. The $\\mathrm{CO_2}$ carbon comes from the bicarbonate, so the gas is unlabelled; $\\mathrm{^{14}C}$ stays in $\\mathrm{RCOO^-Na^+}$."
+},
+{
+"p": "iii",
+"q": "An ether solution of phenol, toluene, benzoic acid and aniline is shaken successively with aq. HCl, aq. $\\mathrm{NaHCO_3}$ and aq. NaOH. Which compound goes into each aqueous layer, and which stays in ether?",
+"opts": [
+"HCl: aniline; $\\mathrm{NaHCO_3}$: benzoic acid; NaOH: phenol; ether: toluene",
+"HCl: aniline; $\\mathrm{NaHCO_3}$: phenol; NaOH: benzoic acid; ether: toluene",
+"HCl: toluene; $\\mathrm{NaHCO_3}$: benzoic acid; NaOH: phenol; ether: aniline",
+"HCl: aniline; $\\mathrm{NaHCO_3}$: benzoic acid and phenol; NaOH: none; ether: toluene"
+],
+"sol": "Aq. HCl turns the base into $\\mathrm{C_6H_5NH_3^+Cl^-}$: **aniline**. Aq. $\\mathrm{NaHCO_3}$ is basic enough only for the carboxylic acid: **benzoic acid**. Aq. NaOH then takes the weaker acid: **phenol**. Neutral **toluene** stays in ether."
+},
+{
+"p": "iv",
+"q": "Multiple correct: Which are feasible?",
+"opts": [
+"RC≡CH + $\\mathrm{NaNH_2}$",
+"RC≡CH + NaOH",
+"RC≡CH + NaH",
+"RC≡CNa + $\\mathrm{H_2O}$"
+],
+"ans": "ACD",
+"sol": "A reaction goes towards the weaker acid. Terminal alkyne $\\mathrm{p}K_a$ ≈ 25. (A) $\\mathrm{NH_3}$ (≈ 38) is weaker ✓. (B) $\\mathrm{H_2O}$ (15.7) is stronger than the alkyne ✗. (C) $\\mathrm{H_2}$ (≈ 35) is weaker ✓. (D) the acetylide is protonated by water ✓.\n\nAnswer: **(A), (C), (D)**."
+},
+{
+"p": "v",
+"ch": "Alcohols, phenols and ethers",
+"q": "Does phenol react with aq. $\\mathrm{Na_2CO_3}$? With aq. $\\mathrm{NaHCO_3}$?",
+"opts": [
+"Yes with $\\mathrm{Na_2CO_3}$ (gives $\\mathrm{NaHCO_3}$, no $\\mathrm{CO_2}$); no with $\\mathrm{NaHCO_3}$",
+"Yes with both, giving $\\mathrm{CO_2}$",
+"No with $\\mathrm{Na_2CO_3}$; yes with $\\mathrm{NaHCO_3}$",
+"No with either"
+],
+"sol": "Phenol ($\\mathrm{p}K_a$ 10) is stronger than $\\mathrm{HCO_3^-}$ ($\\mathrm{p}K_a$ 10.3), so it reacts with carbonate: $\\mathrm{PhOH + CO_3^{2-} → PhO^- + HCO_3^-}$ — **yes, but no $\\mathrm{CO_2}$**. It is weaker than $\\mathrm{H_2CO_3}$ (6.4), so **no** reaction with $\\mathrm{NaHCO_3}$."
+}
+]
+}
+]

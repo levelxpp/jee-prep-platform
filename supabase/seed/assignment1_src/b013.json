@@ -1,0 +1,118 @@
+[
+{"n":97,"ch":"Amines","topic":"Sulphanilic acid to methyl orange","stem":"Aniline (A) is converted into sulphanilic acid and then into methyl orange.\n\n- A → B: conc. $\\mathrm{H_2SO_4}$, 453–473 K\n- B → C: $\\mathrm{NaNO_2}$/HCl, 273 K\n- C → D: $\\mathrm{C_6H_5N(CH_3)_2}$, then NaOH",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = sulphanilic acid, C = 4-sulphobenzenediazonium ion, D = methyl orange",
+"B = metanilic acid, C = 3-sulphobenzenediazonium ion, D = methyl red",
+"B = anilinium hydrogensulphate, C = benzenediazonium ion, D = 4-(dimethylamino)azobenzene",
+"B = sulphanilic acid, C = 4-sulphobenzenediazonium ion, D = 4-hydroxyazobenzene-4′-sulphonate"],
+"sol":"- **A → B:** aniline forms anilinium hydrogensulphate; heating at 453–473 K moves –SO₃H to the para position: B = sulphanilic acid.\n- **B → C:** $\\mathrm{NaNO_2}$/HCl at 273 K diazotises –NH₂: C = 4-sulphobenzenediazonium ion.\n- **C → D:** the weak electrophile attacks the activated para position of N,N-dimethylaniline; NaOH gives the sodium salt: D = methyl orange."},
+{"p":"ii","q":"In what form does B exist?","opts":["zwitterion","neutral molecule","sodium salt","diazonium salt"],
+"sol":"As a **zwitterion**: the acidic –SO₃H gives its $\\mathrm{H^+}$ to the basic –NH₂, giving $\\mathrm{^-O_3S{-}C_6H_4{-}NH_3^+}$."},
+{"p":"iii","q":"Where does coupling occur on N,N-dimethylaniline?","opts":["para to –N(CH₃)₂","ortho to –N(CH₃)₂","meta to –N(CH₃)₂","on the nitrogen atom"],
+"sol":"**Para to –N(CH₃)₂**: that position is strongly activated and less hindered than ortho."},
+{"p":"iv","q":"What colour does B give in Lassaigne's test with $\\mathrm{FeCl_3}$?","opts":["blood red (N and S both present)","Prussian blue (N only)","violet (S only)","no colour"],
+"sol":"B contains both N and S. On sodium fusion they form NaSCN, which gives a **blood-red** colour with $\\mathrm{Fe^{3+}}$ (no Prussian blue, since the N is tied up as thiocyanate)."}
+]},
+{"n":98,"ch":"Aldehydes and ketones","topic":"Oxidative ring opening; Wolff–Kishner","stem":"Mains 2024 pattern: 2-methylcyclohexanone (A) is oxidised and the keto-acid is reduced.\n\n- A → B: $\\mathrm{KMnO_4}$, $\\mathrm{H^+}$, Δ\n- B → C: $\\mathrm{NH_2NH_2}$, KOH, ethylene glycol, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B and C.","opts":[
+"B = 6-oxoheptanoic acid, C = heptanoic acid",
+"B = hexanedioic acid, C = hexanoic acid",
+"B = 2-methylhexanedioic acid, C = 2-methylhexanoic acid",
+"B = 6-oxoheptanoic acid, C = heptan-2-ol"],
+"sol":"- **A → B:** hot acidic $\\mathrm{KMnO_4}$ breaks the ring C–C bond on the more substituted side of C=O: the CH₃-bearing carbon becomes a ketone and the carbonyl carbon becomes –COOH: B = 6-oxoheptanoic acid. No carbon is lost.\n- **B → C (Wolff–Kishner):** the ketone C=O becomes $\\mathrm{CH_2}$ in basic conditions; –COOH is untouched: C = heptanoic acid."},
+{"p":"ii","q":"Integer: How many carbon atoms does C have?","type":"integer","val":7,
+"sol":"A has 7 C (6 ring + CH₃); neither step removes a carbon: **7**."},
+{"p":"iii","q":"What would A give with $\\mathrm{NaBH_4}$? Is it optically active?","opts":[
+"2-methylcyclohexan-1-ol (cis and trans); not optically active — racemic",
+"2-methylcyclohexan-1-ol; optically active — one enantiomer",
+"methylcyclohexane; not optically active",
+"6-oxoheptan-1-ol; optically active"],
+"sol":"$\\mathrm{NaBH_4}$ gives **2-methylcyclohexan-1-ol** as cis and trans diastereomers. A was racemic and hydride attacks both faces, so each diastereomer is formed as a racemate — **not optically active**."}
+]},
+{"n":99,"ch":"General organic chemistry","topic":"Stereoisomer relationships","stem":"Configurations and relationships between stereoisomers.",
+"parts":[
+{"p":"i","q":"Single correct: D-glucose and D-mannose are","opts":["enantiomers","anomers","C-2 epimers","identical"],"ans":"C",
+"sol":"D-glucose and D-mannose differ only at C-2 — they are **C-2 epimers** (C), a kind of diastereomer."},
+{"p":"ii","ch":"Biomolecules","q":"What is the relationship between α-D-glucopyranose and β-D-glucopyranose?","opts":["anomers (C-1 epimers)","enantiomers","C-4 epimers","structural isomers"],
+"sol":"They form when the C-5 –OH closes onto the C-1 aldehyde from either face, differing only at C-1: **anomers** (C-1 epimers)."},
+{"p":"iii","q":"In a Fischer projection, what happens to the configuration when two groups at a chiral centre are exchanged once? Twice?","opts":["once: inverted; twice: retained","once: retained; twice: inverted","inverted both times","retained both times"],
+"sol":"One swap gives the mirror image — **inverted**. A second swap restores it — **retained**. Odd number of swaps → inversion; even → retention."},
+{"p":"iv","q":"Multiple correct:","opts":["diastereomers can be separated by fractional distillation","enantiomers have identical boiling points","enantiomers rotate PPL equally in opposite directions","all diastereomers are epimers"],"ans":"ABC",
+"sol":"(A) True — diastereomers have different physical properties. (B) True. (C) True. (D) False — epimers differ at only one of several stereocentres; diastereomers can differ at more (and cis/trans isomers are diastereomers too).\n\nAnswer: **(A), (B), (C)**."},
+{"p":"v","q":"Is (R)-glyceraldehyde D or L? Are D/L and d/l related?","opts":["D; no","L; yes","D; yes","L; no"],
+"sol":"(R)-Glyceraldehyde is **D**-glyceraldehyde (–OH on the right in the Fischer projection). **No** — D/L is a configuration label relative to glyceraldehyde, while d/l (+/−) is the measured direction of rotation; one cannot be predicted from the other."}
+]},
+{"n":100,"ch":"General organic chemistry","topic":"Counting isomers","stem":"Isomerism (2024 pattern): counting.",
+"parts":[
+{"p":"i","q":"Integer: How many stereoisomers does $\\mathrm{CH_3{-}CH{=}CH{-}CH(Br){-}CH_3}$ have?","type":"integer","val":4,
+"sol":"One C=C that can be cis/trans (2) and one chiral C-4 (2): 2 × 2 = **4**."},
+{"p":"ii","q":"Integer: How many structural isomers does $\\mathrm{C_6H_{14}}$ have?","type":"integer","val":5,
+"sol":"Hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane = **5**."},
+{"p":"iii","q":"Integer: How many chiral alcohols have the formula $\\mathrm{C_4H_{10}O}$ (count enantiomers separately)?","type":"integer","val":2,
+"sol":"Of the four $\\mathrm{C_4H_9OH}$ alcohols, only butan-2-ol has a carbon with four different groups (H, OH, CH₃, C₂H₅): (R) and (S) = **2**."},
+{"p":"iv","q":"Integer: How many stereoisomers does 1,2-dimethylcyclopropane have?","type":"integer","val":3,
+"sol":"cis-1,2-Dimethylcyclopropane has a mirror plane: meso (1). trans has none: a pair of enantiomers (2). Total **3**."},
+{"p":"v","q":"Which shows geometrical isomerism: 2-methylpent-2-ene or 4-methylpent-2-ene?","opts":["4-methylpent-2-ene","2-methylpent-2-ene","both","neither"],
+"sol":"2-Methylpent-2-ene has two CH₃ on C-2, so no geometrical isomers. In **4-methylpent-2-ene** each C=C carbon carries H and a different group (CH₃ on C-2, isopropyl on C-3): cis/trans possible."}
+]},
+{"n":101,"ch":"Haloalkanes","topic":"Counting in haloalkanes","stem":"Integer set (2024 pattern): counting in haloalkanes.",
+"parts":[
+{"p":"i","q":"How many structural isomers does $\\mathrm{C_4H_9Br}$ have?","type":"integer","val":4,
+"sol":"$\\mathrm{C_4H_9{-}}$ has four skeletons: $\\mathrm{CH_3CH_2CH_2CH_2Br}$, $\\mathrm{CH_3CH_2CHBrCH_3}$, $\\mathrm{(CH_3)_2CHCH_2Br}$, $\\mathrm{(CH_3)_3CBr}$ = **4**."},
+{"p":"ii","q":"How many monochloro derivatives (structural) does 2,2,5,5-tetramethylhexane give?","type":"integer","val":2,
+"sol":"$\\mathrm{(CH_3)_3C{-}CH_2{-}CH_2{-}C(CH_3)_3}$ has only two kinds of H: the 18 CH₃ hydrogens (all equivalent) and the 4 CH₂ hydrogens (equivalent by symmetry). So **2**."},
+{"p":"iii","q":"How many optically active dichloro products ($\\mathrm{C_4H_8Cl_2}$) form from (±)-2-chlorobutane on further chlorination (count structural forms that are chiral)?","type":"integer","val":3,
+"sol":"Cl· can attack C-1, C-2, C-3 or C-4 of $\\mathrm{CH_3CHClCH_2CH_3}$: 1,2-dichloro (C-2 chiral) ✓; 2,2-dichloro (achiral) ✗; 2,3-dichloro (the dl pair is chiral) ✓; 1,3-dichloro (C-3 chiral) ✓. **3** chiral structural forms."},
+{"p":"iv","q":"How many moles of AgCl are precipitated when 1 mol each of benzyl chloride, chlorobenzene and 2-chloro-2-methylpropane are warmed with alcoholic $\\mathrm{AgNO_3}$?","type":"integer","val":2,
+"sol":"$\\mathrm{AgNO_3}$ precipitates AgCl when the halide can ionise ($\\mathrm{S_N1}$). Benzyl chloride (benzylic cation) and 2-chloro-2-methylpropane (3° cation) do; chlorobenzene (C–Cl with partial double-bond character, unstable aryl cation) does not. **2** mol."}
+]},
+{"n":102,"ch":"Hydrocarbons","topic":"Alkenes and alkynes: numericals","stem":"Mains 2022–24 pattern: alkenes and alkynes.",
+"parts":[
+{"p":"i","q":"But-2-yne is reduced with (a) $\\mathrm{H_2}$, Lindlar (b) Na/liq. $\\mathrm{NH_3}$. Which product has the higher dipole moment and boiling point?","opts":["(a) cis-but-2-ene","(b) trans-but-2-ene","Both are equal","(a) butane"],
+"sol":"Lindlar adds $\\mathrm{H_2}$ syn → cis-but-2-ene; Na/liq. $\\mathrm{NH_3}$ gives trans-but-2-ene. In trans the two C–CH₃ dipoles cancel (μ ≈ 0); in cis they add, so **(a) cis-but-2-ene** has the higher dipole moment and boiling point."},
+{"p":"ii","q":"An alkene gives only ethanal and propanone on ozonolysis. What is its molar mass (g mol⁻¹)?","type":"integer","val":70,
+"sol":"Join the C=O carbons of $\\mathrm{CH_3CHO}$ and $\\mathrm{(CH_3)_2CO}$: $\\mathrm{CH_3CH{=}C(CH_3)_2}$, 2-methylbut-2-ene, $\\mathrm{C_5H_{10}}$: M = **70**."},
+{"p":"iii","q":"17 mg of $\\mathrm{C_{10}H_{16}}$ absorbs 8.40 mL of $\\mathrm{H_2}$ at STP. How many C=C bonds does it have?","type":"integer","val":3,
+"sol":"$\\mathrm{C_{10}H_{16}}$ = 136 g mol⁻¹: 17 mg = 0.125 mmol. $\\mathrm{H_2}$ = 8.40 ÷ 22.4 = 0.375 mmol. 0.375 / 0.125 = **3** C=C bonds."},
+{"p":"iv","q":"10 mL of a hydrocarbon needs 55 mL $\\mathrm{O_2}$ and gives 40 mL $\\mathrm{CO_2}$. Find the formula.","opts":["$\\mathrm{C_4H_6}$","$\\mathrm{C_4H_8}$","$\\mathrm{C_4H_{10}}$","$\\mathrm{C_5H_8}$"],
+"sol":"$\\mathrm{C_xH_y + (x + y/4)O_2 → xCO_2}$. $\\mathrm{CO_2}$/hydrocarbon = 40/10 → x = 4. $\\mathrm{O_2}$/hydrocarbon = 5.5 = 4 + y/4 → y = 6: **$\\mathrm{C_4H_6}$**."},
+{"p":"v","q":"Propyne is passed through a red-hot iron tube. Name the product.","opts":["mesitylene (1,3,5-trimethylbenzene)","toluene","benzene","1,2,3-trimethylbenzene only"],
+"sol":"Three propyne molecules trimerise head-to-tail into **mesitylene** (1,3,5-trimethylbenzene)."}
+]},
+{"n":103,"ch":"Carboxylic acids and derivatives","topic":"Phthalic acid to salicylic acid via anthranilic acid","stem":"o-Xylene (A) is oxidised, and the product is converted into salicylic acid via an amine.\n\n- A → B: (i) $\\mathrm{KMnO_4}$/KOH, Δ (ii) $\\mathrm{H_3O^+}$\n- B → C: Δ\n- C → D: $\\mathrm{NH_3}$, Δ\n- D → E: $\\mathrm{Br_2}$, NaOH\n- E → F: (i) $\\mathrm{NaNO_2}$/HCl, 273 K (ii) $\\mathrm{H_2O}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = phthalic acid, C = phthalic anhydride, D = phthalimide, E = anthranilic acid (2-aminobenzoic acid), F = salicylic acid",
+"B = phthalic acid, C = phthalic anhydride, D = phthalamide, E = 1,2-diaminobenzene, F = catechol",
+"B = 2-methylbenzoic acid, C = 2-methylbenzoic anhydride, D = 2-methylbenzamide, E = o-toluidine, F = o-cresol",
+"B = phthalic acid, C = phthalic anhydride, D = phthalimide, E = 3-aminobenzoic acid, F = 3-hydroxybenzoic acid"],
+"sol":"- **A → B:** both CH₃ groups have benzylic H, so both become –COOH: B = phthalic acid.\n- **B → C:** the two neighbouring –COOH lose one $\\mathrm{H_2O}$ on heating to close a five-membered ring: C = phthalic anhydride.\n- **C → D:** $\\mathrm{NH_3}$ opens the anhydride and on heating closes it again with N in the ring: D = phthalimide.\n- **D → E:** $\\mathrm{Br_2}$/NaOH acts on one C(=O)–NH unit like Hofmann: the ring carbon moves to N and that C=O is lost as carbonate; the other C=O stays as –COOH: E = anthranilic acid.\n- **E → F:** diazotisation at 273 K, then warm water replaces $\\mathrm{-N_2^+}$ by –OH: F = salicylic acid."},
+{"p":"ii","q":"What does F give with acetic anhydride?","opts":["aspirin (acetylsalicylic acid)","methyl salicylate","phenyl acetate","salicylaldehyde"],
+"sol":"The phenolic –OH is acetylated: **aspirin** (acetylsalicylic acid)."}
+]},
+{"n":104,"ch":"Aldehydes and ketones","topic":"NCERT conversions (oxygen compounds)","stem":"NCERT conversions (oxygen compounds). Choose the correct reagents.",
+"parts":[
+{"p":"i","q":"Ethanol to 3-hydroxybutanal","opts":["PCC → ethanal; then dil. NaOH (aldol)","conc. $\\mathrm{H_2SO_4}$ → ethene; then $\\mathrm{O_3}$","$\\mathrm{KMnO_4}$ → ethanoic acid; then $\\mathrm{CH_3MgBr}$","PCC → ethanal; then conc. NaOH (Cannizzaro)"],
+"sol":"PCC oxidises ethanol to ethanal; **dilute** NaOH then gives the aldol, 3-hydroxybutanal. (Ethanal has α-H, so conc. NaOH would not give Cannizzaro.)"},
+{"p":"ii","q":"Bromobenzene to 1-phenylethanol","opts":["Mg/dry ether; then $\\mathrm{CH_3CHO}$; then $\\mathrm{H_3O^+}$","Mg/dry ether; then HCHO; then $\\mathrm{H_3O^+}$","aq. NaOH; then $\\mathrm{CH_3CHO}$","Mg/dry ether; then $\\mathrm{CH_3COCH_3}$; then $\\mathrm{H_3O^+}$"],
+"sol":"Mg/dry ether gives $\\mathrm{C_6H_5MgBr}$; add $\\mathrm{CH_3CHO}$, then $\\mathrm{H_3O^+}$: $\\mathrm{C_6H_5CH(OH)CH_3}$. (HCHO would give benzyl alcohol; acetone a 3° alcohol.)"},
+{"p":"iii","q":"Benzene to 3-nitroacetophenone","opts":["$\\mathrm{CH_3COCl/AlCl_3}$; then conc. $\\mathrm{HNO_3/H_2SO_4}$","conc. $\\mathrm{HNO_3/H_2SO_4}$; then $\\mathrm{CH_3COCl/AlCl_3}$","$\\mathrm{CH_3Cl/AlCl_3}$; then $\\mathrm{HNO_3}$; then $\\mathrm{KMnO_4}$","$\\mathrm{CH_3COCl/AlCl_3}$; then dil. $\\mathrm{HNO_3}$, 298 K"],
+"sol":"Acylate first (acetophenone), then nitrate: –COCH₃ directs meta. The reverse order fails because nitrobenzene does not undergo Friedel–Crafts at all."},
+{"p":"iv","q":"Propanone to propene","opts":["$\\mathrm{NaBH_4}$ → propan-2-ol; then conc. $\\mathrm{H_2SO_4}$, Δ","Zn–Hg/HCl → propane; then $\\mathrm{Br_2}$/hν","$\\mathrm{CH_3MgBr}$; then conc. $\\mathrm{H_2SO_4}$","$\\mathrm{NH_2NH_2}$/KOH; then heat"],
+"sol":"$\\mathrm{NaBH_4}$ reduces propanone to propan-2-ol; conc. $\\mathrm{H_2SO_4}$ with heat dehydrates it to propene. ($\\mathrm{CH_3MgBr}$ would add a carbon.)"},
+{"p":"v","q":"Benzoic acid to benzaldehyde; acetophenone to benzoic acid","opts":[
+"$\\mathrm{SOCl_2}$, then $\\mathrm{H_2}$/Pd–$\\mathrm{BaSO_4}$; NaOI, then $\\mathrm{H^+}$ (haloform)",
+"$\\mathrm{LiAlH_4}$; $\\mathrm{KMnO_4}$",
+"$\\mathrm{NaBH_4}$; $\\mathrm{K_2Cr_2O_7/H^+}$",
+"Zn–Hg/HCl; $\\mathrm{CrO_2Cl_2}$"],
+"sol":"Benzoic acid: $\\mathrm{SOCl_2}$ → benzoyl chloride, then Rosenmund ($\\mathrm{H_2}$, Pd–$\\mathrm{BaSO_4}$) → benzaldehyde. ($\\mathrm{LiAlH_4}$ would go to benzyl alcohol.) Acetophenone: NaOI ($\\mathrm{I_2}$/NaOH) removes CH₃ as $\\mathrm{CHI_3}$; acidify → benzoic acid."},
+{"p":"vi","q":"Phenol to salicylic acid; aniline to phenol; ethanol to ethoxyethane","opts":[
+"Kolbe (NaOH, $\\mathrm{CO_2}$, 400 K, then $\\mathrm{H^+}$); $\\mathrm{NaNO_2}$/HCl then warm $\\mathrm{H_2O}$; conc. $\\mathrm{H_2SO_4}$, 413 K",
+"Reimer–Tiemann; $\\mathrm{H_3PO_2}$; conc. $\\mathrm{H_2SO_4}$, 443 K",
+"$\\mathrm{KMnO_4}$; aq. NaOH at 623 K; Na then $\\mathrm{C_2H_5OH}$",
+"Kolbe; CuCl/HCl; Cu at 573 K"],
+"sol":"Phenol → salicylic acid: **Kolbe** (NaOH, $\\mathrm{CO_2}$ at 400 K, then $\\mathrm{H^+}$). Aniline → phenol: diazotise ($\\mathrm{NaNO_2}$/HCl, 273 K), then **warm water**. Ethanol → ethoxyethane: conc. $\\mathrm{H_2SO_4}$ at **413 K** (443 K would give ethene)."}
+]}
+]

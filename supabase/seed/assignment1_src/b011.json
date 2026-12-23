@@ -1,0 +1,126 @@
+[
+{"n":81,"ch":"General organic chemistry","topic":"Mole concept: % yield and analysis","stem":"Mole concept (2021–24 pattern): % yield and analysis.",
+"parts":[
+{"p":"i","ch":"Carboxylic acids and derivatives","q":"6.1 g of benzoic acid gives 7.8 g of m-bromobenzoic acid (M = 201). Find the % yield.","opts":["≈ 78%","≈ 128%","≈ 61%","≈ 39%"],
+"sol":"Benzoic acid: 6.1 / 122 = 0.05 mol → theoretical m-bromobenzoic acid = 0.05 × 201 = 10.05 g. Yield = 7.8 / 10.05 × 100 ≈ **78%**."},
+{"p":"ii","ch":"Alcohols, phenols and ethers","q":"What mass of ethanol must be dehydrated (conc. $\\mathrm{H_2SO_4}$, 443 K) to give 5.6 g of ethene at 80% yield?","opts":["11.5 g","9.2 g","7.36 g","14.4 g"],
+"sol":"Ethene: 5.6 / 28 = 0.20 mol actually obtained. At 80% yield, ethanol needed = 0.20 / 0.80 = 0.25 mol × 46 = **11.5 g**."},
+{"p":"iii","ch":"Amines","q":"0.1 mol of benzylamine reacts with excess $\\mathrm{CH_3Br}$ to give the quaternary salt. How many moles of $\\mathrm{CH_3Br}$ are used?","opts":["0.3","0.1","0.2","0.4"],
+"sol":"$\\mathrm{C_6H_5CH_2NH_2 → C_6H_5CH_2N(CH_3)_3^+Br^-}$: the two N–H hydrogens are replaced and a third CH₃ gives the quaternary salt — 3 $\\mathrm{CH_3Br}$ per amine → 0.1 × 3 = **0.3 mol**."},
+{"p":"iv","q":"An organic compound (0.01 mol) gives 4.4 g $\\mathrm{CO_2}$ and contains 60% C by mass. Find its molar mass (g mol⁻¹).","type":"integer","val":200,
+"sol":"4.4 g $\\mathrm{CO_2}$ = 0.1 mol C = 1.2 g C from 0.01 mol compound, i.e. 120 g C per mol. If 120 g is 60% of M, M = 120 / 0.60 = **200 g mol⁻¹**."}
+]},
+{"n":82,"ch":"General organic chemistry","topic":"Bond length, bond order, bond energy","stem":"Bond length, bond order and bond energy.",
+"parts":[
+{"p":"i","q":"In $\\mathrm{CH_3COOH}$, compare the C=O (x) and C–OH (y) bond lengths. How does this change in $\\mathrm{CH_3COO^-}$?","opts":["y > x; in acetate both are equal","x > y; in acetate both are equal","y > x; in acetate the difference grows","x = y in both"],
+"sol":"In $\\mathrm{CH_3COOH}$, C=O is a double bond and C–OH single, so **y > x**. In $\\mathrm{CH_3COO^-}$ the two resonance structures are equivalent; each C–O has bond order 1.5, so **both are equal**."},
+{"p":"ii","q":"In naphthalene, which is shorter: C-1–C-2 or C-2–C-3?","opts":["C-1–C-2","C-2–C-3","Both are equal","Depends on the solvent"],
+"sol":"Naphthalene has three Kekulé structures. C-1–C-2 is double in two of them (bond order ≈ 1.67); C-2–C-3 is double in only one (≈ 1.33). Higher bond order → shorter: **C-1–C-2**."},
+{"p":"iii","q":"For 2-methylbutane, arrange the C–H bond energies of the 1°, 2° and 3° hydrogens.","opts":["1° > 2° > 3°","3° > 2° > 1°","2° > 1° > 3°","1° = 2° = 3°"],
+"sol":"Breaking C–H gives a radical; the more stable the radical formed, the easier the bond breaks. Radical stability 3° > 2° > 1°, so bond energy **1° > 2° > 3°**."},
+{"p":"iv","q":"Integer: In the squarate dianion ($\\mathrm{C_4O_4^{2-}}$), how many C–O bonds are of equal length?","type":"integer","val":4,
+"sol":"The two negative charges are delocalised over all four oxygens through resonance, so all **4** C–O bonds are equivalent (and the ring C–C bonds are all equal too)."}
+]},
+{"n":83,"ch":"Carboxylic acids and derivatives","topic":"Benzoic acid and its derivatives","stem":"Toluene (A) is oxidised to benzoic acid, which is carried through acid derivatives to an amide.\n\n- A → B: (i) $\\mathrm{KMnO_4}$/KOH, Δ (ii) $\\mathrm{H_3O^+}$\n- B → C: $\\mathrm{PCl_5}$\n- C → D: $\\mathrm{NH_3}$\n- D → E: $\\mathrm{Br_2}$, NaOH\n- E → F: $\\mathrm{C_6H_5COCl}$, NaOH",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = benzoic acid, C = benzoyl chloride, D = benzamide, E = aniline, F = benzanilide (N-phenylbenzamide)",
+"B = benzaldehyde, C = benzal chloride, D = benzylamine, E = toluene, F = benzyl benzoate",
+"B = benzoic acid, C = benzoyl chloride, D = benzamide, E = benzylamine, F = N-benzylbenzamide",
+"B = benzoic acid, C = chlorobenzene, D = aniline, E = bromobenzene, F = biphenyl"],
+"sol":"- **A → B:** hot alkaline $\\mathrm{KMnO_4}$ oxidises –CH₃ to –COOH: B = benzoic acid.\n- **B → C:** $\\mathrm{PCl_5}$ converts –COOH to –COCl: C = benzoyl chloride.\n- **C → D:** $\\mathrm{NH_3}$: D = benzamide.\n- **D → E (Hofmann):** $\\mathrm{Br_2}$/NaOH removes the C=O carbon: E = aniline.\n- **E → F (Schotten–Baumann):** benzoyl chloride in NaOH acylates –NH₂: F = N-phenylbenzamide (benzanilide)."},
+{"p":"ii","q":"What does ethylbenzene give with $\\mathrm{KMnO_4}$/KOH, then $\\mathrm{H_3O^+}$?","opts":["benzoic acid","phenylacetic acid","acetophenone","benzaldehyde"],
+"sol":"Whatever the chain length, oxidation starts at the benzylic C–H and the chain is cut down to one carbon: **benzoic acid**."},
+{"p":"iii","q":"What does B give with conc. $\\mathrm{HNO_3}$/conc. $\\mathrm{H_2SO_4}$?","opts":["3-nitrobenzoic acid","4-nitrobenzoic acid","2-nitrobenzoic acid","nitrobenzene"],
+"sol":"–COOH is deactivating and meta-directing: **3-nitrobenzoic acid**."},
+{"p":"iv","q":"Arrange in increasing acidity: benzoic acid, 4-nitrobenzoic acid, 3,4-dinitrobenzoic acid, 4-methoxybenzoic acid.","opts":[
+"4-methoxybenzoic < benzoic < 4-nitrobenzoic < 3,4-dinitrobenzoic",
+"3,4-dinitrobenzoic < 4-nitrobenzoic < benzoic < 4-methoxybenzoic",
+"benzoic < 4-methoxybenzoic < 4-nitrobenzoic < 3,4-dinitrobenzoic",
+"4-methoxybenzoic < 4-nitrobenzoic < benzoic < 3,4-dinitrobenzoic"],
+"sol":"Electron-withdrawing groups stabilise the carboxylate (more acidic); –OCH₃ donates by +R at para (less acidic). Two –NO₂ > one –NO₂.\n\n**4-methoxybenzoic < benzoic < 4-nitrobenzoic < 3,4-dinitrobenzoic**"},
+{"p":"v","q":"What does B give with (a) $\\mathrm{SOCl_2}$ (b) $\\mathrm{NaHCO_3}$? What does C give with water?","opts":[
+"(a) benzoyl chloride (b) sodium benzoate + $\\mathrm{CO_2}$; C is hydrolysed back to B",
+"(a) chlorobenzene (b) no reaction; C gives benzaldehyde",
+"(a) benzoyl chloride (b) sodium benzoate, no gas; C does not react with water",
+"(a) benzyl chloride (b) phenol; C gives phenol"],
+"sol":"(a) $\\mathrm{SOCl_2}$ → **benzoyl chloride**. (b) Benzoic acid is stronger than $\\mathrm{H_2CO_3}$ → **sodium benzoate + $\\mathrm{CO_2}$** (effervescence). Benzoyl chloride is hydrolysed by water back to **benzoic acid** (+ HCl)."}
+]},
+{"n":84,"ch":"General organic chemistry","topic":"Mole concept in organic reactions","stem":"Integer (2024 pattern): mole concept in organic reactions.",
+"parts":[
+{"p":"i","ch":"Aldehydes and ketones","q":"Dibenzalacetone is made from acetone and benzaldehyde. What mass of benzaldehyde is needed to make 351 g of dibenzalacetone (M = 234)?","type":"integer","val":318,
+"sol":"Dibenzalacetone is $\\mathrm{C_6H_5CH{=}CHCOCH{=}CHC_6H_5}$: one acetone condenses with **two** benzaldehyde (Claisen–Schmidt on both sides). 351 / 234 = 1.5 mol → 3 mol $\\mathrm{C_6H_5CHO}$ × 106 = **318 g**."},
+{"p":"ii","ch":"Amines","q":"9.3 g of aniline is diazotised and coupled with phenol. What mass of 4-hydroxyazobenzene (M = 198) forms at 100% yield?","opts":["19.8 g","9.9 g","39.6 g","9.3 g"],
+"sol":"9.3 / 93 = 0.1 mol aniline → 0.1 mol diazonium salt → 0.1 mol dye × 198 = **19.8 g**."},
+{"p":"iii","ch":"Amines","q":"6.55 g of aniline is acetylated. What is the maximum mass of acetanilide (M = 135)?","opts":["≈ 9.5 g","≈ 6.55 g","≈ 13.5 g","≈ 4.5 g"],
+"sol":"6.55 / 93 = 0.0704 mol aniline → 0.0704 × 135 ≈ **9.5 g** acetanilide (1 : 1)."},
+{"p":"iv","ch":"Amines","q":"When ethanamine reacts with $\\mathrm{HNO_2}$, 2.24 L of $\\mathrm{N_2}$ (STP) is evolved. What mass of ethanamine reacted?","opts":["4.5 g","2.25 g","9.0 g","4.6 g"],
+"sol":"$\\mathrm{C_2H_5NH_2 + HNO_2 → C_2H_5OH + N_2 + H_2O}$. 2.24 L $\\mathrm{N_2}$ = 0.1 mol → 0.1 mol amine × 45 = **4.5 g**."},
+{"p":"v","ch":"Hydrocarbons","q":"Benzene (7.8 g) gives toluene (9.2 g theoretical) by Friedel–Crafts methylation. If 7.2 g of toluene is obtained, what is the % yield?","opts":["≈ 78%","≈ 92%","≈ 72%","≈ 85%"],
+"sol":"% yield = 7.2 / 9.2 × 100 ≈ **78%**."}
+]},
+{"n":85,"ch":"Hydrocarbons","topic":"Friedel–Crafts acylation, Clemmensen, side-chain oxidation","stem":"Benzene (A) is acylated with propanoyl chloride, and the product is reduced and oxidised.\n\n- A → B: $\\mathrm{CH_3CH_2COCl}$, anhyd. $\\mathrm{AlCl_3}$\n- B → C: Zn–Hg, conc. HCl\n- C → D: (i) $\\mathrm{KMnO_4}$/KOH, Δ (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = propiophenone, C = propylbenzene, D = benzoic acid",
+"B = propiophenone, C = 1-phenylpropan-1-ol, D = propiophenone",
+"B = cumene, C = cumene, D = benzoic acid",
+"B = propiophenone, C = propylbenzene, D = 3-phenylpropanoic acid"],
+"sol":"- **A → B:** Friedel–Crafts acylation with $\\mathrm{CH_3CH_2CO^+}$: B = propiophenone (1-phenylpropan-1-one).\n- **B → C (Clemmensen):** Zn–Hg/conc. HCl reduces C=O to $\\mathrm{CH_2}$: C = propylbenzene.\n- **C → D:** $\\mathrm{KMnO_4}$ attacks the benzylic C–H and cuts the chain down to –COOH: D = benzoic acid."},
+{"p":"ii","q":"For a keto-compound that also has an acid-sensitive group, which reduction is used?","opts":["Wolff–Kishner","Clemmensen","Rosenmund","Birch"],
+"sol":"Clemmensen uses concentrated HCl. For an acid-sensitive compound use the basic method: **Wolff–Kishner** ($\\mathrm{NH_2NH_2}$, then KOH/ethylene glycol, heat)."},
+{"p":"iii","q":"How many carbon atoms are lost in C → D?","type":"integer","val":2,
+"sol":"C has a 3-carbon chain; D keeps only the carbon attached to the ring: **2** carbons lost."},
+{"p":"iv","q":"Does B give the iodoform test?","opts":["No — the C=O carries ethyl, not CH₃","Yes — all ketones do","Yes — because it is an aryl ketone","No — because it is an aldehyde"],
+"sol":"**No.** B is $\\mathrm{C_6H_5COCH_2CH_3}$: the carbonyl is attached to ethyl, not CH₃, so there is no $\\mathrm{CH_3CO{-}}$ unit."}
+]},
+{"n":86,"ch":"Hydrocarbons","topic":"Calcium carbide, acetylides, hydration of alkynes","stem":"Calcium carbide (A) is hydrolysed, and the alkyne is extended and hydrated.\n\n- A → B: $\\mathrm{H_2O}$\n- B → C: Na, liq. $\\mathrm{NH_3}$\n- C → D: $\\mathrm{C_2H_5Br}$\n- D → E: $\\mathrm{Hg^{2+}}$, dil. $\\mathrm{H_2SO_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = ethyne, C = sodium ethynide, D = but-1-yne, E = butan-2-one",
+"B = ethene, C = sodium ethoxide, D = ethoxyethane, E = ethanol",
+"B = ethyne, C = sodium ethynide, D = but-1-yne, E = butanal",
+"B = methane, C = sodium methide, D = propane, E = no reaction"],
+"sol":"- **A → B:** $\\mathrm{CaC_2 + 2H_2O → Ca(OH)_2 + HC{\\equiv}CH}$: B = ethyne.\n- **B → C:** the sp C–H is acidic; Na in liquid $\\mathrm{NH_3}$ removes it: C = sodium ethynide.\n- **C → D:** the ethynide displaces $\\mathrm{Br^-}$ from bromoethane ($\\mathrm{S_N2}$): D = but-1-yne.\n- **D → E:** $\\mathrm{Hg^{2+}}$/dil. $\\mathrm{H_2SO_4}$ adds water Markovnikov-wise; the enol tautomerises to the ketone: E = butan-2-one."},
+{"p":"ii","q":"How is A prepared industrially from limestone?","opts":[
+"$\\mathrm{CaCO_3 → CaO + CO_2}$; $\\mathrm{CaO + 3C → CaC_2 + CO}$ (electric furnace)",
+"$\\mathrm{CaCO_3 + 2C → CaC_2 + CO_2 + O_2}$",
+"$\\mathrm{Ca + 2C → CaC_2}$ in water",
+"$\\mathrm{CaO + C_2H_2 → CaC_2 + H_2O}$"],
+"sol":"$\\mathrm{CaCO_3 → CaO + CO_2}$ (heat); then $\\mathrm{CaO + 3C → CaC_2 + CO}$ in an electric furnace."},
+{"p":"iii","q":"What does B give with HBr (2 mol)?","opts":["1,1-dibromoethane","1,2-dibromoethane","bromoethene only","1,1,2,2-tetrabromoethane"],
+"sol":"The first HBr gives $\\mathrm{CH_2{=}CHBr}$; the second adds H to $\\mathrm{CH_2}$ and Br to the carbon already holding Br (Markovnikov; Br stabilises the cation by +R): **1,1-dibromoethane**."},
+{"p":"iv","q":"What does B give when passed through a red-hot iron tube at 873 K?","opts":["benzene","cyclooctatetraene","ethene","but-1-en-3-yne"],
+"sol":"Three ethyne molecules join into a ring: **benzene**."},
+{"p":"v","q":"What volume of B at STP is obtained from 6.4 g of A?","opts":["2.24 L","4.48 L","1.12 L","22.4 L"],
+"sol":"M($\\mathrm{CaC_2}$) = 64, so 6.4 g = 0.10 mol → 0.10 mol ethyne = **2.24 L** at STP."}
+]},
+{"n":87,"ch":"Hydrocarbons","topic":"Haworth synthesis of naphthalene","stem":"Benzene (A) is acylated with succinic anhydride and converted into naphthalene (Haworth synthesis).\n\n- A → B: succinic anhydride, anhyd. $\\mathrm{AlCl_3}$\n- B → C: Zn–Hg, conc. HCl\n- C → D: conc. $\\mathrm{H_2SO_4}$, Δ\n- D → E: Zn–Hg, conc. HCl\n- E → F: Se, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 4-oxo-4-phenylbutanoic acid, C = 4-phenylbutanoic acid, D = α-tetralone, E = tetralin, F = naphthalene",
+"B = 4-oxo-4-phenylbutanoic acid, C = 4-phenylbutan-1-ol, D = 4-phenylbutene, E = tetralin, F = naphthalene",
+"B = 4-phenylbutanoic acid, C = 4-oxo-4-phenylbutanoic acid, D = tetralin, E = α-tetralone, F = naphthalene",
+"B = 4-oxo-4-phenylbutanoic acid, C = 4-phenylbutanoic acid, D = α-tetralone, E = tetralin, F = anthracene"],
+"sol":"- **A → B:** $\\mathrm{AlCl_3}$ opens the anhydride to an acylium ion that acylates the ring; the other end becomes –COOH: B = 4-oxo-4-phenylbutanoic acid.\n- **B → C:** Clemmensen reduces only the ketone C=O: C = 4-phenylbutanoic acid.\n- **C → D:** hot conc. $\\mathrm{H_2SO_4}$ makes –COOH an acylium ion, which attacks the ortho position of its own ring (intramolecular Friedel–Crafts): D = α-tetralone.\n- **D → E:** Clemmensen again: E = tetralin.\n- **E → F:** selenium removes four H, making the second ring aromatic: F = naphthalene."},
+{"p":"ii","q":"How many π electrons does F have? Is it aromatic?","opts":["10; yes","10; no","8; no","12; yes"],
+"sol":"**10 π electrons; aromatic.** Naphthalene is planar, cyclic and fully conjugated, and 10 = 4n + 2 with n = 2."},
+{"p":"iii","q":"At which position does F undergo electrophilic substitution most readily?","opts":["α (C-1)","β (C-2)","C-9","Both equally"],
+"sol":"**α (C-1).** Attack at C-1 gives a σ-complex with more resonance structures that keep the other ring fully aromatic, so it forms faster."}
+]},
+{"n":88,"ch":"General organic chemistry","topic":"Reactive intermediates","stem":"Reactive intermediates.",
+"parts":[
+{"p":"i","q":"Single correct: The magnetic moment of CH₃· is","opts":["0","1.73 BM","2.83 BM","3.87 BM"],"ans":"B",
+"sol":"CH₃· has one unpaired electron: μ = √(n(n+2)) = √3 = **1.73 BM** — (B)."},
+{"p":"ii","q":"Give the hybridisation of $\\mathrm{CH_3^+}$, $\\mathrm{CH_3^-}$, CH₃· and CF₃·.","opts":["sp², sp³, sp², sp³","sp², sp³, sp³, sp²","sp³, sp², sp², sp²","sp², sp², sp², sp²"],
+"sol":"$\\mathrm{CH_3^+}$: three bonds, no lone pair → **sp²** (planar). $\\mathrm{CH_3^-}$: three bonds + a lone pair → **sp³** (pyramidal). CH₃·: **sp²** (nearly planar). CF₃·: the electronegative F atoms pull p-character into the C–F bonds, so the odd electron sits in an orbital with more s-character → **sp³** (pyramidal)."},
+{"p":"iii","q":"Multiple correct: Which are electrophiles?","opts":["$\\mathrm{BF_3}$","$\\mathrm{SO_3}$",":CCl₂","$\\mathrm{NH_3}$"],"ans":"ABC",
+"sol":"Electrophiles accept electron pairs. $\\mathrm{BF_3}$ (incomplete octet), $\\mathrm{SO_3}$ (S strongly δ+) and :CCl₂ (carbon with only six electrons) all qualify. $\\mathrm{NH_3}$ has a lone pair to give — a nucleophile.\n\nAnswer: **(A), (B), (C)**."},
+{"p":"iv","q":"Integer: In Kolbe electrolysis of potassium maleate, how many moles of gas are released at the anode per mole of salt?","type":"integer","val":3,
+"sol":"At the anode the maleate ion loses 2e⁻ and 2 $\\mathrm{CO_2}$; the two radical centres on adjacent carbons form a triple bond: ethyne. Gases: 1 $\\mathrm{C_2H_2}$ + 2 $\\mathrm{CO_2}$ = **3** mol."},
+{"p":"v","q":"Integer: How many pinacols (including stereoisomers) does butan-2-one give with Mg/Hg, $\\mathrm{H_2O}$?","type":"integer","val":3,
+"sol":"Pinacol coupling joins two ketyl radicals: $\\mathrm{CH_3CH_2C(OH)(CH_3){-}C(OH)(CH_3)CH_2CH_3}$ (3,4-dimethylhexane-3,4-diol). It has two identical stereocentres: (R,R), (S,S) and meso = **3**."},
+{"p":"vi","q":"Arrange in decreasing stability: vinyl, benzyl, tert-butyl, isopropyl radicals.","opts":["benzyl > tert-butyl > isopropyl > vinyl","tert-butyl > benzyl > isopropyl > vinyl","vinyl > benzyl > tert-butyl > isopropyl","benzyl > isopropyl > tert-butyl > vinyl"],
+"sol":"Benzyl is resonance-stabilised; then 3° > 2° by hyperconjugation; the vinyl radical (odd electron in an sp² orbital, no stabilisation) is least stable.\n\n**benzyl > tert-butyl > isopropyl > vinyl**"}
+]}
+]

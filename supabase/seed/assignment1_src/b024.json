@@ -1,0 +1,128 @@
+[
+{"n":185,"ch":"Alcohols, phenols and ethers","topic":"Glycerol from propene; periodate cleavage","stem":"Propene (A) is converted into glycerol, which is cleaved by periodic acid.\n\n- A → B: NBS, hν\n- B → C: aq. NaOH\n- C → D: cold dil. $\\mathrm{KMnO_4}$\n- D → E: $\\mathrm{HIO_4}$ (excess)",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 3-bromopropene, C = allyl alcohol, D = glycerol, E = methanoic acid + 2 methanal",
+"B = 3-bromopropene, C = allyl alcohol, D = propane-1,2-diol, E = ethanal + methanal",
+"B = 1,2-dibromopropane, C = propane-1,2-diol, D = glycerol, E = 3 methanal",
+"B = 3-bromopropene, C = allyl alcohol, D = glycerol, E = 2 methanoic acid + methanal"],
+"sol":"- **A → B:** NBS substitutes the allylic H: B = 3-bromopropene.\n- **B → C:** $\\mathrm{OH^-}$ replaces the allylic Br: C = prop-2-en-1-ol (allyl alcohol).\n- **C → D:** cold dilute $\\mathrm{KMnO_4}$ adds two –OH: D = propane-1,2,3-triol (glycerol).\n- **D → E:** excess $\\mathrm{HIO_4}$ cuts both C–C bonds: the two –CH₂OH ends become HCHO, the middle –CHOH– becomes HCOOH: E = methanoic acid + 2 methanal."},
+{"p":"ii","q":"Integer: How many moles of $\\mathrm{HIO_4}$ are consumed per mole of D?","type":"integer","val":2,
+"sol":"Glycerol has two vicinal C–C bonds to cleave: **2**."},
+{"p":"iii","q":"What volume of 0.5 M NaOH neutralises the acid formed from 9.2 g of D?","opts":["200 mL","100 mL","400 mL","50 mL"],
+"sol":"9.2 / 92 = 0.1 mol glycerol → 0.1 mol HCOOH → 0.1 mol NaOH; V = 0.1 / 0.5 = 0.2 L = **200 mL**."},
+{"p":"iv","q":"What does C give with $\\mathrm{MnO_2}$?","opts":["propenal (acrolein)","propenoic acid","propanal","glycerol"],
+"sol":"$\\mathrm{MnO_2}$ oxidises the allylic alcohol to the aldehyde without touching C=C: **propenal (acrolein)**."},
+{"p":"v","q":"Multiple correct: Which are cleaved by $\\mathrm{HIO_4}$?","opts":["ethane-1,2-diol","propane-1,3-diol","2-aminoethanol","butane-2,3-dione"],"ans":"ACD",
+"sol":"$\\mathrm{HIO_4}$ cleaves C–C bonds between adjacent carbons that both carry O or N functions: 1,2-diols (A), 1,2-amino alcohols (C) and 1,2-dicarbonyls (D). A 1,3-diol (B) is not cleaved.\n\nAnswer: **(A), (C), (D)**."}
+]},
+{"n":186,"ch":"Carboxylic acids and derivatives","topic":"Heating effects and decarboxylation","stem":"Heating effects and decarboxylation.",
+"parts":[
+{"p":"i","q":"Match — on heating: (P) 2-hydroxypropanoic acid (Q) 3-hydroxybutanoic acid (R) 4-hydroxybutanoic acid (S) 5-hydroxypentanoic acid; products (1) α,β-unsaturated acid (2) γ-lactone (3) δ-lactone (4) lactide.","opts":["P→4, Q→1, R→2, S→3","P→1, Q→4, R→2, S→3","P→4, Q→1, R→3, S→2","P→2, Q→1, R→4, S→3"],
+"sol":"α-Hydroxy (P) → lactide (4); β-hydroxy (Q) loses water → α,β-unsaturated acid (1); γ-hydroxy (R) → γ-lactone (2); δ-hydroxy (S) → δ-lactone (3)."},
+{"p":"ii","q":"What do glycine and 4-aminobutanoic acid give on heating?","opts":["2,5-diketopiperazine; pyrrolidin-2-one (γ-lactam)","glycine anhydride only; but-2-enoic acid","polyglycine; 4-aminobut-2-enoic acid","2-aminoacrylic acid; butanoic acid"],
+"sol":"Glycine: two molecules form a six-membered cyclic diamide, **2,5-diketopiperazine**. 4-Aminobutanoic acid: intramolecular amide, **pyrrolidin-2-one** (γ-lactam)."},
+{"p":"iii","q":"Integer: How many stereoisomers of the lactide are possible from lactic acid?","type":"integer","val":3,
+"sol":"Two stereocentres of the same kind: (R,R), (S,S) and meso = **3**."},
+{"p":"iv","q":"What does sodium propanoate give with NaOD/CaO (soda lime)? What does sodium 2-methylbutanoate give?","opts":["$\\mathrm{CH_3CH_2D}$; butane","ethane; 2-methylbutane","$\\mathrm{CH_3CHD_2}$; butane","propane; pentane"],
+"sol":"Soda lime removes $\\mathrm{CO_2}$ and puts H (here D, from NaOD) where –COONa was: **$\\mathrm{CH_3CH_2D}$**. Sodium 2-methylbutanoate loses –COONa from C-2: $\\mathrm{CH_3CH_2CH(CH_3){-}H}$ = **butane**."},
+{"p":"v","ch":"Aldehydes and ketones","q":"Integer: How many different carbonyl compounds are formed by dry distillation of a mixture of calcium ethanoate and calcium methanoate?","type":"integer","val":3,
+"sol":"Random pairing of acetate and formate: acetone (CH₃ + CH₃), ethanal (CH₃ + H) and methanal (H + H) = **3**."}
+]},
+{"n":187,"ch":"Aldehydes and ketones","topic":"1,2- vs 1,4-addition: Grignard vs organocuprate","stem":"Organocuprates and Grignard reagents with cyclohex-2-en-1-one.",
+"parts":[
+{"p":"i","q":"What do (a) $\\mathrm{CH_3MgBr}$ then $\\mathrm{H_3O^+}$ and (b) $\\mathrm{(CH_3)_2CuLi}$ then $\\mathrm{H_3O^+}$ give with cyclohex-2-en-1-one?","opts":[
+"(a) 1-methylcyclohex-2-en-1-ol (b) 3-methylcyclohexan-1-one",
+"(a) 3-methylcyclohexan-1-one (b) 1-methylcyclohex-2-en-1-ol",
+"(a) both give 3-methylcyclohexan-1-one",
+"(a) 2-methylcyclohexan-1-one (b) 3-methylcyclohexan-1-one"],
+"sol":"(a) $\\mathrm{CH_3MgBr}$ is a 'hard' nucleophile and attacks the C=O carbon directly (1,2-addition): **1-methylcyclohex-2-en-1-ol**. (b) $\\mathrm{(CH_3)_2CuLi}$ is 'soft' and adds to the β-carbon (1,4-addition); the enolate is then protonated: **3-methylcyclohexan-1-one**."},
+{"p":"ii","q":"What does $\\mathrm{CH_3MgBr}$ give in the presence of catalytic CuI?","opts":["3-methylcyclohexan-1-one","1-methylcyclohex-2-en-1-ol","methylcyclohexane","no reaction"],
+"sol":"Catalytic CuI turns the Grignard reagent into a soft cuprate-like species: 1,4-addition → **3-methylcyclohexan-1-one**."},
+{"p":"iii","q":"Corey–House: Which alkane is obtained from $\\mathrm{(CH_3)_2CuLi}$ and 1-bromopropane? Can 2-bromo-2-methylpropane be used as R′X?","opts":["Butane; no","Hexane; yes","Butane; yes","Propane; no"],
+"sol":"$\\mathrm{(CH_3)_2CuLi + CH_3CH_2CH_2Br → CH_3{-}CH_2CH_2CH_3}$: **butane**. The R′X must undergo $\\mathrm{S_N2}$-like substitution, so a 3° halide **cannot** be used (it eliminates instead)."},
+{"p":"iv","q":"Is the 3-methylcyclohexanone obtained optically active?","opts":["No — racemic","Yes — one enantiomer","No — it has no stereocentre","Yes — because a cuprate was used"],
+"sol":"**No.** C-3 becomes a stereocentre, but the cuprate attacks either face of the planar enone equally: a racemate."},
+{"p":"v","q":"Integer: How many moles of $\\mathrm{CH_3MgBr}$ react with 1 mol of 4-hydroxypentan-2-one (excess reagent)?","type":"integer","val":2,
+"sol":"One is destroyed by the acidic O–H (giving $\\mathrm{CH_4}$) and one adds to the ketone C=O: **2**."}
+]},
+{"n":188,"ch":"Hydrocarbons","topic":"Aromatic named reactions; benzyne","stem":"Match the column (aromatic reactions).\n\n| List-I | List-II |\n|---|---|\n| (P) $\\mathrm{C_6H_5Cl}$, $\\mathrm{NaNH_2}$/liq. $\\mathrm{NH_3}$ | (1) biphenyl |\n| (Q) $\\mathrm{C_6H_5I}$, Cu, Δ | (2) aniline |\n| (R) $\\mathrm{C_6H_5N_2Cl + C_6H_6}$, NaOH | (3) maleic anhydride |\n| (S) phenol, $\\mathrm{K_2S_2O_8}$/KOH | (4) 2,4-dihydroxyacetophenone |\n| (T) benzene, $\\mathrm{V_2O_5}$, air, 773 K | (5) benzene-1,4-diol |\n| (U) resorcinol, $\\mathrm{CH_3CN}$, HCl/$\\mathrm{ZnCl_2}$ then $\\mathrm{H_2O}$ | |",
+"parts":[
+{"p":"i","q":"Match P–U with List-II.","opts":[
+"P→2, Q→1, R→1, S→5, T→3, U→4",
+"P→2, Q→1, R→2, S→5, T→3, U→4",
+"P→1, Q→1, R→2, S→5, T→3, U→4",
+"P→2, Q→1, R→1, S→4, T→3, U→5"],
+"sol":"P: $\\mathrm{NaNH_2}$ removes the H ortho to Cl, $\\mathrm{Cl^-}$ leaves (benzyne), $\\mathrm{NH_2^-}$ adds → aniline (2). Q: Ullmann coupling → biphenyl (1). R: Gomberg reaction (aryl radical attacks benzene) → biphenyl (1). S: Elbs persulphate oxidation (–OH introduced para) → benzene-1,4-diol (5). T: $\\mathrm{V_2O_5}$/air breaks the ring → maleic anhydride (3). U: Houben–Hoesch acylation of the very activated ring → 2,4-dihydroxyacetophenone (4)."},
+{"p":"ii","q":"If C-1 of chlorobenzene is labelled with ¹⁴C, where is the $\\mathrm{NH_2}$ group in the aniline formed in P?","opts":["50% at C-1, 50% at C-2","100% at C-1","100% at C-2","50% at C-1, 50% at C-4"],
+"sol":"Benzyne is symmetric about its $\\mathrm{C_1{\\equiv}C_2}$ bond, so $\\mathrm{NH_2^-}$ adds equally to either end: **50% at the labelled C-1, 50% at C-2** (cine substitution)."},
+{"p":"iii","q":"What does 4-chlorotoluene give with $\\mathrm{NaNH_2}$/liq. $\\mathrm{NH_3}$?","opts":["3- and 4-methylaniline","4-methylaniline only","2- and 4-methylaniline","3-methylaniline only"],
+"sol":"The benzyne forms between C-3 and C-4; $\\mathrm{NH_2^-}$ adds to either end: **3- and 4-methylaniline**."},
+{"p":"iv","q":"What does chlorobenzene give with NaOH at 623 K and 300 atm, then $\\mathrm{H^+}$? What does the product give with Zn dust?","opts":["phenol; benzene","benzyl alcohol; toluene","phenol; cyclohexanol","aniline; benzene"],
+"sol":"Dow process → **phenol**; Zn dust removes the oxygen → **benzene**."}
+]},
+{"n":189,"ch":"Aldehydes and ketones","topic":"Other aldol-type reactions","stem":"Other aldol-type reactions.",
+"parts":[
+{"p":"i","q":"What does $\\mathrm{CH_3NO_2}$ give with HCHO in base (nitro-aldol)? With excess HCHO?","opts":[
+"2-nitroethanol; 2-(hydroxymethyl)-2-nitropropane-1,3-diol",
+"nitroethane; 2-nitropropane",
+"2-nitroethanol; 2-nitropropane-1,3-diol only",
+"methanol + nitromethane; no reaction"],
+"sol":"The C–H next to –NO₂ is acidic; the carbanion adds to HCHO: **2-nitroethanol**. With excess HCHO all three α-H are used: **2-(hydroxymethyl)-2-nitropropane-1,3-diol**."},
+{"p":"ii","q":"What does $\\mathrm{CH_3CN}$ give with HCHO in base?","opts":["3-hydroxypropanenitrile","propanenitrile","2-hydroxypropanenitrile","acrylonitrile only"],
+"sol":"The α-H of $\\mathrm{CH_3CN}$ is acidified by –CN; the carbanion adds to HCHO: **3-hydroxypropanenitrile**."},
+{"p":"iii","q":"What does diacetone alcohol give on heating with $\\mathrm{Ba(OH)_2}$?","opts":["2 propanone (retro-aldol)","mesityl oxide only","phorone","no reaction"],
+"sol":"Aldol is reversible; heating with base breaks diacetone alcohol back into **2 mol propanone** (retro-aldol)."},
+{"p":"iv","q":"What does but-2-enal give with ethanal in base?","opts":["hexa-2,4-dienal","3-hydroxybutanal","hex-2-enal","but-2-enoic acid"],
+"sol":"In but-2-enal the CH₃ (γ) hydrogens are acidic through the conjugated C=C–C=O (vinylogy), and ethanal's α-H also reacts; condensation and dehydration give the extended conjugated aldehyde **hexa-2,4-dienal**."},
+{"p":"v","q":"Integer: How many H are exchanged by D in cyclohex-2-en-1-one with NaOD/$\\mathrm{D_2O}$?","type":"integer","val":5,
+"sol":"α′ $\\mathrm{CH_2}$ (2) + γ $\\mathrm{CH_2}$ (2, through the extended dienolate) + the α vinyl CH (1, via the dienolate) = **5**."}
+]},
+{"n":190,"ch":"Hydrocarbons","topic":"Alkynes and alkanes: special reactions","stem":"Alkynes and alkanes: special reactions.",
+"parts":[
+{"p":"i","q":"Multiple correct: Which give a red precipitate with ammoniacal $\\mathrm{Cu_2Cl_2}$?","opts":["ethyne","propyne","but-2-yne","phenylethyne"],"ans":"ABD",
+"sol":"Only terminal alkynes (≡C–H) form red copper(I) acetylides: ethyne, propyne and phenylethyne.\n\nAnswer: **(A), (B), (D)**."},
+{"p":"ii","q":"What does ethyne give with (a) $\\mathrm{Ni(CN)_2}$, Δ, pressure (b) $\\mathrm{Cu_2Cl_2/NH_4Cl}$?","opts":["(a) cyclooctatetraene (b) vinylacetylene (but-1-en-3-yne)","(a) benzene (b) ethene","(a) vinylacetylene (b) cyclooctatetraene","(a) acrylonitrile (b) acetaldehyde"],
+"sol":"(a) Four ethyne molecules join: **cyclooctatetraene**. (b) Two join: **vinylacetylene** (but-1-en-3-yne)."},
+{"p":"iii","q":"Integer: How many nitroalkanes are obtained by vapour-phase nitration of propane at 723 K?","type":"integer","val":4,
+"sol":"At 723 K both C–H and C–C bonds break: 1-nitropropane, 2-nitropropane, nitroethane and nitromethane = **4**."},
+{"p":"iv","q":"Name the reagent and product of the Reed reaction on methane as given in the notes. What does $\\mathrm{(CH_3)_3COCl}$/hν do?","opts":[
+"$\\mathrm{SO_2Cl_2}$, hν → $\\mathrm{CH_3Cl}$; free-radical chlorination",
+"$\\mathrm{Cl_2}$, $\\mathrm{FeCl_3}$ → $\\mathrm{CH_3Cl}$; ionic chlorination",
+"$\\mathrm{HNO_3}$, 723 K → $\\mathrm{CH_3NO_2}$; nitration",
+"$\\mathrm{SO_3}$ → $\\mathrm{CH_3SO_3H}$; sulphonation"],
+"sol":"As in the notes: $\\mathrm{SO_2Cl_2}$ with light chlorinates methane by a radical chain → $\\mathrm{CH_3Cl}$. tert-Butyl hypochlorite with light is another source of chlorine radicals: **free-radical chlorination**."}
+]},
+{"n":191,"ch":"Haloalkanes","topic":"Allylic S_N1; mixed S_N1/S_N2 kinetics","stem":"Allylic substitution and mixed mechanisms.",
+"parts":[
+{"p":"i","q":"3-Chlorobut-1-ene is hydrolysed under $\\mathrm{S_N1}$ conditions. Name the two alcohols formed.","opts":["but-3-en-2-ol and but-2-en-1-ol","butan-2-ol and butan-1-ol","but-3-en-2-ol only","but-2-en-1-ol and but-1-en-1-ol"],
+"sol":"The allylic cation has + charge on C-3 and C-1; water attacks either end: **but-3-en-2-ol** and **but-2-en-1-ol** (allylic rearrangement)."},
+{"p":"ii","q":"Why are allylic and benzylic halides very reactive towards $\\mathrm{S_N1}$?","opts":["The carbocation formed is stabilised by resonance","They are less hindered","The C–X bond is shorter","They form carbanions easily"],
+"sol":"The allylic or benzylic carbocation is **stabilised by resonance** (the + charge is spread over the C=C or the ring), so ionisation is fast."},
+{"p":"iii","q":"For RX in aqueous ethanol with $\\mathrm{OH^-}$, rate = $k_2[\\mathrm{RX}][\\mathrm{OH^-}] + k_1[\\mathrm{RX}]$. With $k_2$ = 3 × 10⁻⁴ L mol⁻¹ s⁻¹, $k_1$ = 1 × 10⁻⁴ s⁻¹ and $[\\mathrm{OH^-}]$ = 0.1 M, find the % of reaction by $\\mathrm{S_N1}$.","opts":["76.9%","23.1%","50.0%","25.0%"],
+"sol":"$\\mathrm{S_N2}$ part = 3 × 10⁻⁴ × 0.1 = 3 × 10⁻⁵; $\\mathrm{S_N1}$ part = 1 × 10⁻⁴. % $\\mathrm{S_N1}$ = 1 × 10⁻⁴ / 1.3 × 10⁻⁴ × 100 = **76.9%**."},
+{"p":"iv","q":"At what $[\\mathrm{OH^-}]$ do the two pathways contribute equally?","opts":["0.33 M","0.1 M","3.0 M","1.0 M"],
+"sol":"$k_2[\\mathrm{OH^-}] = k_1$ → $[\\mathrm{OH^-}]$ = 1 × 10⁻⁴ / 3 × 10⁻⁴ = **0.33 M**."}
+]},
+{"n":192,"ch":"Carboxylic acids and derivatives","topic":"Dieckmann, acyloin, Bouveault–Blanc, Claisen","stem":"Ester condensations and reductions of diethyl hexanedioate (diethyl adipate).",
+"parts":[
+{"p":"i","q":"What does diethyl hexanedioate give with (i) NaOEt (ii) $\\mathrm{H_3O^+}$, and then with $\\mathrm{H_3O^+}$, Δ?","opts":[
+"ethyl 2-oxocyclopentane-1-carboxylate; then cyclopentanone",
+"ethyl 2-oxocyclohexane-1-carboxylate; then cyclohexanone",
+"hexanedioic acid; then cyclopentanone",
+"2-hydroxycyclohexanone; then cyclohexane-1,2-dione"],
+"sol":"The enolate of one ester attacks the other ester in the same molecule (**Dieckmann**), forming a five-membered ring: ethyl 2-oxocyclopentane-1-carboxylate. Hydrolysis gives a β-keto acid, which loses $\\mathrm{CO_2}$: **cyclopentanone**."},
+{"p":"ii","q":"Integer: What ring size is formed by Dieckmann condensation of diethyl heptanedioate?","type":"integer","val":6,
+"sol":"From heptanedioate the ring is one carbon larger than from hexanedioate: **6**."},
+{"p":"iii","q":"What does diethyl hexanedioate give with Na in xylene, then $\\mathrm{H_2O}$ (acyloin condensation)?","opts":["2-hydroxycyclohexan-1-one","cyclopentanone","hexane-1,6-diol","2-hydroxycyclopentan-1-one"],
+"sol":"Na transfers electrons to both ester C=O groups; the radical anions join, and after work-up the two carbons become –CO–CH(OH)– in a ring of all six chain carbons: **2-hydroxycyclohexan-1-one**."},
+{"p":"iv","q":"What does it give with Na/$\\mathrm{C_2H_5OH}$ (Bouveault–Blanc)?","opts":["hexane-1,6-diol (+ ethanol)","hexanedial","hexane","cyclohexanol"],
+"sol":"Bouveault–Blanc reduces each ester group to –CH₂OH: **hexane-1,6-diol** (+ ethanol)."},
+{"p":"v","q":"What is the product of Claisen condensation of ethyl acetate with NaOEt? What would NaOH do instead?","opts":[
+"ethyl acetoacetate; NaOH would saponify the ester",
+"acetone; NaOH would give the same",
+"ethyl acetoacetate; NaOH would give the aldol",
+"diethyl malonate; NaOH would give acetone"],
+"sol":"The ester enolate attacks a second ester molecule and ethoxide leaves: **ethyl acetoacetate**. NaOH would simply **saponify** the ester (sodium acetate + ethanol), so the alkoxide matching the ester is used."}
+]}
+]

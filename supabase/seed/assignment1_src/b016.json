@@ -1,0 +1,152 @@
+[
+{"n":121,"ch":"Amines","topic":"Balz–Schiemann; Sandmeyer vs Gattermann","stem":"p-Toluidine (A) is diazotised, and the salt is converted into a fluoroarene.\n\n- A → B: $\\mathrm{NaNO_2}$/HCl, 273–278 K\n- B → C: (i) $\\mathrm{HBF_4}$ (ii) Δ\n- C → D: (i) $\\mathrm{KMnO_4}$/KOH, Δ (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = 4-methylbenzenediazonium chloride, C = 4-fluorotoluene, D = 4-fluorobenzoic acid",
+"B = 4-methylbenzenediazonium chloride, C = 4-methylphenol, D = 4-hydroxybenzoic acid",
+"B = 4-methylbenzenediazonium chloride, C = 4-fluorotoluene, D = 4-fluorobenzaldehyde",
+"B = 4-methylbenzenediazonium chloride, C = 1-fluoro-4-(fluoromethyl)benzene, D = 4-fluorobenzoic acid"],
+"sol":"- **A → B:** $\\mathrm{NaNO_2}$/HCl at 273–278 K: B = 4-methylbenzenediazonium chloride.\n- **B → C (Balz–Schiemann):** $\\mathrm{HBF_4}$ precipitates the diazonium fluoroborate; heating releases $\\mathrm{N_2}$ and $\\mathrm{BF_3}$ and leaves F on the ring: C = 4-fluorotoluene.\n- **C → D:** $\\mathrm{KMnO_4}$ oxidises –CH₃ to –COOH; C–F is untouched: D = 4-fluorobenzoic acid."},
+{"p":"ii","q":"Match: B + (a) KI (b) CuCl/HCl (c) Cu/HCl (d) CuCN/KCN.","opts":[
+"(a) 4-iodotoluene (b) 4-chlorotoluene (c) 4-chlorotoluene (d) 4-methylbenzonitrile",
+"(a) 4-iodotoluene (b) 4-chlorotoluene (c) toluene (d) 4-methylphenyl isocyanide",
+"(a) no reaction (b) 4-chlorotoluene (c) 4-chlorotoluene (d) 4-methylbenzonitrile",
+"(a) 4-iodotoluene (b) 4-methylphenol (c) 4-chlorotoluene (d) 4-methylbenzonitrile"],
+"sol":"(a) KI alone: **4-iodotoluene**. (b) CuCl/HCl (Sandmeyer) and (c) Cu/HCl (Gattermann): both **4-chlorotoluene**. (d) CuCN/KCN: **4-methylbenzonitrile**."},
+{"p":"iii","q":"What does B give with phenol in alkaline medium?","opts":["4-[(4-methylphenyl)diazenyl]phenol (orange dye)","4-methylphenol","4-methylbiphenyl-4′-ol","4-methylphenyl phenyl ether"],
+"sol":"The diazonium ion attacks the para position of phenoxide: **4-[(4-methylphenyl)diazenyl]phenol**, an orange azo dye."}
+]},
+{"n":122,"ch":"General organic chemistry","topic":"Hyperconjugation, strain and Bredt's rule","stem":"Hyperconjugation, strain and Bredt's rule.",
+"parts":[
+{"p":"i","q":"Integer: How many hyperconjugative structures does 2-methylbut-2-ene have?","type":"integer","val":9,
+"sol":"$\\mathrm{(CH_3)_2C{=}CH{-}CH_3}$: three CH₃ groups on the double-bond carbons = 9 α-H → **9** hyperconjugative structures."},
+{"p":"ii","ch":"Hydrocarbons","q":"Arrange the heats of hydrogenation of but-1-ene, cis-but-2-ene and trans-but-2-ene.","opts":["but-1-ene > cis > trans","trans > cis > but-1-ene","cis > trans > but-1-ene","all equal"],
+"sol":"Heat of hydrogenation is larger for less stable alkenes. But-1-ene (2 α-H) is least stable; cis-but-2-ene (6 α-H but CH₃ groups crowd each other) next; trans-but-2-ene most stable. **but-1-ene > cis > trans**."},
+{"p":"iii","ch":"Hydrocarbons","q":"Arrange the rate of electrophilic substitution: toluene, ethylbenzene, isopropylbenzene, tert-butylbenzene.","opts":[
+"toluene > ethylbenzene > isopropylbenzene > tert-butylbenzene",
+"tert-butylbenzene > isopropylbenzene > ethylbenzene > toluene",
+"all equal",
+"ethylbenzene > toluene > isopropylbenzene > tert-butylbenzene"],
+"sol":"Electron release by hyperconjugation is proportional to the number of α-H: CH₃ (3) > C₂H₅ (2) > CH(CH₃)₂ (1) > C(CH₃)₃ (0). This is the Baker–Nathan order, opposite to the +I order."},
+{"p":"iv","q":"Single correct: The heat of combustion per $\\mathrm{CH_2}$ is highest for","opts":["cyclopropane","cyclobutane","cyclopentane","cyclohexane"],"ans":"A",
+"sol":"**(A) cyclopropane.** It has the largest angle strain (60° vs 109.5°), so it is least stable and releases the most heat per $\\mathrm{CH_2}$; cyclohexane (strain-free chair) the least."},
+{"p":"v","q":"Multiple correct:","opts":["Bicyclo[2.2.1]hept-1-ene cannot be isolated","1-bromobicyclo[2.2.1]heptane readily undergoes $\\mathrm{S_N1}$","1-bromobicyclo[2.2.1]heptane undergoes neither $\\mathrm{S_N1}$ nor $\\mathrm{S_N2}$","bicyclo[2.2.1]heptan-7-one shows keto–enol tautomerism"],"ans":"AC",
+"sol":"(A) True — a bridgehead C=C in a small bicyclic is forbidden (Bredt's rule). (B) False — the bridgehead cation cannot become planar. (C) True — no planar cation ($\\mathrm{S_N1}$), and backside attack is blocked by the cage ($\\mathrm{S_N2}$). (D) False — the enol would need a bridgehead C=C.\n\nAnswer: **(A), (C)**."},
+{"p":"vi","ch":"Amines","q":"Which is the stronger base: N,N-dimethylaniline or 2,6-dimethyl-N,N-dimethylaniline?","opts":["2,6-dimethyl-N,N-dimethylaniline","N,N-dimethylaniline","Both are equal","Neither is basic"],
+"sol":"**2,6-Dimethyl-N,N-dimethylaniline.** The two ortho CH₃ groups push the –N(CH₃)₂ group out of the ring plane (steric inhibition of resonance), so its lone pair is no longer delocalised into the ring and is more available for protonation."}
+]},
+{"n":123,"ch":"Amines","topic":"Gabriel synthesis; Schiff base reduction","stem":"Benzyl chloride (A) is converted into a 1° amine by Gabriel synthesis and then into a 2° amine.\n\n- A → B: (i) potassium phthalimide (ii) aq. NaOH\n- B → C: $\\mathrm{NaNO_2}$/HCl\n- C → D: PCC\n- D → E: $\\mathrm{C_6H_5NH_2}$, $\\mathrm{H^+}$\n- E → F: $\\mathrm{NaBH_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = benzylamine, C = benzyl alcohol, D = benzaldehyde, E = N-benzylideneaniline, F = N-benzylaniline",
+"B = aniline, C = phenol, D = cyclohexadienone, E = —, F = —",
+"B = benzylamine, C = benzyldiazonium chloride (stable), D = benzaldehyde, E = benzanilide, F = N-benzylaniline",
+"B = benzylamine, C = benzyl alcohol, D = benzoic acid, E = benzanilide, F = N-benzylaniline"],
+"sol":"- **A → B (Gabriel):** the phthalimide anion attacks the benzylic carbon ($\\mathrm{S_N2}$); hydrolysis releases B = benzylamine.\n- **B → C:** benzylamine behaves like an aliphatic amine: its diazonium ion is unstable, $\\mathrm{N_2}$ is lost and water captures the cation: C = benzyl alcohol.\n- **C → D:** PCC: D = benzaldehyde.\n- **D → E:** aniline condenses with C=O, losing water: E = N-benzylideneaniline (Schiff base).\n- **E → F:** $\\mathrm{NaBH_4}$ reduces C=N: F = N-benzylaniline (2°)."},
+{"p":"ii","q":"Which of B and F give the carbylamine test?","opts":["B only","F only","Both","Neither"],
+"sol":"The carbylamine test needs a 1° amine: **B only**."},
+{"p":"iii","q":"What does F give with Hinsberg's reagent?","opts":["a solid sulphonamide insoluble in NaOH","a sulphonamide soluble in NaOH","no reaction","a diazonium salt"],
+"sol":"F is a 2° amine: its sulphonamide has no N–H, so it is a **solid insoluble in NaOH**."}
+]},
+{"n":124,"ch":"Alcohols, phenols and ethers","topic":"Anisole: acylation, haloform, HI cleavage","stem":"Phenol (A) is methylated, acylated and finally cleaved with HI.\n\n- A → B: (i) NaOH (ii) $\\mathrm{CH_3I}$\n- B → C: $\\mathrm{CH_3COCl}$, anhyd. $\\mathrm{AlCl_3}$\n- C → D: (i) NaOI (ii) $\\mathrm{H_3O^+}$\n- D → E: HI, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = anisole, C = 4-methoxyacetophenone, D = 4-methoxybenzoic acid, E = 4-hydroxybenzoic acid (+ $\\mathrm{CH_3I}$)",
+"B = anisole, C = 4-methoxyacetophenone, D = 4-methoxybenzoic acid, E = 4-iodobenzoic acid (+ methanol)",
+"B = anisole, C = phenyl acetate, D = phenol, E = iodobenzene",
+"B = anisole, C = 3-methoxyacetophenone, D = 3-methoxybenzoic acid, E = 3-hydroxybenzoic acid"],
+"sol":"- **A → B (Williamson):** phenoxide + $\\mathrm{CH_3I}$: B = anisole.\n- **B → C:** –OCH₃ activates o/p; para dominates: C = 4-methoxyacetophenone.\n- **C → D (haloform):** –COCH₃ → –COOH ($\\mathrm{CHI_3}$ removed): D = 4-methoxybenzoic acid.\n- **D → E:** hot HI cleaves the aryl–alkyl ether; $\\mathrm{I^-}$ attacks the methyl (the aryl C–O cannot break): E = 4-hydroxybenzoic acid + $\\mathrm{CH_3I}$."},
+{"p":"ii","q":"Can B be made from bromobenzene and $\\mathrm{CH_3ONa}$?","opts":[
+"No — aryl C–Br has partial double-bond character and backside attack is impossible",
+"Yes — by $\\mathrm{S_N2}$ at room temperature",
+"Yes — by $\\mathrm{S_N1}$ via the phenyl cation",
+"Only with a trace of NaI"],
+"sol":"**No.** The C–Br bond of bromobenzene has partial double-bond character, and backside attack would have to go through the ring. Williamson must use phenoxide + methyl halide, not the reverse."},
+{"p":"iii","q":"Is D a stronger or weaker acid than benzoic acid?","opts":["weaker","stronger","equal","D is not an acid"],
+"sol":"**Weaker.** Para –OCH₃ donates electrons by resonance into the ring and towards the carboxylate, destabilising the anion."}
+]},
+{"n":125,"ch":"Amines","topic":"Nitrobenzene via the diazonium fluoroborate; cracking; bond fission","stem":"Aniline (A) is converted into nitrobenzene through its diazonium fluoroborate. Parts (iii)–(v) revise related NCERT points from Hydrocarbons and GOC.\n\n- A → B: $\\mathrm{NaNO_2}$/HCl, 273 K\n- B → C: $\\mathrm{HBF_4}$\n- C → D: aq. $\\mathrm{NaNO_2}$, Cu, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = benzenediazonium chloride, C = benzenediazonium fluoroborate, D = nitrobenzene",
+"B = benzenediazonium chloride, C = fluorobenzene, D = 1-fluoro-4-nitrobenzene",
+"B = benzenediazonium chloride, C = benzenediazonium fluoroborate, D = fluorobenzene",
+"B = nitrosobenzene, C = phenylhydroxylamine, D = nitrobenzene"],
+"sol":"- **A → B:** $\\mathrm{NaNO_2}$/HCl at low temperature: B = benzenediazonium chloride.\n- **B → C:** $\\mathrm{HBF_4}$ swaps $\\mathrm{Cl^-}$ for $\\mathrm{BF_4^-}$; the fluoroborate is insoluble and stable at room temperature, so it can be filtered off.\n- **C → D:** heating with aqueous $\\mathrm{NaNO_2}$ and copper replaces $\\mathrm{-N_2^+}$ by –NO₂ with loss of $\\mathrm{N_2}$: D = nitrobenzene — made without nitrating the ring directly."},
+{"p":"ii","q":"Name the gas evolved in C → D. What volume of it at STP is obtained from 0.1 mol of C?","opts":["$\\mathrm{N_2}$; 2.24 L","$\\mathrm{NO_2}$; 2.24 L","$\\mathrm{BF_3}$; 4.48 L","$\\mathrm{N_2}$; 22.4 L"],
+"sol":"Each diazonium ion releases one $\\mathrm{N_2}$: 0.1 mol → 0.1 × 22.4 = **2.24 L**."},
+{"p":"iii","ch":"Hydrocarbons","q":"Hexane is heated to 773 K. Name the process and give any two sets of products.","opts":[
+"Pyrolysis (cracking); e.g. $\\mathrm{C_6H_{12} + H_2}$, $\\mathrm{C_4H_8 + C_2H_6}$",
+"Aromatisation; benzene + 4 $\\mathrm{H_2}$ only",
+"Isomerisation; 2-methylpentane only",
+"Combustion; $\\mathrm{CO_2 + H_2O}$"],
+"sol":"**Pyrolysis (cracking):** C–C and C–H bonds break by free radicals, giving smaller alkanes, alkenes and $\\mathrm{H_2}$ — e.g. $\\mathrm{C_6H_{12} + H_2}$, $\\mathrm{C_4H_8 + C_2H_6}$, $\\mathrm{C_3H_6 + C_2H_4 + CH_4}$. (Aromatisation needs a $\\mathrm{Cr_2O_3/Al_2O_3}$ catalyst.)"},
+{"p":"iv","ch":"Hydrocarbons","q":"What is obtained when ethene is heated at high temperature and pressure with a trace of $\\mathrm{O_2}$ or a peroxide? Name the corresponding polymer of propene.","opts":["polythene; polypropene","ethane; propane","ethylene oxide; propylene oxide","polystyrene; PVC"],
+"sol":"Free-radical addition polymerisation gives **polythene**; propene gives **polypropene** (polypropylene)."},
+{"p":"v","ch":"General organic chemistry","q":"Name the type of bond fission and the reactive intermediate formed in (a) Cl–Cl → 2Cl· in sunlight (b) $\\mathrm{(CH_3)_3C{-}Br → (CH_3)_3C^+ + Br^-}$ in water.","opts":[
+"(a) homolytic; free radical (b) heterolytic; carbocation",
+"(a) heterolytic; carbocation (b) homolytic; free radical",
+"(a) homolytic; carbanion (b) heterolytic; carbene",
+"(a) heterolytic; free radical (b) homolytic; carbocation"],
+"sol":"(a) Each atom keeps one electron: **homolytic** fission → **free radicals**. (b) Br takes both electrons: **heterolytic** fission → **carbocation**."}
+]},
+{"n":126,"ch":"Carboxylic acids and derivatives","topic":"Diazonium to phenol; Zn dust; phthalic anhydride","stem":"3,4-Dimethylaniline (A) is converted into a phenol, and the arene is oxidised to an anhydride.\n\n- A → B: (i) $\\mathrm{NaNO_2}$, HCl, 273–278 K (ii) $\\mathrm{H_2O}$, warm\n- B → C: Zn dust, Δ\n- C → D: (i) $\\mathrm{KMnO_4}$, Δ (ii) $\\mathrm{H_3O^+}$\n- D → E: Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 3,4-dimethylphenol, C = o-xylene, D = phthalic acid, E = phthalic anhydride",
+"B = 3,4-dimethylphenol, C = m-xylene, D = isophthalic acid, E = isophthalic anhydride",
+"B = 3,4-dimethylphenol, C = o-xylene, D = 2-methylbenzoic acid, E = 2-methylbenzoic anhydride",
+"B = 3,4-dimethylchlorobenzene, C = o-xylene, D = phthalic acid, E = phthalic anhydride"],
+"sol":"- **A → B:** diazotisation at 273–278 K, then warm water replaces $\\mathrm{-N_2^+}$ by –OH ($\\mathrm{N_2}$ released): B = 3,4-dimethylphenol.\n- **B → C:** Zn dust removes the phenolic oxygen: C = 1,2-dimethylbenzene (o-xylene).\n- **C → D:** $\\mathrm{KMnO_4}$ oxidises both CH₃ to –COOH: D = phthalic acid.\n- **D → E:** the neighbouring –COOH groups lose water on heating: E = phthalic anhydride."},
+{"p":"ii","q":"Why is the diazotisation done at 273–278 K, and which gas is evolved when B is formed?","opts":[
+"Arenediazonium salts decompose at higher temperature; $\\mathrm{N_2}$",
+"To prevent nitration of the ring; $\\mathrm{NO_2}$",
+"To increase the rate; $\\mathrm{N_2O}$",
+"HCl is volatile above 278 K; HCl"],
+"sol":"Arenediazonium salts are stable only at 273–278 K and decompose at higher temperature. When B forms (warming with water), **$\\mathrm{N_2}$** is evolved."},
+{"p":"iii","q":"What mass of E is obtained from 16.6 g of D, and what is the loss in mass?","opts":["14.8 g; 1.8 g","16.6 g; 0 g","14.8 g; 3.6 g","13.0 g; 3.6 g"],
+"sol":"16.6 / 166 = 0.1 mol D → 0.1 mol E × 148 = **14.8 g**; loss = 0.1 mol $\\mathrm{H_2O}$ = **1.8 g**."},
+{"p":"iv","q":"Single correct: Which acid does not form an anhydride on heating?","opts":["phthalic","succinic","terephthalic","glutaric"],"ans":"C",
+"sol":"**(C) terephthalic acid.** Its two –COOH groups are para, too far apart to close a ring. Phthalic (5-ring), succinic (5-ring) and glutaric (6-ring) form cyclic anhydrides."},
+{"p":"v","q":"Integer: How many different monochloro ring products can C give?","type":"integer","val":2,
+"sol":"o-Xylene has a mirror plane: ring positions 3 and 6 are equivalent, and 4 and 5 are equivalent. So **2** monochloro ring products (3-chloro and 4-chloro)."}
+]},
+{"n":127,"ch":"Alcohols, phenols and ethers","topic":"Bromination in CS₂; Grignard carboxylation","stem":"Phenol (A) is brominated in $\\mathrm{CS_2}$, methylated, and the aryl bromide is carboxylated.\n\n- A → B: $\\mathrm{Br_2}$, $\\mathrm{CS_2}$, 273 K\n- B → C: (i) NaOH (ii) $\\mathrm{CH_3I}$\n- C → D: (i) Mg, dry ether (ii) $\\mathrm{CO_2}$ (iii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = 4-bromophenol, C = 4-bromoanisole, D = 4-methoxybenzoic acid",
+"B = 2,4,6-tribromophenol, C = 2,4,6-tribromoanisole, D = 3,5-dibromo-4-methoxybenzoic acid",
+"B = 4-bromophenol, C = 4-bromoanisole, D = 4-bromobenzoic acid",
+"B = 3-bromophenol, C = 3-bromoanisole, D = 3-methoxybenzoic acid"],
+"sol":"- **A → B:** –OH strongly activates the ring, so $\\mathrm{Br_2}$ reacts without a Lewis acid; in non-polar $\\mathrm{CS_2}$ at low temperature one Br enters, mainly para: B = 4-bromophenol.\n- **B → C (Williamson):** C = 4-bromoanisole.\n- **C → D:** Mg converts C–Br into C–MgBr; $\\mathrm{CO_2}$ then acid adds –COOH: D = 4-methoxybenzoic acid. (The phenolic O–H had to be methylated first, or it would destroy the Grignard.)"},
+{"p":"ii","q":"Multiple correct: For A → B:","opts":["the para product is major","bromine water would instead give 2,4,6-tribromophenol","$\\mathrm{FeBr_3}$ is required","–OH strongly activates the ring"],"ans":"ABD",
+"sol":"(A) True — para is major in $\\mathrm{CS_2}$. (B) True. (C) False — no Lewis acid is needed. (D) True.\n\nAnswer: **(A), (B), (D)**."},
+{"p":"iii","q":"Arrange in increasing acidity: phenol, D, benzoic acid, 4-nitrobenzoic acid.","opts":[
+"phenol < D < benzoic acid < 4-nitrobenzoic acid",
+"D < phenol < benzoic acid < 4-nitrobenzoic acid",
+"phenol < benzoic acid < D < 4-nitrobenzoic acid",
+"4-nitrobenzoic acid < benzoic acid < D < phenol"],
+"sol":"Carboxylic acids are far stronger than phenol. Among the acids, para –OCH₃ (D) donates electrons (weaker than benzoic acid) and para –NO₂ withdraws (stronger)."},
+{"p":"iv","q":"What mass of D (M = 152) is formed from 9.4 g of A at 50% overall yield?","opts":["7.6 g","15.2 g","9.4 g","3.8 g"],
+"sol":"9.4 / 94 = 0.10 mol phenol; at 50% overall yield, 0.05 mol D × 152 = **7.6 g**."}
+]},
+{"n":128,"ch":"Aldehydes and ketones","topic":"Claisen–Schmidt to cinnamaldehyde","stem":"Benzaldehyde (A) undergoes a Claisen–Schmidt condensation with ethanal, and the product is oxidised and hydrogenated.\n\n- A → B: $\\mathrm{CH_3CHO}$, dil. NaOH, Δ\n- B → C: (i) Tollens' reagent (ii) $\\mathrm{H_3O^+}$\n- C → D: $\\mathrm{H_2}$, Pd/C",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = cinnamaldehyde, C = cinnamic acid, D = 3-phenylpropanoic acid",
+"B = cinnamaldehyde, C = cinnamyl alcohol, D = 3-phenylpropan-1-ol",
+"B = 3-hydroxy-3-phenylpropanal, C = 3-hydroxy-3-phenylpropanoic acid, D = 3-phenylpropanoic acid",
+"B = cinnamaldehyde, C = benzoic acid, D = cyclohexanecarboxylic acid"],
+"sol":"- **A → B:** dil. NaOH forms ethanal's enolate, which adds to benzaldehyde (no α-H, cannot form an enolate itself); heating removes water: B = cinnamaldehyde.\n- **B → C:** Tollens' oxidises only –CHO; C=C is untouched: C = cinnamic acid.\n- **C → D:** $\\mathrm{H_2}$/Pd–C saturates C=C: D = 3-phenylpropanoic acid."},
+{"p":"ii","q":"Why does A not undergo self-aldol condensation? What does A give with conc. NaOH?","opts":[
+"It has no α-H; Cannizzaro: benzyl alcohol + sodium benzoate",
+"Its C=O is too hindered; aldol at high temperature",
+"It is an aromatic aldehyde; no reaction with NaOH",
+"It has no α-H; benzoin condensation"],
+"sol":"Benzaldehyde has **no α-H**, so it cannot form an enolate. In conc. NaOH it undergoes the **Cannizzaro** reaction: benzyl alcohol + sodium benzoate. (Benzoin condensation needs cyanide.)"},
+{"p":"iii","q":"Integer: How many geometrical isomers does B have?","type":"integer","val":2,
+"sol":"$\\mathrm{C_6H_5CH{=}CH{-}CHO}$: each C=C carbon has H and a different group, so E and Z: **2**."},
+{"p":"iv","q":"What mass of D (M = 150) is formed from 10.6 g of A at 50% overall yield?","opts":["7.5 g","15.0 g","10.6 g","5.3 g"],
+"sol":"10.6 / 106 = 0.10 mol; × 0.50 = 0.05 mol × 150 = **7.5 g**."}
+]}
+]

@@ -1,0 +1,136 @@
+[
+{"n":193,"ch":"Amines","topic":"Aromatic substitution; benzilic acid rearrangement","stem":"Aromatic substitution and rearrangements.",
+"parts":[
+{"p":"i","ch":"Alcohols, phenols and ethers","q":"What does phenol give with (a) dilute $\\mathrm{HNO_3}$ at 298 K (b) conc. $\\mathrm{HNO_3}$?","opts":[
+"(a) 2- and 4-nitrophenol (b) 2,4,6-trinitrophenol (picric acid)",
+"(a) 3-nitrophenol (b) 3,5-dinitrophenol",
+"(a) 4-nitrophenol only (b) 2,4-dinitrophenol",
+"(a) benzoquinone (b) picric acid"],
+"sol":"(a) Dilute $\\mathrm{HNO_3}$ at 298 K nitrates the activated ring once: **2- and 4-nitrophenol**. (b) Conc. $\\mathrm{HNO_3}$ substitutes all o/p positions: **2,4,6-trinitrophenol (picric acid)**."},
+{"p":"ii","q":"Why does direct nitration of aniline give a large amount of m-nitroaniline? How is p-nitroaniline obtained selectively?","opts":[
+"The anilinium ion ($\\mathrm{-NH_3^+}$, meta-directing) forms in acid; acetylate, nitrate, then hydrolyse",
+"–NH₂ is meta-directing; use dilute acid instead",
+"Steric hindrance at o/p; nitrate at low temperature",
+"Nitration goes by a radical path; add peroxide"],
+"sol":"In strongly acidic medium aniline is protonated to the **anilinium ion** $\\mathrm{-NH_3^+}$, which is meta-directing, so direct nitration gives much m-nitroaniline (plus tarry oxidation products). For p-nitroaniline: **acetylate** (–NHCOCH₃ is a milder o/p director and protects N), **nitrate** (mainly para), then **hydrolyse**."},
+{"p":"iii","q":"What is the major product when acetanilide is brominated and then hydrolysed?","opts":["4-bromoaniline","2,4,6-tribromoaniline","3-bromoaniline","2-bromoaniline"],
+"sol":"–NHCOCH₃ moderates the ring, so only mono-bromination occurs, mainly para (bulky group blocks ortho); hydrolysis frees the amine: **4-bromoaniline**."},
+{"p":"iv","ch":"Aldehydes and ketones","q":"What does benzil give with (i) KOH (ii) $\\mathrm{H_3O^+}$? What does cyclohexane-1,2-dione give?","opts":[
+"benzilic acid (2-hydroxy-2,2-diphenylethanoic acid); 1-hydroxycyclopentane-1-carboxylic acid",
+"benzoic acid (2 mol); hexanedioic acid",
+"benzoin; 2-hydroxycyclohexanone",
+"benzilic acid; 2-hydroxycyclohexane-1-carboxylic acid"],
+"sol":"$\\mathrm{OH^-}$ adds to one C=O and a phenyl moves to the neighbouring carbonyl carbon (**benzilic acid rearrangement**): **benzilic acid**. In the cyclic dione the migrating group is a ring bond, so the ring contracts: **1-hydroxycyclopentane-1-carboxylic acid**."}
+]},
+{"n":194,"ch":"General organic chemistry","topic":"Free radicals: fate and stability","stem":"Free radicals: fate and stability.",
+"parts":[
+{"p":"i","q":"Two tert-butyl radicals meet. Name the two possible outcomes and the products of each.","opts":[
+"Combination: 2,2,3,3-tetramethylbutane; disproportionation: 2-methylpropane + 2-methylpropene",
+"Combination: 2,2,4,4-tetramethylpentane; disproportionation: butane + but-1-ene",
+"Combination: octane; disproportionation: 2 × 2-methylpropene",
+"Combination: 2,5-dimethylhexane; disproportionation: 2-methylpropane + 2-methylpropene"],
+"sol":"**Combination:** $\\mathrm{(CH_3)_3C{-}C(CH_3)_3}$ = 2,2,3,3-tetramethylbutane. **Disproportionation:** one radical takes a β-H from the other: 2-methylpropane + 2-methylpropene."},
+{"p":"ii","q":"For bulky radicals, which outcome is favoured?","opts":["Disproportionation","Combination","Both equally","Neither — they are stable"],
+"sol":"**Disproportionation** — joining two bulky radicals is sterically hindered."},
+{"p":"iii","q":"Arrange in decreasing stability: methyl, ethyl, isopropyl and tert-butyl radicals.","opts":["tert-butyl > isopropyl > ethyl > methyl","methyl > ethyl > isopropyl > tert-butyl","isopropyl > tert-butyl > ethyl > methyl","ethyl > methyl > isopropyl > tert-butyl"],
+"sol":"More α-C–H bonds → more hyperconjugation: **tert-butyl (9) > isopropyl (6) > ethyl (3) > methyl (0)**."},
+{"p":"iv","ch":"Hydrocarbons","q":"Single correct: Which reagent gives bromination at the allylic position of cyclohexene?","opts":["$\\mathrm{Br_2/CCl_4}$","NBS, hν","HBr","HBr, peroxide"],"ans":"B",
+"sol":"**(B).** NBS keeps $\\mathrm{Br_2}$ at a very low concentration, so the radical substitution at the allylic C–H wins over addition to C=C."}
+]},
+{"n":195,"ch":"Amines","topic":"Hinsberg test; mustard oil; Hofmann variants","stem":"Amines: further tests and Hofmann variants.",
+"parts":[
+{"p":"i","q":"Describe Hinsberg's test to distinguish 1°, 2° and 3° amines.","opts":[
+"1°: sulphonamide soluble in alkali; 2°: sulphonamide insoluble in alkali; 3°: no reaction",
+"1°: no reaction; 2°: soluble in alkali; 3°: insoluble in alkali",
+"1°: insoluble in alkali; 2°: soluble in alkali; 3°: no reaction",
+"all three give alkali-soluble sulphonamides"],
+"sol":"With benzenesulphonyl chloride: 1° gives $\\mathrm{C_6H_5SO_2NHR}$, whose N–H is acidic, so it **dissolves in alkali**; 2° gives $\\mathrm{C_6H_5SO_2NR_2}$ (no N–H), **insoluble in alkali**; 3° has no N–H and **does not react**."},
+{"p":"ii","q":"What is formed in the Hofmann mustard oil reaction ($\\mathrm{RNH_2 + CS_2}$, then $\\mathrm{HgCl_2}$)?","opts":["alkyl isothiocyanate (R–N=C=S)","alkyl thiocyanate (R–S–C≡N)","alkyl isocyanide (R–NC)","thiourea"],
+"sol":"$\\mathrm{RNH_2 + CS_2}$ gives a dithiocarbamate; $\\mathrm{HgCl_2}$ removes $\\mathrm{H_2S}$: **alkyl isothiocyanate R–N=C=S** (mustard-oil smell). A test for 1° amines."},
+{"p":"iii","q":"What does phthalimide give with $\\mathrm{Br_2}$ and excess KOH, then acid?","opts":["anthranilic acid (2-aminobenzoic acid)","phthalic acid","aniline","benzamide"],
+"sol":"KOH opens the imide to the amide–carboxylate; Hofmann degradation then converts –CONH₂ into –NH₂: **anthranilic acid** (2-aminobenzoic acid)."},
+{"p":"iv","q":"A mixture of $\\mathrm{C_6H_5CO{}^{15}NH_2}$ and $\\mathrm{C_6D_5CONH_2}$ gives only $\\mathrm{C_6H_5{}^{15}NH_2}$ and $\\mathrm{C_6D_5NH_2}$. What does this show?","opts":["No crossover: the migration is intramolecular","The aryl group is released as a free radical","The reaction goes through free carbocations","The nitrogen exchanges between molecules"],
+"sol":"No crossed products ($\\mathrm{C_6D_5{}^{15}NH_2}$ or $\\mathrm{C_6H_5NH_2}$) form, so the aryl group never leaves its own molecule: the migration in the Hofmann rearrangement is **intramolecular**."}
+]},
+{"n":196,"ch":"Haloalkanes","topic":"Special eliminations: Chugaev, Cope, E1cB, Fritsch","stem":"Special eliminations.",
+"parts":[
+{"p":"i","ch":"Alcohols, phenols and ethers","q":"Name the by-products of Chugaev elimination of a xanthate ester ($\\mathrm{ROC(=S)SCH_3}$).","opts":["COS and $\\mathrm{CH_3SH}$","$\\mathrm{CS_2}$ and $\\mathrm{CH_3OH}$","$\\mathrm{CO_2}$ and $\\mathrm{CH_3SH}$","$\\mathrm{H_2S}$ and $\\mathrm{CH_3SCH_3}$"],
+"sol":"The C=S sulphur takes the β-H through a six-membered ring (syn); the xanthate breaks into the alkene, **COS** and **$\\mathrm{CH_3SH}$**."},
+{"p":"ii","ch":"Amines","q":"What does N,N-dimethylbutan-2-amine give with (i) $\\mathrm{H_2O_2}$ (ii) Δ? Name the by-product.","opts":["but-1-ene (major); $\\mathrm{(CH_3)_2NOH}$","but-2-ene (major); $\\mathrm{(CH_3)_2NH}$","but-1-ene (major); $\\mathrm{(CH_3)_3N}$","butan-2-ol; $\\mathrm{(CH_3)_2NOH}$"],
+"sol":"$\\mathrm{H_2O_2}$ gives the amine oxide; on heating $\\mathrm{O^-}$ takes a β-H through a five-membered ring (syn, **Cope elimination**): **but-1-ene** (major, Hofmann); by-product **$\\mathrm{(CH_3)_2NOH}$**."},
+{"p":"iii","q":"Integer: Sum of the ring sizes of the cyclic TS in ester pyrolysis, Chugaev and Cope elimination.","type":"integer","val":17,
+"sol":"Ester pyrolysis 6 + Chugaev 6 + Cope 5 = **17**."},
+{"p":"iv","q":"Multiple correct: Which proceed by E1cB?","opts":["dehydration of a β-hydroxy ketone in NaOH","$\\mathrm{(CH_3)_3CBr}$ in water","$\\mathrm{CHCl_2{-}CF_3}$ + base → $\\mathrm{CCl_2{=}CF_2}$","$\\mathrm{(CH_3)_3CBr + (CH_3)_3COK}$"],"ans":"AC",
+"sol":"E1cB needs an acidic β-H and a poor leaving group, so the carbanion forms first. (A): the α-H next to C=O is removed, then $\\mathrm{OH^-}$ leaves from the enolate. (C): the H on the $\\mathrm{CCl_2}$ carbon is acidified by Cl and $\\mathrm{CF_3}$, and $\\mathrm{F^-}$ is a poor leaving group. (B) is E1/$\\mathrm{S_N1}$; (D) is E2.\n\nAnswer: **(A), (C)**."},
+{"p":"v","ch":"Hydrocarbons","q":"What does $\\mathrm{Ph_2C{=}CHCl}$ give with a strong base (Fritsch rearrangement)?","opts":["diphenylethyne (PhC≡CPh)","1,1-diphenylethyne","stilbene","benzophenone"],
+"sol":"Base removes the vinylic H and $\\mathrm{Cl^-}$ leaves (carbenoid); a phenyl moves across to the neighbouring carbon, forming the triple bond: **diphenylethyne** PhC≡CPh (Fritsch–Buttenberg–Wiechell)."},
+{"p":"vi","q":"Multiple correct: Which give the Hofmann alkene as major?","opts":["2-fluorobutane + $\\mathrm{CH_3O^-}$","2-bromobutane + $\\mathrm{(CH_3)_3CO^-}$","sec-butyltrimethylammonium hydroxide, Δ","2-iodobutane + $\\mathrm{C_2H_5O^-}$"],"ans":"ABC",
+"sol":"Hofmann (less substituted) alkene is favoured by a poor leaving group (F, carbanion-like TS) (A), a bulky base (B), or a bulky onium leaving group (C). (D), a good leaving group with a small base, gives the Saytzeff alkene.\n\nAnswer: **(A), (B), (C)**."}
+]},
+{"n":197,"ch":"Hydrocarbons","topic":"Corey–House (Gilman) synthesis","stem":"Corey–House (Gilman) synthesis.",
+"parts":[
+{"p":"i","q":"How is $\\mathrm{(CH_3)_2CuLi}$ prepared from $\\mathrm{CH_3Br}$?","opts":[
+"$\\mathrm{CH_3Br + 2Li → CH_3Li + LiBr}$; $\\mathrm{2CH_3Li + CuI → (CH_3)_2CuLi + LiI}$",
+"$\\mathrm{CH_3Br + Mg → CH_3MgBr}$; $\\mathrm{CH_3MgBr + CuLi → (CH_3)_2CuLi}$",
+"$\\mathrm{2CH_3Br + Cu + Li → (CH_3)_2CuLi + Br_2}$",
+"$\\mathrm{CH_3Br + LiCu → (CH_3)_2CuLi}$ directly"],
+"sol":"$\\mathrm{CH_3Br + 2Li → CH_3Li + LiBr}$; then $\\mathrm{2CH_3Li + CuI → (CH_3)_2CuLi + LiI}$."},
+{"p":"ii","q":"Give the products of (a) $\\mathrm{(CH_3)_2CuLi + C_2H_5Cl}$ (b) $\\mathrm{(C_2H_5)_2CuLi + CH_3Cl}$.","opts":["propane in both","(a) propane (b) butane","(a) butane (b) propane","ethane in both"],
+"sol":"Both join a $\\mathrm{CH_3}$ and a $\\mathrm{C_2H_5}$: $\\mathrm{CH_3{-}C_2H_5}$ = **propane in both**."},
+{"p":"iii","q":"2-Methylpropane is to be made by $\\mathrm{R_2CuLi + R'X}$. Choose R and R′.","opts":["R = isopropyl, R′ = $\\mathrm{CH_3}$","R = $\\mathrm{CH_3}$, R′ = isopropyl","R = $\\mathrm{CH_3}$, R′ = tert-butyl","R = ethyl, R′ = ethyl"],
+"sol":"R′X must be 1° (substitution), so put the branched group on copper: **R = isopropyl, R′ = CH₃** — $\\mathrm{((CH_3)_2CH)_2CuLi + CH_3X}$."},
+{"p":"iv","q":"What does $\\mathrm{(CH_3)_2CuLi}$ give with (a) cyclohex-2-en-1-one (b) propylene oxide?","opts":[
+"(a) 3-methylcyclohexan-1-one (b) butan-2-ol",
+"(a) 1-methylcyclohex-2-en-1-ol (b) butan-2-ol",
+"(a) 3-methylcyclohexan-1-one (b) 2-methylpropan-1-ol",
+"(a) 2-methylcyclohexan-1-one (b) butan-1-ol"],
+"sol":"(a) Soft cuprate → 1,4-addition: **3-methylcyclohexan-1-one**. (b) $\\mathrm{CH_3^-}$ opens the epoxide at the less hindered $\\mathrm{CH_2}$: $\\mathrm{CH_3CH(OH)CH_2CH_3}$ = **butan-2-ol**."}
+]},
+{"n":198,"ch":"General organic chemistry","topic":"Kinetic versus thermodynamic control; regioselectivity","stem":"Kinetic versus thermodynamic control.",
+"parts":[
+{"p":"i","ch":"Hydrocarbons","q":"What does propene give with HBr (a) without peroxide (b) with benzoyl peroxide?","opts":["(a) 2-bromopropane (b) 1-bromopropane","(a) 1-bromopropane (b) 2-bromopropane","2-bromopropane in both","1-bromopropane in both"],
+"sol":"(a) Markovnikov addition through the 2° cation: **2-bromopropane**. (b) Radical addition (anti-Markovnikov): **1-bromopropane**."},
+{"p":"ii","ch":"Hydrocarbons","q":"What does naphthalene give with conc. $\\mathrm{H_2SO_4}$ at 353 K and at 433 K?","opts":[
+"353 K: naphthalene-1-sulphonic acid; 433 K: naphthalene-2-sulphonic acid",
+"353 K: naphthalene-2-sulphonic acid; 433 K: naphthalene-1-sulphonic acid",
+"1-sulphonic acid at both temperatures",
+"353 K: 1-sulphonic acid; 433 K: 1,5-disulphonic acid"],
+"sol":"353 K: attack at C-1 is faster (kinetic): **naphthalene-1-sulphonic acid**. 433 K: sulphonation is reversible and the 2-isomer, free from the clash with the peri H, wins (thermodynamic): **naphthalene-2-sulphonic acid**."},
+{"p":"iii","ch":"Aldehydes and ketones","q":"Which α-carbon of butan-2-one is attacked in (a) base-catalysed (b) acid-catalysed halogenation?","opts":["(a) $\\mathrm{CH_3}$ side (b) $\\mathrm{CH_2}$ side","(a) $\\mathrm{CH_2}$ side (b) $\\mathrm{CH_3}$ side","$\\mathrm{CH_3}$ side in both","$\\mathrm{CH_2}$ side in both"],
+"sol":"(a) Base removes the more acidic, less hindered H: **$\\mathrm{CH_3}$ side** (and each halogen makes the next H easier — haloform). (b) Acid goes through the more substituted (more stable) enol: **$\\mathrm{CH_2}$ side**."},
+{"p":"iv","ch":"Alcohols, phenols and ethers","q":"What do oxirane, oxetane and oxolane (THF) give with $\\mathrm{C_2H_5MgBr}$ followed by $\\mathrm{H_3O^+}$?","opts":["butan-1-ol; pentan-1-ol; no reaction","butan-1-ol; pentan-1-ol; hexan-1-ol","butan-2-ol; pentan-2-ol; no reaction","no reaction; pentan-1-ol; hexan-1-ol"],
+"sol":"Ring strain decides: oxirane opens readily → **butan-1-ol** (+2 C); oxetane opens (more slowly) → **pentan-1-ol** (+3 C); THF is unstrained and is used as the **solvent — no reaction**."}
+]},
+{"n":199,"ch":"Hydrocarbons","topic":"Electrophilic additions: special reagents","stem":"Electrophilic additions: special reagents.",
+"parts":[
+{"p":"i","q":"What do propene and ICl give? Propene and NOCl?","opts":[
+"2-chloro-1-iodopropane; 2-chloro-1-nitrosopropane",
+"1-chloro-2-iodopropane; 1-chloro-2-nitrosopropane",
+"2-chloro-1-iodopropane; 1-chloro-2-nitrosopropane",
+"2-iodopropane; 2-chloropropane"],
+"sol":"In ICl, I is the positive end ($\\mathrm{I^+}$); it adds to the $\\mathrm{CH_2}$ end and $\\mathrm{Cl^-}$ goes to the more substituted carbon: **2-chloro-1-iodopropane**. Likewise $\\mathrm{NO^+}$ from NOCl: **2-chloro-1-nitrosopropane**."},
+{"p":"ii","q":"What does propene give on hydroboration–oxidation? Is the addition Markovnikov or anti-Markovnikov?","opts":["propan-1-ol; anti-Markovnikov","propan-2-ol; Markovnikov","propan-1-ol; Markovnikov","propan-2-ol; anti-Markovnikov"],
+"sol":"Boron adds to the terminal carbon, then $\\mathrm{H_2O_2/OH^-}$ replaces B by OH: **propan-1-ol**; **anti-Markovnikov** (syn addition)."},
+{"p":"iii","ch":"Alcohols, phenols and ethers","q":"How is the –OH of an alcohol protected with dihydropyran, and how is it removed?","opts":[
+"ROH + dihydropyran, $\\mathrm{H^+}$ → THP ether (acetal); removed by aqueous acid",
+"ROH + dihydropyran, base → THP ester; removed by NaOH",
+"ROH + dihydropyran, $\\mathrm{H^+}$ → THP ether; removed by $\\mathrm{LiAlH_4}$",
+"ROH + dihydropyran, hν → radical adduct; removed by heat"],
+"sol":"ROH adds to dihydropyran with $\\mathrm{H^+}$ to form a **THP ether (an acetal)** — stable to base, RMgX and $\\mathrm{LiAlH_4}$; **dilute aqueous acid** hydrolyses the acetal and frees ROH."},
+{"p":"iv","q":"Single correct: Decolourisation of bromine water is a test for","opts":["C=C unsaturation","an –OH group","–CHO only","–NH₂"],"ans":"A",
+"sol":"**(A).** $\\mathrm{Br_2}$ adds across C=C, so the orange colour disappears — the classic test for unsaturation."}
+]},
+{"n":200,"ch":"Aldehydes and ketones","topic":"Selective reductions and oxidations","stem":"Match the column (selective reductions and oxidations) for $\\mathrm{PhCH{=}CHCOCH_3}$.\n\n| List-I (reagent) | List-II (product) |\n|---|---|\n| (P) $\\mathrm{Al(OCH(CH_3)_2)_3/(CH_3)_2CHOH}$ | (1) $\\mathrm{PhCH_2CH_2COCH_3}$ |\n| (Q) $\\mathrm{N_2H_4/H_2O_2}$ | (2) $\\mathrm{PhCH{=}CHCH(OH)CH_3}$ |\n| (R) (i) $\\mathrm{HSCH_2CH_2SH, H^+}$ (ii) $\\mathrm{H_2}$ (excess), Raney Ni | (3) $\\mathrm{PhCH_2CH_2CH_2CH_3}$ |\n| (S) red P/HI, Δ | (4) $\\mathrm{PhCH{=}CHCH_2CH_3}$ |",
+"parts":[
+{"p":"i","q":"Match P–S with List-II.","opts":["P→2, Q→1, R→3, S→3","P→2, Q→1, R→4, S→3","P→1, Q→2, R→3, S→3","P→2, Q→4, R→4, S→3"],
+"sol":"P (MPV) reduces only C=O → $\\mathrm{PhCH{=}CHCH(OH)CH_3}$ (2). Q (diimide) reduces only the non-polar C=C → $\\mathrm{PhCH_2CH_2COCH_3}$ (1). R (thioketal, then excess $\\mathrm{H_2}$/Raney Ni) removes C=O as $\\mathrm{CH_2}$ **and** hydrogenates C=C → $\\mathrm{PhCH_2CH_2CH_2CH_3}$ (3). S (red P/HI) reduces everything to the alkane (3). **Trap:** (4) is not formed by any reagent here."},
+{"p":"ii","q":"What is the reverse of the MPV reduction called, and what reagents are used?","opts":["Oppenauer oxidation; $\\mathrm{Al(OC(CH_3)_3)_3}$, acetone","Swern oxidation; DMSO, $\\mathrm{(COCl)_2}$","Jones oxidation; $\\mathrm{CrO_3/H_2SO_4}$","Cannizzaro reaction; conc. NaOH"],
+"sol":"**Oppenauer oxidation:** $\\mathrm{Al(OC(CH_3)_3)_3}$ with **acetone** as the hydride acceptor."},
+{"p":"iii","q":"Is diimide reduction syn or anti?","opts":["Syn","Anti","Random","Depends on solvent"],
+"sol":"HN=NH delivers both H atoms to the same face through a cyclic TS: **syn**."},
+{"p":"iv","q":"Popoff's rule: What does butan-2-one give on drastic oxidation? What does cyclohexanone give?","opts":["2 mol ethanoic acid; hexanedioic acid","propanoic acid + methanoic acid; pentanedioic acid","ethanoic acid + propanoic acid; cyclohexanol","butanoic acid; hexanoic acid"],
+"sol":"The C=O stays with the smaller alkyl group and the bond on the more substituted side breaks: $\\mathrm{CH_3CO|CH_2CH_3}$ → $\\mathrm{CH_3COOH}$ + $\\mathrm{CH_3COOH}$ = **2 mol ethanoic acid**. Cyclohexanone: the ring opens → **hexanedioic (adipic) acid**."},
+{"p":"v","q":"What is Wilkinson's catalyst, and which kind of C=C does it reduce fastest?","opts":["$\\mathrm{(Ph_3P)_3RhCl}$; the least hindered","$\\mathrm{(Ph_3P)_3RhCl}$; the most substituted","Pd/$\\mathrm{BaSO_4}$; terminal alkynes","$\\mathrm{(Ph_3P)_4Pd}$; conjugated dienes"],
+"sol":"**$\\mathrm{(Ph_3P)_3RhCl}$**, a homogeneous hydrogenation catalyst; it reduces the **least hindered** C=C fastest (terminal/cis faster than tri- or tetrasubstituted)."}
+]}
+]

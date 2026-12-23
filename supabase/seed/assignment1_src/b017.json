@@ -1,0 +1,134 @@
+[
+{"n":129,"ch":"Aldehydes and ketones","topic":"Aldol and Cannizzaro (NCERT)","stem":"Aldol and Cannizzaro reactions (NCERT).",
+"parts":[
+{"p":"i","q":"What do HCHO and conc. KOH give?","opts":["methanol + potassium methanoate","ethanal + water","glycolaldehyde (aldol)","methanol only"],
+"sol":"HCHO has no α-H; one molecule is reduced and one oxidised (Cannizzaro): **methanol + potassium methanoate**."},
+{"p":"ii","q":"What do HCHO and $\\mathrm{C_6H_5CHO}$ give with conc. NaOH?","opts":["benzyl alcohol + sodium methanoate","methanol + sodium benzoate","cinnamaldehyde","benzyl alcohol + sodium benzoate"],
+"sol":"Crossed Cannizzaro: HCHO is oxidised (to formate) and $\\mathrm{C_6H_5CHO}$ is reduced: **benzyl alcohol + sodium methanoate**."},
+{"p":"iii","q":"Integer: How many aldol products (structural) can form from a mixture of ethanal and propanal with dilute NaOH?","type":"integer","val":4,
+"sol":"Each aldehyde can be enolate donor or acceptor: ethanal + ethanal, propanal + propanal, and two crossed combinations = **4**."},
+{"p":"iv","q":"Integer: How many of the following undergo the Cannizzaro reaction: HCHO, $\\mathrm{C_6H_5CHO}$, $\\mathrm{(CH_3)_3C{-}CHO}$, $\\mathrm{CH_3CHO}$, $\\mathrm{CH_3CH_2CHO}$?","type":"integer","val":3,
+"sol":"Cannizzaro needs an aldehyde with no α-H: HCHO, $\\mathrm{C_6H_5CHO}$ and $\\mathrm{(CH_3)_3C{-}CHO}$ = **3**."},
+{"p":"v","q":"Which reaction does an aldehyde with α-H give with dilute NaOH, and which does an aldehyde without α-H give with conc. NaOH?","opts":["aldol; Cannizzaro","Cannizzaro; aldol","aldol; aldol","Cannizzaro; Cannizzaro"],
+"sol":"With α-H and dilute base: **aldol** condensation (the enolate adds to another C=O). Without α-H, in conc. base: **Cannizzaro** (hydride transfer)."}
+]},
+{"n":130,"ch":"Carboxylic acids and derivatives","topic":"Mandelic acid from benzaldehyde cyanohydrin","stem":"Benzaldehyde (A) is converted into its cyanohydrin, which is hydrolysed and esterified.\n\n- A → B: HCN, NaCN (trace)\n- B → C: $\\mathrm{H_3O^+}$, Δ\n- C → D: $\\mathrm{CH_3OH}$, conc. $\\mathrm{H_2SO_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = 2-hydroxy-2-phenylethanenitrile, C = mandelic acid, D = methyl 2-hydroxy-2-phenylethanoate",
+"B = benzonitrile, C = benzoic acid, D = methyl benzoate",
+"B = 2-hydroxy-2-phenylethanenitrile, C = 2-hydroxy-2-phenylethanamide, D = 2-methoxy-2-phenylethanamide",
+"B = phenylacetonitrile, C = phenylacetic acid, D = methyl phenylacetate"],
+"sol":"- **A → B:** $\\mathrm{CN^-}$ (from HCN with a trace of base) attacks the planar C=O; the alkoxide takes $\\mathrm{H^+}$ from HCN: B = benzaldehyde cyanohydrin.\n- **B → C:** acid hydrolysis of –C≡N: C = 2-hydroxy-2-phenylethanoic acid (mandelic acid).\n- **C → D:** Fischer esterification: D = methyl 2-hydroxy-2-phenylethanoate."},
+{"p":"ii","q":"Is B optically active as obtained? How many stereoisomers does it have?","opts":["No (racemic); 2","Yes; 2","No (achiral); 1","Yes; 4"],
+"sol":"The new stereocentre forms when $\\mathrm{CN^-}$ attacks either face of the flat C=O equally: **not optically active (racemic)**. One stereocentre → **2** stereoisomers."},
+{"p":"iii","q":"Does A give (a) Tollens' test (b) Fehling's test?","opts":["(a) yes (b) no","(a) yes (b) yes","(a) no (b) yes","(a) no (b) no"],
+"sol":"(a) **Yes** — aldehydes reduce Tollens' reagent. (b) **No** — aromatic aldehydes do not reduce Fehling's solution."},
+{"p":"iv","q":"Integer: How many moles of NaOH react with 1 mol of C?","type":"integer","val":1,
+"sol":"Only the –COOH reacts with NaOH; the alcoholic –OH (benzylic, not phenolic) is far too weak an acid. **1** mol."},
+{"p":"v","q":"What mass of C (M = 152) is formed from 21.2 g of A?","opts":["30.4 g","15.2 g","21.2 g","60.8 g"],
+"sol":"21.2 / 106 = 0.20 mol benzaldehyde → 0.20 mol mandelic acid × 152 = **30.4 g**."}
+]},
+{"n":131,"ch":"Aldehydes and ketones","topic":"Aldol mechanism; selective reduction","stem":"Ethanol (A) is oxidised to ethanal, which undergoes aldol condensation, and the product is reduced.\n\n- A → B: PCC\n- B → C: dil. NaOH, 278 K\n- C → D: Δ, –$\\mathrm{H_2O}$\n- D → E: $\\mathrm{NaBH_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = ethanal, C = 3-hydroxybutanal, D = but-2-enal, E = but-2-en-1-ol",
+"B = ethanal, C = 3-hydroxybutanal, D = but-2-enal, E = butan-1-ol",
+"B = ethanoic acid, C = ethyl ethanoate, D = ethene, E = ethane",
+"B = ethanal, C = 2-hydroxybutanal, D = but-1-enal, E = but-1-en-1-ol"],
+"sol":"- **A → B:** PCC stops at the aldehyde: B = ethanal.\n- **B → C:** dil. NaOH removes an α-H; the enolate adds to a second ethanal: C = 3-hydroxybutanal.\n- **C → D:** heating removes water: D = but-2-enal.\n- **D → E:** $\\mathrm{NaBH_4}$ reduces only C=O: E = but-2-en-1-ol."},
+{"p":"ii","q":"Which carbon of B is deprotonated in the aldol reaction, and what species attacks the second molecule?","opts":[
+"The α-carbon (CH₃); the enolate carbanion $\\mathrm{^-CH_2CHO}$",
+"The carbonyl carbon; the acyl anion",
+"The aldehydic H; a hydride ion",
+"The oxygen; an alkoxide"],
+"sol":"The **α-carbon (CH₃)** loses $\\mathrm{H^+}$; the resulting **enolate (carbanion) $\\mathrm{^-CH_2CHO}$** attacks the C=O of the second molecule."},
+{"p":"iii","q":"Single correct: The base used for aldol condensation is","opts":["dilute NaOH","conc. NaOH","$\\mathrm{LiAlH_4}$","Zn–Hg/HCl"],"ans":"A",
+"sol":"**(A) dilute NaOH.** Concentrated alkali is used for Cannizzaro; $\\mathrm{LiAlH_4}$ and Zn–Hg/HCl are reducing agents."},
+{"p":"iv","q":"What does D give with $\\mathrm{H_2}$/Ni?","opts":["butan-1-ol","but-2-en-1-ol","butanal","butane"],
+"sol":"$\\mathrm{H_2}$/Ni reduces both C=C and C=O: **butan-1-ol**."},
+{"p":"v","q":"Which of B, C and D give Tollens' test?","opts":["all three","B only","B and D only","C only"],
+"sol":"B (ethanal), C (3-hydroxybutanal) and D (but-2-enal) all have –CHO: **all three**."}
+]},
+{"n":132,"ch":"Haloalkanes","topic":"Anti-periplanar E2 in cyclohexanes","stem":"trans-1-Chloro-2-methylcyclohexane (A) is treated with alcoholic KOH, and the product is taken through the steps below.\n\n- A → B: alc. KOH, Δ\n- B → C: $\\mathrm{H_2}$, Pd\n- C → D: $\\mathrm{Br_2}$, hν\n- D → E: $\\mathrm{C_2H_5ONa}$, Δ\n- E → F: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 3-methylcyclohexene, C = methylcyclohexane, D = 1-bromo-1-methylcyclohexane, E = 1-methylcyclohexene, F = 6-oxoheptanal",
+"B = 1-methylcyclohexene, C = methylcyclohexane, D = 1-bromo-1-methylcyclohexane, E = 1-methylcyclohexene, F = 6-oxoheptanal",
+"B = 3-methylcyclohexene, C = methylcyclohexane, D = (bromomethyl)cyclohexane, E = methylenecyclohexane, F = cyclohexanone",
+"B = 3-methylcyclohexene, C = methylcyclohexane, D = 1-bromo-1-methylcyclohexane, E = methylenecyclohexane, F = cyclohexanone"],
+"sol":"- **A → B:** E2 in a cyclohexane needs H and Cl both axial (trans-diaxial). In the trans isomer, when Cl is axial the CH₃ is also axial, so C-2 has no axial H; only C-6 has one. Elimination goes towards C-6, **against Saytzeff**: B = 3-methylcyclohexene.\n- **B → C:** $\\mathrm{H_2}$/Pd: C = methylcyclohexane.\n- **C → D:** Br· selectively takes the 3° H: D = 1-bromo-1-methylcyclohexane.\n- **D → E:** ethoxide (small base) gives the more substituted alkene: E = 1-methylcyclohexene.\n- **E → F:** ozonolysis opens the ring: the CH₃-bearing carbon becomes a ketone and the CH carbon an aldehyde: F = 6-oxoheptanal."},
+{"p":"ii","q":"Single correct: The cis isomer of A with alc. KOH gives mainly","opts":["3-methylcyclohexene","1-methylcyclohexene","methylenecyclohexane","no reaction"],"ans":"B",
+"sol":"**(B).** In the cis isomer, the chair with Cl axial has CH₃ equatorial, so C-2 also has an axial H anti to Cl. Elimination towards C-2 gives the more substituted alkene: **1-methylcyclohexene**."},
+{"p":"iii","q":"Integer: How many stereoisomers does 1-chloro-2-methylcyclohexane have?","type":"integer","val":4,
+"sol":"Two different stereocentres (C-1, C-2): cis pair + trans pair = **4**."},
+{"p":"iv","q":"What volume of $\\mathrm{H_2}$ at STP is needed to hydrogenate 9.6 g of B?","opts":["2.24 L","4.48 L","1.12 L","22.4 L"],
+"sol":"B ($\\mathrm{C_7H_{12}}$, M = 96): 9.6 g = 0.10 mol; one C=C → 0.10 mol $\\mathrm{H_2}$ = **2.24 L**."}
+]},
+{"n":133,"ch":"Hydrocarbons","topic":"1,4-addition to a diene; MnO₂ oxidation","stem":"Buta-1,3-diene (A) reacts with one equivalent of HBr at 313 K, and the product is taken further.\n\n- A → B: HBr (1 eq), 313 K\n- B → C: aq. KOH\n- C → D: $\\mathrm{MnO_2}$\n- D → E: (i) Tollens' (ii) $\\mathrm{H_3O^+}$\n- E → F: $\\mathrm{H_2}$, Pd/C",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 1-bromobut-2-ene, C = but-2-en-1-ol, D = but-2-enal, E = but-2-enoic acid, F = butanoic acid",
+"B = 3-bromobut-1-ene, C = but-3-en-2-ol, D = but-3-en-2-one, E = no reaction, F = butan-2-one",
+"B = 1-bromobut-2-ene, C = but-2-en-1-ol, D = but-2-enoic acid, E = but-2-enoic acid, F = butanoic acid",
+"B = 4-bromobut-1-ene, C = but-3-en-1-ol, D = but-3-enal, E = but-3-enoic acid, F = butanoic acid"],
+"sol":"- **A → B:** $\\mathrm{H^+}$ adds to C-1 to give a resonance-stabilised allylic cation. At 313 K the reaction is reversible and the more stable (thermodynamic) product wins: $\\mathrm{Br^-}$ adds at C-4, leaving the internal C=C: B = 1-bromobut-2-ene (1,4-adduct).\n- **B → C:** $\\mathrm{OH^-}$ replaces the allylic Br: C = but-2-en-1-ol.\n- **C → D:** $\\mathrm{MnO_2}$ oxidises only allylic/benzylic alcohols, and only to the aldehyde: D = but-2-enal.\n- **D → E:** Tollens' oxidises –CHO: E = but-2-enoic acid.\n- **E → F:** $\\mathrm{H_2}$/Pd–C saturates C=C: F = butanoic acid."},
+{"p":"ii","q":"Which of A, B and C decolourise bromine water?","opts":["all three","A only","A and B only","none"],
+"sol":"Bromine water is decolourised by C=C: A (diene), B and C (each with one C=C) — **all three**."},
+{"p":"iii","q":"How many geometrical isomers does D have?","type":"integer","val":2,
+"sol":"$\\mathrm{CH_3CH{=}CHCHO}$: each C=C carbon has H and a different group → E and Z: **2**."},
+{"p":"iv","q":"Does Tollens' reagent attack the C=C bond of D?","opts":["No — it oxidises only –CHO","Yes — it cleaves C=C","Yes — it adds two –OH across C=C","Only when heated strongly"],
+"sol":"**No.** Tollens' is a mild oxidant that attacks only the aldehyde group, so the C=C survives (giving crotonic acid)."}
+]},
+{"n":134,"ch":"Hydrocarbons","topic":"Birch reduction; ozonolysis of the diene","stem":"Benzene (A) is methylated, and the arene is reduced by dissolving metal and cleaved.\n\n- A → B: $\\mathrm{CH_3Cl}$, anhyd. $\\mathrm{AlCl_3}$\n- B → C: Na, liq. $\\mathrm{NH_3}$, $\\mathrm{C_2H_5OH}$\n- C → D: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$\n- D → E: $\\mathrm{NaBH_4}$ (excess)\n- E → F: conc. $\\mathrm{H_2SO_4}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = toluene, C = 1-methylcyclohexa-1,4-diene, D = 3-oxobutanal (+ propanedial), E = butane-1,3-diol, F = buta-1,3-diene",
+"B = toluene, C = 3-methylcyclohexa-1,4-diene, D = 2-methylpropanedial (+ propanedial), E = 2-methylpropane-1,3-diol, F = 2-methylpropene",
+"B = toluene, C = methylcyclohexane, D = no reaction, E = —, F = —",
+"B = toluene, C = 1-methylcyclohexa-1,3-diene, D = 2-methylbutanedial, E = 2-methylbutane-1,4-diol, F = isoprene"],
+"sol":"- **A → B:** Friedel–Crafts: B = toluene.\n- **B → C (Birch):** two electrons and two $\\mathrm{H^+}$ add at para positions, leaving a non-conjugated 1,4-diene; the electron-donating CH₃ stays on a double-bond carbon: C = 1-methylcyclohexa-1,4-diene.\n- **C → D:** ozonolysis cuts both C=C: one fragment is $\\mathrm{OHC{-}CH_2{-}CO{-}CH_3}$ (3-oxobutanal), the other $\\mathrm{OHC{-}CH_2{-}CHO}$ (propanedial).\n- **D → E:** excess $\\mathrm{NaBH_4}$ reduces both C=O: E = butane-1,3-diol.\n- **E → F:** two dehydrations: F = buta-1,3-diene."},
+{"p":"ii","q":"How many different carbonyl products does C give on ozonolysis?","type":"integer","val":2,
+"sol":"3-Oxobutanal and propanedial: **2**."},
+{"p":"iii","q":"Does E react with $\\mathrm{HIO_4}$?","opts":["No — the two –OH are not on adjacent carbons","Yes — it gives two aldehydes","Yes — it gives a ketone and HCHO","Only after oxidation"],
+"sol":"**No.** $\\mathrm{HIO_4}$ cleaves only vicinal (1,2) diols; butane-1,3-diol has its –OH groups on C-1 and C-3."},
+{"p":"iv","q":"How many chiral centres does E have?","type":"integer","val":1,
+"sol":"$\\mathrm{HOCH_2CH_2CH(OH)CH_3}$: C-3 carries H, OH, CH₃ and CH₂CH₂OH — **1** chiral centre."}
+]},
+{"n":135,"ch":"Alcohols, phenols and ethers","topic":"p-Cresol; Reimer–Tiemann (normal and abnormal)","stem":"Toluene (A) is converted into p-cresol, which is formylated and then reduced.\n\n- A → B: conc. $\\mathrm{H_2SO_4}$, Δ\n- B → C: (i) NaOH, fuse (ii) $\\mathrm{H_3O^+}$\n- C → D: (i) $\\mathrm{CHCl_3}$, NaOH (ii) $\\mathrm{H_3O^+}$\n- D → E: Zn–Hg, conc. HCl",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 4-methylbenzenesulphonic acid, C = p-cresol, D = 2-hydroxy-5-methylbenzaldehyde, E = 2,4-dimethylphenol",
+"B = 2-methylbenzenesulphonic acid, C = o-cresol, D = 2-hydroxy-3-methylbenzaldehyde, E = 2,6-dimethylphenol",
+"B = 4-methylbenzenesulphonic acid, C = p-cresol, D = 4-hydroxy-3-methylbenzaldehyde, E = 2,4-dimethylphenol",
+"B = 4-methylbenzenesulphonic acid, C = p-cresol, D = 2-hydroxy-5-methylbenzaldehyde, E = 2-(hydroxymethyl)-4-methylphenol"],
+"sol":"- **A → B:** hot conc. $\\mathrm{H_2SO_4}$ sulphonates para to CH₃ (less hindered; favoured at higher temperature): B = p-toluenesulphonic acid.\n- **B → C:** NaOH fusion, then acid: C = 4-methylphenol (p-cresol).\n- **C → D (Reimer–Tiemann):** para is blocked by CH₃, so :CCl₂ attacks ortho to –O⁻; –CHCl₂ is hydrolysed to –CHO: D = 2-hydroxy-5-methylbenzaldehyde.\n- **D → E (Clemmensen):** –CHO → –CH₃; the phenolic –OH survives: E = 2,4-dimethylphenol."},
+{"p":"ii","q":"Name the electrophile in C → D.","opts":["dichlorocarbene (:CCl₂)","$\\mathrm{CHCl_2^+}$","$\\mathrm{Cl^+}$","$\\mathrm{CCl_3^-}$"],
+"sol":"**Dichlorocarbene, :CCl₂** — $\\mathrm{OH^-}$ removes $\\mathrm{H^+}$ from $\\mathrm{CHCl_3}$, then $\\mathrm{CCl_3^-}$ loses $\\mathrm{Cl^-}$ (α-elimination)."},
+{"p":"iii","q":"C also gives a small amount of a non-aromatic product (abnormal Reimer–Tiemann). Identify it and say why it cannot re-aromatise.","opts":[
+"4-(dichloromethyl)-4-methylcyclohexa-2,5-dien-1-one; C-4 is quaternary, so no H can be lost",
+"2-(dichloromethyl)-4-methylphenol; it is already aromatic",
+"4-methylcyclohexa-2,5-dien-1-one; it loses $\\mathrm{CHCl_2}$",
+"1,1-dichloro-2-(4-methylphenoxy)ethane; ether formation"],
+"sol":"When :CCl₂ attacks the **para** carbon (which already carries CH₃), that carbon becomes quaternary: **4-(dichloromethyl)-4-methylcyclohexa-2,5-dien-1-one**. To re-aromatise, the ring would have to lose a group from C-4, but it has no H — so the dienone stays."},
+{"p":"iv","q":"Arrange in decreasing acidity: phenol, C, 4-nitrophenol.","opts":["4-nitrophenol > phenol > C","C > phenol > 4-nitrophenol","phenol > 4-nitrophenol > C","4-nitrophenol > C > phenol"],
+"sol":"Para –NO₂ stabilises the phenoxide (–R, –I); para –CH₃ destabilises it (+I, hyperconjugation): **4-nitrophenol > phenol > p-cresol**."},
+{"p":"v","q":"Does D give (a) a violet colour with neutral $\\mathrm{FeCl_3}$ (b) a silver mirror with Tollens' reagent?","opts":["(a) yes (b) yes","(a) yes (b) no","(a) no (b) yes","(a) no (b) no"],
+"sol":"D has a phenolic –OH (violet with $\\mathrm{FeCl_3}$) and a –CHO (silver mirror): **(a) yes (b) yes**."}
+]},
+{"n":136,"ch":"Aldehydes and ketones","topic":"Baeyer–Villiger oxidation","stem":"Benzene (A) is acylated, and the ketone is oxidised by a peroxy acid.\n\n- A → B: $\\mathrm{CH_3COCl}$, anhyd. $\\mathrm{AlCl_3}$\n- B → C: m-CPBA\n- C → D: (i) NaOH (ii) $\\mathrm{H_3O^+}$\n- D → E: $\\mathrm{Br_2}$ (water)",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = acetophenone, C = phenyl ethanoate, D = phenol, E = 2,4,6-tribromophenol",
+"B = acetophenone, C = methyl benzoate, D = benzoic acid, E = 3-bromobenzoic acid",
+"B = acetophenone, C = phenyl ethanoate, D = phenol, E = 4-bromophenol",
+"B = acetophenone, C = 2-phenyloxirane, D = 1-phenylethane-1,2-diol, E = —"],
+"sol":"- **A → B:** Friedel–Crafts acylation: B = acetophenone.\n- **B → C (Baeyer–Villiger):** m-CPBA adds to C=O; as the O–O bond breaks a group moves from C to O. Phenyl moves (not CH₃), inserting O between C=O and the ring: C = phenyl ethanoate.\n- **C → D:** alkaline hydrolysis of the ester, then acid: D = phenol (+ acetic acid).\n- **D → E:** bromine water substitutes all o/p positions: E = 2,4,6-tribromophenol."},
+{"p":"ii","q":"Single correct: Why does C have O between C=O and phenyl and not between C=O and CH₃?","opts":["Ph has higher migratory aptitude","CH₃ has higher migratory aptitude","steric hindrance","–I effect of Ph"],"ans":"A",
+"sol":"**(A).** The migrating group carries partial positive charge in the transition state; aryl stabilises it far better than methyl. Migratory aptitude: H > 3° alkyl ≈ aryl > 2° > 1° > CH₃."},
+{"p":"iii","q":"Integer: What is the ring size of the product of cyclohexanone with m-CPBA?","type":"integer","val":7,
+"sol":"Baeyer–Villiger inserts one O into the ring next to C=O: a lactone (caprolactone) with a **7**-membered ring."},
+{"p":"iv","q":"Starting from 12.0 g of B, what mass of E (M = 331) forms if the overall yield of C → E is 80%?","opts":["26.48 g","33.1 g","19.86 g","13.24 g"],
+"sol":"12.0 / 120 = 0.10 mol B → 0.10 mol C (assumed complete); at 80% for C → E: 0.08 mol × 331 = **26.48 g**."}
+]}
+]

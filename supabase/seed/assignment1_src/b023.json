@@ -1,0 +1,134 @@
+[
+{"n":177,"ch":"Hydrocarbons","topic":"Stabilised Wittig ylide; anti addition of Br₂","stem":"Ethyl bromoacetate (A) is converted into a stabilised ylide, which is used in a Wittig reaction.\n\n- A → B: $\\mathrm{PPh_3}$\n- B → C: NaOH\n- C → D: $\\mathrm{C_6H_5CHO}$\n- D → E: (i) NaOH (ii) $\\mathrm{H_3O^+}$\n- E → F: $\\mathrm{Br_2}$, $\\mathrm{CCl_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = phosphonium bromide, C = $\\mathrm{Ph_3P{=}CHCOOEt}$, D = ethyl (E)-cinnamate, E = (E)-cinnamic acid, F = (±)-erythro-2,3-dibromo-3-phenylpropanoic acid",
+"B = phosphonium bromide, C = $\\mathrm{Ph_3P{=}CHCOOEt}$, D = ethyl (Z)-cinnamate, E = (Z)-cinnamic acid, F = (±)-threo dibromide",
+"B = triphenylphosphine oxide, C = ethyl acetate, D = ethyl 3-hydroxy-3-phenylpropanoate, E = 3-hydroxy-3-phenylpropanoic acid, F = —",
+"B = phosphonium bromide, C = $\\mathrm{Ph_3P{=}CHCOOEt}$, D = ethyl (E)-cinnamate, E = (E)-cinnamic acid, F = meso dibromide"],
+"sol":"- **A → B:** $\\mathrm{PPh_3}$ displaces $\\mathrm{Br^-}$ ($\\mathrm{S_N2}$): B = (2-ethoxy-2-oxoethyl)triphenylphosphonium bromide.\n- **B → C:** the $\\mathrm{CH_2}$ between $\\mathrm{P^+}$ and C=O is acidic; NaOH removes $\\mathrm{H^+}$: C = the stabilised ylide $\\mathrm{Ph_3P{=}CHCOOEt}$.\n- **C → D (Wittig):** the ylide carbon adds to the aldehyde C=O; the four-membered oxaphosphetane breaks into the alkene and $\\mathrm{Ph_3P{=}O}$: D = ethyl (E)-cinnamate.\n- **D → E:** saponification, then acid: E = (E)-cinnamic acid.\n- **E → F:** anti addition of $\\mathrm{Br_2}$ to the E alkene: F = (±)-erythro-2,3-dibromo-3-phenylpropanoic acid."},
+{"p":"ii","q":"Single correct: The major geometry of D and the reason:","opts":["Z, betaine forms fastest","E, stabilised ylide reacts reversibly","Z, steric control","E, kinetic control by an unstabilised ylide"],"ans":"B",
+"sol":"**(B).** A stabilised ylide adds reversibly, so the intermediates equilibrate to the more stable anti arrangement, which collapses to the **E** alkene. (Unstabilised ylides give mainly Z.)"},
+{"p":"iii","q":"What is the driving force of the Wittig reaction?","opts":["formation of the strong P=O bond","formation of the C=C bond","loss of $\\mathrm{N_2}$","relief of ring strain in the ylide"],
+"sol":"Formation of the very strong **P=O bond** in triphenylphosphine oxide."},
+{"p":"iv","q":"How many grams of $\\mathrm{Ph_3P{=}O}$ (M = 278) are formed when 10.6 g of benzaldehyde reacts completely?","opts":["27.8 g","13.9 g","55.6 g","10.6 g"],
+"sol":"10.6 / 106 = 0.1 mol benzaldehyde → 0.1 mol $\\mathrm{Ph_3PO}$ × 278 = **27.8 g**."},
+{"p":"v","q":"How many stereoisomers are possible for F, and how many are actually formed here?","opts":["4 possible; 2 formed","4 possible; 4 formed","3 possible; 1 formed","2 possible; 2 formed"],
+"sol":"F has two different stereocentres: **4** possible. Anti addition to the E alkene gives only the erythro pair (a racemate): **2** formed."}
+]},
+{"n":178,"ch":"Carboxylic acids and derivatives","topic":"Acetoacetic ester synthesis; Hofmann degradation","stem":"Ethyl acetoacetate (A) is alkylated and converted into a ketone, which is degraded to an amine.\n\n- A → B: (i) $\\mathrm{C_2H_5ONa}$ (ii) $\\mathrm{CH_3I}$\n- B → C: (i) dil. NaOH (ii) $\\mathrm{H_3O^+}$, Δ\n- C → D: (i) NaOI (ii) $\\mathrm{H_3O^+}$\n- D → E: (i) $\\mathrm{NH_3}$ (ii) Δ\n- E → F: $\\mathrm{Br_2}$, NaOH",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = ethyl 2-methyl-3-oxobutanoate, C = butan-2-one, D = propanoic acid, E = propanamide, F = ethanamine",
+"B = ethyl 2-methyl-3-oxobutanoate, C = butanoic acid, D = propanoic acid, E = propanamide, F = propan-1-amine",
+"B = ethyl 3-methoxybut-2-enoate, C = butan-2-one, D = ethanoic acid, E = ethanamide, F = methanamine",
+"B = ethyl 2-methyl-3-oxobutanoate, C = butan-2-one, D = propanoic acid, E = propanenitrile, F = propan-1-amine"],
+"sol":"- **A → B:** ethoxide removes an H from the $\\mathrm{CH_2}$ between the two C=O groups; the carbanion attacks $\\mathrm{CH_3I}$: B = ethyl 2-methyl-3-oxobutanoate.\n- **B → C:** hydrolysis gives a β-keto acid, which loses $\\mathrm{CO_2}$ on warming: C = butan-2-one.\n- **C → D (haloform):** CH₃ removed as $\\mathrm{CHI_3}$: D = propanoic acid.\n- **D → E:** ammonium salt, then heat: E = propanamide.\n- **E → F (Hofmann):** F = ethanamine."},
+{"p":"ii","q":"Which hydrogen of A is most acidic?","opts":["the CH₂ hydrogens between the two C=O groups","the CH₃ hydrogens of the acetyl group","the OCH₂ hydrogens of the ethyl group","the CH₃ hydrogens of the ethyl group"],
+"sol":"The **$\\mathrm{CH_2}$ hydrogens between the two C=O groups** — the negative charge on that carbon is spread over both carbonyl oxygens."},
+{"p":"iii","q":"Which has the higher enol content, A or propanone?","opts":["A","propanone","equal","neither enolises"],
+"sol":"**A.** Its enol is conjugated with the ester C=O and held by an intramolecular H-bond; acetone's enol has no such stabilisation."},
+{"p":"iv","q":"How many carbon atoms are lost from C to F?","type":"integer","val":2,
+"sol":"Butan-2-one (4 C) → ethanamine (2 C): one carbon lost in the haloform step and one in the Hofmann step = **2**."}
+]},
+{"n":179,"ch":"Amines","topic":"Caprolactam by Beckmann rearrangement","stem":"Cyclohexanol (A) is converted into a seven-membered lactam and then hydrolysed.\n\n- A → B: $\\mathrm{K_2Cr_2O_7}$, $\\mathrm{H_2SO_4}$\n- B → C: $\\mathrm{NH_2OH}$, $\\mathrm{H^+}$\n- C → D: conc. $\\mathrm{H_2SO_4}$\n- D → E: $\\mathrm{H_3O^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = cyclohexanone, C = cyclohexanone oxime, D = ε-caprolactam, E = 6-aminohexanoic acid",
+"B = cyclohexene, C = cyclohexylhydroxylamine, D = cyclohexylamine, E = cyclohexanol",
+"B = adipic acid, C = adipamide, D = hexane-1,6-diamine, E = nylon-6,6",
+"B = cyclohexanone, C = cyclohexanone oxime, D = cyclohexanone imine, E = cyclohexanone"],
+"sol":"- **A → B:** acidified dichromate oxidises the 2° alcohol: B = cyclohexanone.\n- **B → C:** C = cyclohexanone oxime.\n- **C → D (Beckmann):** acid makes –OH leave; the ring carbon anti to it moves to N, inserting N into the ring; water adds and tautomerisation gives D = ε-caprolactam (azepan-2-one).\n- **D → E:** hydrolysis opens the amide: E = 6-aminohexanoic acid."},
+{"p":"ii","q":"What is the ring size of D?","type":"integer","val":7,
+"sol":"Six ring carbons + the inserted N: **7**."},
+{"p":"iii","q":"How many stereoisomeric oximes can 2-methylcyclohexanone form?","type":"integer","val":4,
+"sol":"Two oxime geometries (E/Z about C=N) × two configurations at the chiral C-2 (R/S) = **4**."},
+{"p":"iv","q":"What does (E)-acetophenone oxime (OH anti to phenyl) give under Beckmann conditions?","opts":["acetanilide ($\\mathrm{CH_3CONHC_6H_5}$)","N-methylbenzamide ($\\mathrm{C_6H_5CONHCH_3}$)","benzonitrile","acetophenone"],
+"sol":"The group **anti** to –OH migrates to N — here phenyl: $\\mathrm{CH_3C(=O)NHC_6H_5}$ = **acetanilide**."},
+{"p":"v","q":"In what form does E exist in water near pH 7?","opts":["zwitterion ($\\mathrm{H_3N^+{-}(CH_2)_5{-}COO^-}$)","neutral molecule","cation only","anion only"],
+"sol":"The –COOH gives its proton to the –NH₂: a **zwitterion**, $\\mathrm{H_3N^+(CH_2)_5COO^-}$."}
+]},
+{"n":180,"ch":"Haloalkanes","topic":"Wurtz–Fittig; NBS; anti-Markovnikov HBr; nitrile","stem":"Bromobenzene (A) and bromoethane undergo coupling, and the product is extended by one carbon.\n\n- A → B: $\\mathrm{C_2H_5Br}$, Na, dry ether\n- B → C: NBS, hν\n- C → D: alc. KOH, Δ\n- D → E: HBr, $\\mathrm{(PhCO)_2O_2}$\n- E → F: KCN (alc.)\n- F → G: $\\mathrm{H_3O^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = ethylbenzene, C = (1-bromoethyl)benzene, D = styrene, E = (2-bromoethyl)benzene, F = 3-phenylpropanenitrile, G = 3-phenylpropanoic acid",
+"B = ethylbenzene, C = (2-bromoethyl)benzene, D = styrene, E = (1-bromoethyl)benzene, F = 2-phenylpropanenitrile, G = 2-phenylpropanoic acid",
+"B = biphenyl, C = 4-bromobiphenyl, D = —, E = —, F = —, G = —",
+"B = ethylbenzene, C = 4-bromoethylbenzene, D = 4-ethylphenol, E = —, F = —, G = —"],
+"sol":"- **A → B (Wurtz–Fittig):** Na couples the aryl and ethyl groups: B = ethylbenzene.\n- **B → C:** NBS substitutes the benzylic H: C = (1-bromoethyl)benzene.\n- **C → D:** alc. KOH: D = styrene.\n- **D → E:** HBr/peroxide; Br goes to the terminal carbon so the benzylic radical forms: E = (2-bromoethyl)benzene.\n- **E → F:** $\\mathrm{CN^-}$ ($\\mathrm{S_N2}$): F = 3-phenylpropanenitrile.\n- **F → G:** hydrolysis: G = 3-phenylpropanoic acid."},
+{"p":"ii","q":"Name two by-products of the first step.","opts":["biphenyl and butane","benzene and ethane","toluene and propane","ethylbenzene and ethene"],
+"sol":"Like groups also couple: aryl + aryl → **biphenyl**; ethyl + ethyl → **butane**."},
+{"p":"iii","q":"What does D give with HBr without peroxide?","opts":["C — (1-bromoethyl)benzene","E — (2-bromoethyl)benzene","bromobenzene","1,2-dibromoethylbenzene"],
+"sol":"Ionic addition via the benzylic carbocation (Markovnikov): Br on the benzylic carbon — **C**."}
+]},
+{"n":181,"ch":"Carboxylic acids and derivatives","topic":"Malonic ester synthesis with allyl bromide","stem":"Diethyl malonate (A) is allylated and converted into an unsaturated acid, which is hydrogenated.\n\n- A → B: (i) $\\mathrm{C_2H_5ONa}$ (ii) $\\mathrm{CH_2{=}CHCH_2Br}$\n- B → C: (i) aq. NaOH (ii) $\\mathrm{H_3O^+}$, Δ\n- C → D: $\\mathrm{H_2}$, Pd/C",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = diethyl 2-allylmalonate, C = pent-4-enoic acid, D = pentanoic acid",
+"B = diethyl 2-allylmalonate, C = 2-allylmalonic acid, D = 2-propylmalonic acid",
+"B = diethyl 2-propylmalonate, C = pentanoic acid, D = pentanoic acid",
+"B = diethyl 2-allylmalonate, C = pent-4-enoic acid, D = pent-4-en-1-ol"],
+"sol":"- **A → B:** ethoxide forms the malonate carbanion, which displaces $\\mathrm{Br^-}$ from allyl bromide: B = diethyl 2-allylmalonate.\n- **B → C:** hydrolysis gives the malonic acid, which loses one $\\mathrm{CO_2}$ on heating: C = pent-4-enoic acid.\n- **C → D:** $\\mathrm{H_2}$/Pd–C saturates C=C: D = pentanoic acid."},
+{"p":"ii","q":"What does C give with $\\mathrm{Br_2}$ in $\\mathrm{CCl_4}$?","opts":["4,5-dibromopentanoic acid","2-bromopent-4-enoic acid","5-bromopent-4-enoic acid","no reaction"],
+"sol":"$\\mathrm{Br_2}$ adds across C=C: **4,5-dibromopentanoic acid**."},
+{"p":"iii","q":"What does D give with $\\mathrm{LiAlH_4}$?","opts":["pentan-1-ol","pentanal","pentane","no reaction"],
+"sol":"$\\mathrm{LiAlH_4}$ reduces –COOH to –CH₂OH: **pentan-1-ol**."},
+{"p":"iv","q":"What volume of $\\mathrm{CO_2}$ at STP is evolved in B → C starting from 0.1 mol B?","opts":["2.24 L","4.48 L","1.12 L","0 L"],
+"sol":"One $\\mathrm{CO_2}$ is lost per molecule: 0.1 × 22.4 = **2.24 L**."},
+{"p":"v","q":"Is D optically active?","opts":["No","Yes","Only as the sodium salt","Racemic"],
+"sol":"**No** — pentanoic acid has no stereocentre."}
+]},
+{"n":182,"ch":"Aldehydes and ketones","topic":"Dry distillation of calcium salts; pinacol–pinacolone","stem":"Ethanoic acid (A) is converted into its calcium salt, which is dry-distilled; the ketone is coupled and rearranged.\n\n- A → B: $\\mathrm{Ca(OH)_2}$\n- B → C: dry distillation (Δ)\n- C → D: Mg–Hg, $\\mathrm{H_2O}$\n- D → E: conc. $\\mathrm{H_2SO_4}$\n- E → F: (i) $\\mathrm{Br_2}$, NaOH (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = calcium ethanoate, C = propanone, D = pinacol, E = pinacolone, F = 2,2-dimethylpropanoic acid (+ $\\mathrm{CHBr_3}$)",
+"B = calcium ethanoate, C = ethanal, D = butane-2,3-diol, E = butanone, F = propanoic acid",
+"B = calcium ethanoate, C = propanone, D = propan-2-ol, E = propene, F = —",
+"B = calcium ethanoate, C = propanone, D = pinacol, E = 2,3-dimethylbuta-1,3-diene, F = —"],
+"sol":"- **A → B:** B = calcium ethanoate.\n- **B → C:** dry distillation: $\\mathrm{(CH_3COO)_2Ca → CaCO_3 + CH_3COCH_3}$: C = propanone.\n- **C → D:** Mg–Hg couples two acetone molecules: D = 2,3-dimethylbutane-2,3-diol (pinacol).\n- **D → E (pinacol rearrangement):** $\\mathrm{H^+}$ removes one –OH (3° cation); a CH₃ moves over and the carbon with –OH becomes C=O: E = 3,3-dimethylbutan-2-one (pinacolone).\n- **E → F (haloform):** $\\mathrm{CH_3CO{-}}$ → –COOH: F = 2,2-dimethylpropanoic (pivalic) acid + $\\mathrm{CHBr_3}$."},
+{"p":"ii","q":"What is obtained by dry distillation of a mixture of calcium ethanoate and calcium methanoate?","opts":["ethanal (mainly)","propanone only","methanal only","ethanoic acid"],
+"sol":"The cross product $\\mathrm{CH_3{-}CO{-}H}$ = **ethanal** forms mainly (with some acetone and formaldehyde)."},
+{"p":"iii","q":"Which group migrates in D → E?","opts":["CH₃ (1,2-shift)","H (1,2-shift)","OH","no group migrates"],
+"sol":"All four substituents are CH₃, so a **methyl** group makes the 1,2-shift."},
+{"p":"iv","q":"What does D give with $\\mathrm{HIO_4}$?","opts":["2 mol propanone","2 mol ethanal","propanoic acid","no reaction"],
+"sol":"$\\mathrm{HIO_4}$ cleaves the C–C between the two –OH carbons: **2 mol propanone** (the reverse of the coupling)."}
+]},
+{"n":183,"ch":"Haloalkanes","topic":"Substitution special cases: S_Ni, S_Ni′, ambident nucleophiles","stem":"Substitution: special cases.",
+"parts":[
+{"p":"i","ch":"Alcohols, phenols and ethers","q":"What does (R)-butan-2-ol give with $\\mathrm{SOCl_2}$ (a) alone (b) with pyridine? Give configurations.","opts":[
+"(a) (R)-2-chlorobutane ($\\mathrm{S_Ni}$, retention) (b) (S)-2-chlorobutane ($\\mathrm{S_N2}$, inversion)",
+"(a) (S)-2-chlorobutane (b) (R)-2-chlorobutane",
+"(a) racemic (b) (S)-2-chlorobutane",
+"(a) (R)-2-chlorobutane (b) racemic"],
+"sol":"(a) $\\mathrm{SOCl_2}$ alone: the chlorosulphite $\\mathrm{ROSOCl}$ delivers Cl from the same side as it leaves ($\\mathrm{S_Ni}$): **(R)**, retention. (b) Pyridine takes up HCl and frees $\\mathrm{Cl^-}$, which attacks from the back ($\\mathrm{S_N2}$): **(S)**, inversion."},
+{"p":"ii","ch":"Alcohols, phenols and ethers","q":"What does but-3-en-2-ol give with $\\mathrm{SOCl_2}$ alone?","opts":["1-chlorobut-2-ene","3-chlorobut-1-ene","2-chlorobutane","but-1,3-diene"],
+"sol":"In the allylic chlorosulphite, Cl is delivered to the far end of the allyl system through a six-membered TS while the double bond shifts ($\\mathrm{S_Ni'}$): **1-chlorobut-2-ene**."},
+{"p":"iii","q":"Match: R–X with (P) KCN (Q) AgCN (R) $\\mathrm{KNO_2}$ (S) $\\mathrm{AgNO_2}$; products (1) R–NC (2) R–CN (3) R–NO₂ (4) R–ONO.","opts":["P→2, Q→1, R→4, S→3","P→1, Q→2, R→3, S→4","P→2, Q→1, R→3, S→4","P→1, Q→2, R→4, S→3"],
+"sol":"Ionic salts attack through the more nucleophilic atom with a free charge: KCN → R–CN (2), $\\mathrm{KNO_2}$ → R–ONO (4). Covalent silver salts attack through the free lone pair: AgCN → R–NC (1), $\\mathrm{AgNO_2}$ → R–NO₂ (3)."},
+{"p":"iv","q":"Integer: In (R)-2-iodooctane + $\\mathrm{Na^{131}I}$ in acetone, the rate of racemisation is how many times the rate of incorporation of ¹³¹I?","type":"integer","val":2,
+"sol":"Each $\\mathrm{S_N2}$ exchange inverts one molecule, and an inverted molecule cancels the rotation of one unchanged molecule: racemisation rate = **2** × exchange rate (Hughes–Ingold experiment)."},
+{"p":"v","q":"What is the role of a phase-transfer catalyst ($\\mathrm{R_4N^+Cl^-}$) in the reaction of 1-chlorooctane with aq. NaCN? Name the reaction $\\mathrm{CH_3Br + AgF → CH_3F}$.","opts":[
+"It carries $\\mathrm{CN^-}$ into the organic layer; Swarts reaction",
+"It acts as the nucleophile; Finkelstein reaction",
+"It precipitates NaCl; Swarts reaction",
+"It is a Lewis acid catalyst; Hunsdiecker reaction"],
+"sol":"The lipophilic $\\mathrm{R_4N^+}$ pairs with $\\mathrm{CN^-}$ and **carries it into the organic layer**, where it reacts with the chloride. $\\mathrm{CH_3Br + AgF → CH_3F}$ is the **Swarts reaction**."}
+]},
+{"n":184,"ch":"Aldehydes and ketones","topic":"Nitrogen nucleophiles with carbonyl compounds","stem":"Nitrogen nucleophiles with carbonyl compounds.",
+"parts":[
+{"p":"i","q":"What does cyclohexanone give with (i) pyrrolidine, $\\mathrm{H^+}$ (ii) $\\mathrm{CH_3I}$ (iii) $\\mathrm{H_3O^+}$?","opts":["2-methylcyclohexan-1-one","1-methylcyclohexan-1-ol","N-methylpyrrolidinium iodide + cyclohexanone","3-methylcyclohexan-1-one"],
+"sol":"Pyrrolidine (2° amine) forms an enamine; its nucleophilic α-carbon attacks $\\mathrm{CH_3I}$; hydrolysis gives back the ketone with CH₃ at C-2: **2-methylcyclohexan-1-one** (Stork enamine alkylation)."},
+{"p":"ii","q":"What does hexane-2,5-dione give with (a) $\\mathrm{(NH_4)_2CO_3}$, Δ (b) $\\mathrm{P_2S_5}$?","opts":["(a) 2,5-dimethylpyrrole (b) 2,5-dimethylthiophene","(a) 2,5-dimethylfuran (b) 2,5-dimethylthiophene","(a) 2,5-dimethylpyridine (b) 2,5-dimethylthiazole","(a) the dioxime (b) the dithioketone"],
+"sol":"Both C=O groups of the 1,4-dione condense with one N (or S) to close a five-membered aromatic ring (Paal–Knorr): (a) **2,5-dimethylpyrrole**; (b) **2,5-dimethylthiophene**."},
+{"p":"iii","q":"What does pentane-2,4-dione give with (a) $\\mathrm{N_2H_4}$ (b) $\\mathrm{NH_2OH}$?","opts":["(a) 3,5-dimethylpyrazole (b) 3,5-dimethylisoxazole","(a) the dihydrazone (b) the dioxime","(a) 3,5-dimethylisoxazole (b) 3,5-dimethylpyrazole","(a) 2,4-dimethylpyrimidine (b) 2,4-dimethyloxazole"],
+"sol":"A 1,3-dione condenses with both ends of a 1,2-dinucleophile to close a five-membered aromatic ring: hydrazine → **3,5-dimethylpyrazole**; hydroxylamine → **3,5-dimethylisoxazole**."},
+{"p":"iv","q":"Integer: How many moles of HCHO combine with 4 mol $\\mathrm{NH_3}$ to form urotropine ($\\mathrm{C_6H_{12}N_4}$)?","type":"integer","val":6,
+"sol":"$\\mathrm{6HCHO + 4NH_3 → C_6H_{12}N_4 + 6H_2O}$: **6**."},
+{"p":"v","q":"Which $\\mathrm{NH_2}$ group of semicarbazide attacks the C=O? At what pH is the reaction fastest?","opts":[
+"The terminal –NH₂ attached to NH; pH ≈ 4.5",
+"The –NH₂ attached to C=O; pH ≈ 1",
+"Both equally; pH ≈ 7",
+"The terminal –NH₂; pH ≈ 10"],
+"sol":"The –NH₂ on the C=O side is an amide nitrogen (lone pair delocalised), so the **terminal –NH₂ (attached to NH)** attacks. The rate peaks at **pH ≈ 4.5**: enough acid to activate C=O, but not so much that the nucleophile is fully protonated."}
+]}
+]

@@ -1,0 +1,392 @@
+[
+{
+"n": 105,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Preparation of alcohols (match the column)",
+"stem": "Match the column (preparation of alcohols).\n\n| List-I | List-II |\n|---|---|\n| (P) propene, $\\mathrm{H_2O/H^+}$ | (1) ethanol |\n| (Q) propene, $\\mathrm{B_2H_6}$ then $\\mathrm{H_2O_2/OH^-}$ | (2) propan-1-ol |\n| (R) HCHO + $\\mathrm{CH_3MgBr}$, then $\\mathrm{H_2O}$ | (3) propan-2-ol |\n| (S) $\\mathrm{CH_3CHO}$ + $\\mathrm{CH_3MgBr}$, then $\\mathrm{H_2O}$ | (4) 2-methylpropan-2-ol |\n| (T) $\\mathrm{CH_3COCH_3}$ + $\\mathrm{CH_3MgBr}$, then $\\mathrm{H_2O}$ | |\n| (U) $\\mathrm{CH_3COOC_2H_5}$, $\\mathrm{LiAlH_4}$ | |",
+"parts": [
+{
+"p": "i",
+"q": "Match P–U with List-II.",
+"opts": [
+"P→3, Q→2, R→1, S→3, T→4, U→1",
+"P→2, Q→3, R→1, S→3, T→4, U→1",
+"P→3, Q→2, R→2, S→3, T→4, U→2",
+"P→3, Q→2, R→1, S→4, T→3, U→1"
+],
+"sol": "P: Markovnikov hydration → propan-2-ol (3). Q: hydroboration–oxidation, anti-Markovnikov → propan-1-ol (2). R: HCHO + $\\mathrm{CH_3MgBr}$ → ethanol (1). S: $\\mathrm{CH_3CHO}$ + $\\mathrm{CH_3MgBr}$ → propan-2-ol (3). T: acetone + $\\mathrm{CH_3MgBr}$ → 2-methylpropan-2-ol (4). U: $\\mathrm{LiAlH_4}$ cleaves ethyl acetate into ethanol from both parts (1)."
+},
+{
+"p": "ii",
+"q": "Which class of alcohol is formed from a Grignard reagent and (a) methanal (b) other aldehydes (c) ketones?",
+"opts": [
+"(a) 1° (b) 2° (c) 3°",
+"(a) 2° (b) 1° (c) 3°",
+"(a) 1° (b) 1° (c) 2°",
+"(a) 1° (b) 3° (c) 2°"
+],
+"sol": "The C=O carbon becomes the carbinol carbon. HCHO has two H on it → **1°**; RCHO has one H → **2°**; ketones have none → **3°**."
+},
+{
+"p": "iii",
+"q": "Which reagent reduces an aldehyde to an alcohol but leaves a C=C untouched?",
+"opts": [
+"$\\mathrm{NaBH_4}$",
+"$\\mathrm{H_2}$, Ni",
+"$\\mathrm{H_2}$, Pd/C",
+"Na/liq. $\\mathrm{NH_3}$"
+],
+"sol": "**$\\mathrm{NaBH_4}$** delivers hydride to the polar C=O but does not attack a non-polar C=C. Catalytic hydrogenation would reduce both."
+}
+]
+},
+{
+"n": 106,
+"ch": "Aldehydes and ketones",
+"topic": "Ozonolysis to a dione; intramolecular aldol",
+"stem": "1,2-Dimethylcyclopentene (A) is ozonised, and the dione undergoes an intramolecular aldol.\n\n- A → B: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$\n- B → C: dil. NaOH, Δ\n- C → D: $\\mathrm{H_2}$, Pd/C\n- D → E: Zn–Hg, conc. HCl",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = heptane-2,6-dione, C = 3-methylcyclohex-2-en-1-one, D = 3-methylcyclohexan-1-one, E = methylcyclohexane",
+"B = heptane-2,6-dione, C = 2-methylcyclohex-2-en-1-one, D = 2-methylcyclohexan-1-one, E = methylcyclohexane",
+"B = hexane-2,5-dione, C = 3-methylcyclopent-2-en-1-one, D = 3-methylcyclopentanone, E = methylcyclopentane",
+"B = 6-oxoheptanal, C = 1-acetylcyclopentene, D = 1-cyclopentylethanone, E = ethylcyclopentane"
+],
+"sol": "- **A → B:** ozonolysis breaks the ring C=C; both carbons become ketone C=O and the ring opens: B = heptane-2,6-dione.\n- **B → C:** $\\mathrm{OH^-}$ forms the enolate at one terminal CH₃; it attacks the other C=O in the same molecule, closing a six-membered ring; heating removes water: C = 3-methylcyclohex-2-en-1-one.\n- **C → D:** $\\mathrm{H_2}$/Pd–C saturates C=C but not C=O: D = 3-methylcyclohexan-1-one.\n- **D → E (Clemmensen):** C=O → $\\mathrm{CH_2}$: E = methylcyclohexane."
+},
+{
+"p": "ii",
+"q": "Does B give the iodoform test?",
+"opts": [
+"Yes — it has $\\mathrm{CH_3CO{-}}$ groups",
+"No — it is a diketone",
+"No — only aldehydes do",
+"Only after reduction"
+],
+"sol": "**Yes.** Heptane-2,6-dione has two $\\mathrm{CH_3CO{-}}$ units, so it gives yellow iodoform."
+},
+{
+"p": "iii",
+"q": "Is D chiral?",
+"opts": [
+"Yes — C-3 is a stereocentre (formed racemic)",
+"No — it has a plane of symmetry",
+"No — it has no stereocentre",
+"Yes — and it forms as one enantiomer"
+],
+"sol": "**Yes** — C-3 carries H, CH₃, and two different ring paths (one leading to C=O in one step, the other in three steps). It is formed as a racemate, because $\\mathrm{H_2}$ adds to either face."
+}
+]
+},
+{
+"n": 107,
+"ch": "General organic chemistry",
+"topic": "Calculating stereoisomers",
+"stem": "Calculation of stereoisomers.",
+"parts": [
+{
+"p": "i",
+"q": "2,3,4-Trichloropentane: total stereoisomers, optically active isomers, and which carbon is pseudo-chiral?",
+"opts": [
+"4; 2; C-3",
+"8; 8; none",
+"4; 4; C-2",
+"6; 4; C-3"
+],
+"sol": "$\\mathrm{CH_3CHClCHClCHClCH_3}$ has symmetric ends and n = 3 stereocentres (odd). Total = $2^{n-1}$ = **4**; meso = $2^{(n-1)/2}$ = 2; optically active = 4 − 2 = **2**. **C-3** is pseudo-chiral: its two halves are identical in constitution but can be opposite in configuration, so in the meso forms C-3 is labelled r/s."
+},
+{
+"p": "ii",
+"q": "Integer: Total stereoisomers of 2,3,4,5-tetrachlorohexane.",
+"type": "integer",
+"val": 10,
+"sol": "n = 4 (even), symmetric: active = $2^{n-1}$ = 8; meso = $2^{n/2-1}$ = 2. Total = **10**."
+},
+{
+"p": "iii",
+"q": "Integer: Total stereoisomers of 1,2,3,4,5,6-hexachlorocyclohexane.",
+"type": "integer",
+"val": 9,
+"sol": "Each ring carbon carries H and Cl. Working through all up/down patterns gives 8 distinct configurations; 7 of them are achiral (meso), and one is chiral and exists as a pair of enantiomers. Total = 7 + 2 = **9**."
+},
+{
+"p": "iv",
+"q": "Total stereoisomers of 1,3-dimethylcyclohexane and of 1,4-dimethylcyclohexane.",
+"opts": [
+"3; 2",
+"4; 4",
+"2; 2",
+"3; 3"
+],
+"sol": "1,3-Dimethylcyclohexane: cis is meso (plane through C-2 and C-5); trans is chiral (a pair) → **3**. 1,4-Dimethylcyclohexane: cis and trans both have a plane of symmetry through C-1 and C-4 → **2** (both achiral)."
+}
+]
+},
+{
+"n": 108,
+"ch": "Aldehydes and ketones",
+"topic": "Nitration of benzaldehyde; Cannizzaro; tests",
+"stem": "Benzaldehyde (A) is nitrated, and the product undergoes Cannizzaro reaction and then gives a nitrile.\n\n- A → B: conc. $\\mathrm{HNO_3}$, conc. $\\mathrm{H_2SO_4}$, 273–283 K\n- B → C: conc. KOH\n- C → D: $\\mathrm{SOCl_2}$\n- D → E: KCN",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to E.",
+"opts": [
+"B = 3-nitrobenzaldehyde, C = (3-nitrophenyl)methanol, D = 3-nitrobenzyl chloride, E = 2-(3-nitrophenyl)ethanenitrile",
+"B = 4-nitrobenzaldehyde, C = (4-nitrophenyl)methanol, D = 4-nitrobenzyl chloride, E = 2-(4-nitrophenyl)ethanenitrile",
+"B = 3-nitrobenzaldehyde, C = 3-nitrobenzoic acid, D = 3-nitrobenzoyl chloride, E = 3-nitrobenzoyl cyanide",
+"B = 2-nitrobenzaldehyde, C = (2-nitrophenyl)methanol, D = 2-nitrobenzyl chloride, E = 2-(2-nitrophenyl)ethanenitrile"
+],
+"sol": "- **A → B:** –CHO withdraws electrons by resonance and directs meta: B = 3-nitrobenzaldehyde.\n- **B → C (Cannizzaro):** no α-H; C = (3-nitrophenyl)methanol (+ potassium 3-nitrobenzoate).\n- **C → D:** $\\mathrm{SOCl_2}$ converts –CH₂OH into –CH₂Cl: D = 3-nitrobenzyl chloride.\n- **D → E:** $\\mathrm{CN^-}$ displaces Cl at the benzylic carbon ($\\mathrm{S_N2}$): E = 2-(3-nitrophenyl)ethanenitrile."
+},
+{
+"p": "ii",
+"q": "What do benzaldehyde and methanal give with conc. NaOH?",
+"opts": [
+"benzyl alcohol + sodium methanoate",
+"methanol + sodium benzoate",
+"benzyl alcohol + sodium benzoate only",
+"cinnamaldehyde"
+],
+"sol": "Crossed Cannizzaro: HCHO is the better hydride donor and is oxidised: **benzyl alcohol + sodium methanoate**."
+},
+{
+"p": "iii",
+"q": "Does A give (a) Tollens' test (b) Fehling's test (c) iodoform test?",
+"opts": [
+"(a) yes (b) no (c) no",
+"(a) yes (b) yes (c) no",
+"(a) no (b) no (c) yes",
+"(a) yes (b) yes (c) yes"
+],
+"sol": "(a) **Yes** — aldehydes reduce Tollens'. (b) **No** — aromatic aldehydes do not reduce Fehling's solution. (c) **No** — benzaldehyde has no $\\mathrm{CH_3CO{-}}$."
+},
+{
+"p": "iv",
+"q": "What maximum mass of C can be obtained from 15.1 g of B?",
+"opts": [
+"7.65 g",
+"15.3 g",
+"15.1 g",
+"3.83 g"
+],
+"sol": "M(3-nitrobenzaldehyde) = 151: 15.1 g = 0.10 mol. Cannizzaro converts only half into the alcohol: 0.05 mol × 153 = **7.65 g**."
+}
+]
+},
+{
+"n": 109,
+"ch": "Hydrocarbons",
+"topic": "Stereochemistry of Br₂ addition; anti elimination; Lindlar",
+"stem": "(E)-1,2-Diphenylethene (A) is brominated and taken through elimination and reduction.\n\n- A → B: $\\mathrm{Br_2}$, $\\mathrm{CCl_4}$\n- B → C: alc. KOH (1 eq)\n- C → D: $\\mathrm{NaNH_2}$, Δ\n- D → E: $\\mathrm{H_2}$, Pd/$\\mathrm{BaSO_4}$, quinoline\n- E → F: $\\mathrm{Br_2}$, $\\mathrm{CCl_4}$",
+"parts": [
+{
+"p": "i",
+"q": "Identify compounds B to F.",
+"opts": [
+"B = meso-stilbene dibromide, C = (E)-1-bromo-1,2-diphenylethene, D = diphenylethyne, E = (Z)-stilbene, F = (±)-stilbene dibromide",
+"B = (±)-stilbene dibromide, C = (Z)-1-bromo-1,2-diphenylethene, D = diphenylethyne, E = (E)-stilbene, F = meso-stilbene dibromide",
+"B = meso-stilbene dibromide, C = (Z)-1-bromo-1,2-diphenylethene, D = diphenylethyne, E = (E)-stilbene, F = meso-stilbene dibromide",
+"B = meso-stilbene dibromide, C = (E)-1-bromo-1,2-diphenylethene, D = 1,2-diphenylethane, E = no reaction, F = —"
+],
+"sol": "- **A → B:** $\\mathrm{Br_2}$ forms a bridged bromonium ion; $\\mathrm{Br^-}$ opens it from the opposite face (anti addition). Anti addition to a trans alkene gives B = **meso**-1,2-dibromo-1,2-diphenylethane.\n- **B → C:** E2 needs H and Br anti-periplanar; in the meso compound that conformation puts the two phenyls on opposite sides: C = (E)-1-bromo-1,2-diphenylethene.\n- **C → D:** $\\mathrm{NaNH_2}$ removes the second HBr: D = diphenylethyne.\n- **D → E:** Lindlar adds $\\mathrm{H_2}$ syn: E = (Z)-stilbene.\n- **E → F:** anti addition to a cis alkene gives the chiral pair: F = (±)-stilbene dibromide."
+},
+{
+"p": "ii",
+"q": "Is B optically active? How many stereoisomers does B's constitution have?",
+"opts": [
+"No (meso); 3",
+"Yes; 4",
+"No (racemic); 2",
+"Yes; 3"
+],
+"sol": "**No — B is meso** (internal mirror plane). 1,2-Dibromo-1,2-diphenylethane has two identical stereocentres: (R,R), (S,S) and meso = **3**."
+},
+{
+"p": "iii",
+"q": "What is the relationship between B and F? Is F optically active?",
+"opts": [
+"Diastereomers; no (racemic)",
+"Enantiomers; yes",
+"Identical; no",
+"Structural isomers; yes"
+],
+"sol": "B (meso) and either enantiomer of F are stereoisomers that are not mirror images: **diastereomers**. F is formed as a 1 : 1 pair of enantiomers, so it is **not optically active** (racemic)."
+},
+{
+"p": "iv",
+"q": "How many π bonds are present in D?",
+"type": "integer",
+"val": 8,
+"sol": "Diphenylethyne: each benzene ring has 3 π bonds (6), and the C≡C has 2 π bonds. Total **8**."
+}
+]
+},
+{
+"n": 110,
+"ch": "Alcohols, phenols and ethers",
+"topic": "Assertion–Reason",
+"stem": "Assertion–Reason (2023 pattern). Choose:\n\n(A) Both A and R are true, and R explains A\n(B) Both A and R are true, but R does not explain A\n(C) A is true, R is false\n(D) A is false, R is true",
+"parts": [
+{
+"p": "i",
+"q": "A: Ethers are cleaved by HI but not easily by HCl.\n\nR: $\\mathrm{I^-}$ is a better nucleophile than $\\mathrm{Cl^-}$.",
+"opts": [
+"(A)",
+"(B)",
+"(C)",
+"(D)"
+],
+"ans": "A",
+"sol": "**(A).** Cleavage needs a nucleophile to attack the protonated ether. $\\mathrm{I^-}$ is a strong nucleophile (large, polarisable); $\\mathrm{Cl^-}$ is weak. Hence reactivity HI > HBr > HCl."
+},
+{
+"p": "ii",
+"ch": "Hydrocarbons",
+"q": "A: Benzene is more stable than hypothetical cyclohexatriene.\n\nR: Benzene has delocalised π electrons.",
+"opts": [
+"(A)",
+"(B)",
+"(C)",
+"(D)"
+],
+"ans": "A",
+"sol": "**(A).** Delocalisation of the six π electrons over the ring lowers the energy (resonance energy), so benzene is more stable than a structure with fixed double bonds."
+},
+{
+"p": "iii",
+"ch": "Haloalkanes",
+"q": "A: Chlorobenzene is less reactive than chloroethane towards nucleophiles.\n\nR: The C–Cl bond in chlorobenzene has partial double-bond character.",
+"opts": [
+"(A)",
+"(B)",
+"(C)",
+"(D)"
+],
+"ans": "A",
+"sol": "**(A).** The Cl lone pair is delocalised into the ring, giving C–Cl partial double-bond character; the bond is shorter, stronger and harder to break than in chloroethane."
+},
+{
+"p": "iv",
+"q": "A: o-Nitrophenol is steam volatile.\n\nR: o-Nitrophenol has intramolecular hydrogen bonding.",
+"opts": [
+"(A)",
+"(B)",
+"(C)",
+"(D)"
+],
+"ans": "A",
+"sol": "**(A).** Intramolecular H-bonding (–OH to the neighbouring –NO₂) means the molecules do not associate with each other, so o-nitrophenol is volatile in steam; p-nitrophenol is associated by intermolecular H-bonds."
+}
+]
+},
+{
+"n": 111,
+"ch": "General organic chemistry",
+"topic": "GOC counting",
+"stem": "Mains 2023–24 pattern: GOC counting.",
+"parts": [
+{
+"p": "i",
+"q": "Integer: How many σ and π bonds (total) are present in 2-oxohex-4-ynoic acid?",
+"type": "integer",
+"val": 18,
+"sol": "$\\mathrm{HOOC{-}CO{-}CH_2{-}C{\\equiv}C{-}CH_3}$ ($\\mathrm{C_6H_6O_3}$, 15 atoms, acyclic) → σ bonds = 15 − 1 = 14. π bonds: two C=O (2) + C≡C (2) = 4. Total **18**."
+},
+{
+"p": "ii",
+"q": "Integer: How many of the following carbocations are not stabilised by hyperconjugation: $\\mathrm{CH_3^+}$, $\\mathrm{(CH_3)_3C{-}CH_2^+}$, $\\mathrm{C_6H_5^+}$, cyclopropenyl cation, $\\mathrm{(CH_3)_2CH^+}$, $\\mathrm{CH_3OCH_2^+}$?",
+"type": "integer",
+"val": 5,
+"sol": "Hyperconjugation needs a C–H on the carbon next to C⁺, aligned with the empty orbital. $\\mathrm{CH_3^+}$ (no neighbour), neopentyl (neighbour is quaternary), phenyl cation (empty orbital in the ring plane), cyclopropenyl (aromaticity instead) and $\\mathrm{CH_3OCH_2^+}$ (resonance from O instead) are not. Only $\\mathrm{(CH_3)_2CH^+}$ is. Answer **5**."
+},
+{
+"p": "iii",
+"q": "Integer: How many chain isomers does $\\mathrm{C_7H_{16}}$ have?",
+"type": "integer",
+"val": 9,
+"sol": "Heptane; 2- and 3-methylhexane; 2,2-, 2,3-, 2,4-, 3,3-dimethylpentane; 3-ethylpentane; 2,2,3-trimethylbutane = **9**."
+},
+{
+"p": "iv",
+"q": "Integer: How many stereoisomers does dimethylcyclopentane have (all positions)?",
+"type": "integer",
+"val": 7,
+"sol": "1,1-: 1 (achiral). 1,2-: cis (meso) + trans (pair) = 3. 1,3-: cis (meso) + trans (pair) = 3. Total **7**."
+},
+{
+"p": "v",
+"q": "A mixture of enantiomers shows +12.6°, while the pure (+)-isomer shows +30°. Find the optical purity.",
+"opts": [
+"42%",
+"58%",
+"71%",
+"12.6%"
+],
+"sol": "Optical purity = 12.6 / 30 × 100 = **42%**."
+}
+]
+},
+{
+"n": 112,
+"ch": "Amines",
+"topic": "Basicity and tests of amines (NCERT)",
+"stem": "Basicity and tests of amines (NCERT).",
+"parts": [
+{
+"p": "i",
+"q": "Arrange in decreasing basicity in water: $\\mathrm{(C_2H_5)_2NH}$, $\\mathrm{(C_2H_5)_3N}$, $\\mathrm{C_2H_5NH_2}$, $\\mathrm{NH_3}$.",
+"opts": [
+"$\\mathrm{(C_2H_5)_2NH > (C_2H_5)_3N > C_2H_5NH_2 > NH_3}$",
+"$\\mathrm{(C_2H_5)_3N > (C_2H_5)_2NH > C_2H_5NH_2 > NH_3}$",
+"$\\mathrm{(C_2H_5)_2NH > C_2H_5NH_2 > (C_2H_5)_3N > NH_3}$",
+"$\\mathrm{C_2H_5NH_2 > (C_2H_5)_2NH > (C_2H_5)_3N > NH_3}$"
+],
+"sol": "In water basicity depends on +I (more alkyls → stronger), solvation of the ammonium ion by H-bonding (more N–H → better) and crowding. For **ethyl** amines the balance gives 2° > 3° > 1° > $\\mathrm{NH_3}$ (for methyl amines it is 2° > 1° > 3°)."
+},
+{
+"p": "ii",
+"q": "Arrange in increasing basicity: aniline, 4-nitroaniline, 4-methylaniline, benzylamine.",
+"opts": [
+"4-nitroaniline < aniline < 4-methylaniline < benzylamine",
+"benzylamine < 4-methylaniline < aniline < 4-nitroaniline",
+"aniline < 4-nitroaniline < benzylamine < 4-methylaniline",
+"4-nitroaniline < 4-methylaniline < aniline < benzylamine"
+],
+"sol": "In arylamines the N lone pair is delocalised into the ring; –NO₂ pulls it further (weakest), –CH₃ pushes density back. Benzylamine's N is on CH₂, not on the ring, so it behaves like an alkylamine (strongest)."
+},
+{
+"p": "iii",
+"q": "Describe the Hinsberg test for 1°, 2° and 3° amines.",
+"opts": [
+"1°: sulphonamide soluble in alkali; 2°: sulphonamide insoluble; 3°: no reaction",
+"1°: no reaction; 2°: soluble in alkali; 3°: insoluble",
+"1°: insoluble; 2°: soluble in alkali; 3°: soluble in acid only",
+"All three give sulphonamides soluble in alkali"
+],
+"sol": "With benzenesulphonyl chloride: a **1°** amine gives a sulphonamide with one acidic N–H, **soluble in alkali**; a **2°** amine gives one with no N–H, **insoluble** in alkali; a **3°** amine (no N–H) does **not react**."
+},
+{
+"p": "iv",
+"q": "What do aliphatic and aromatic 1° amines give with $\\mathrm{HNO_2}$ ($\\mathrm{NaNO_2}$ + HCl) at 273 K?",
+"opts": [
+"Aliphatic: alcohol + $\\mathrm{N_2}$ (quantitative $\\mathrm{N_2}$); aromatic: diazonium salt",
+"Aliphatic: diazonium salt; aromatic: phenol + $\\mathrm{N_2}$",
+"Both: stable diazonium salts",
+"Both: N-nitrosoamines (yellow oil)"
+],
+"sol": "Aliphatic diazonium ions are unstable even at 273 K and lose $\\mathrm{N_2}$ at once (alcohol + quantitative $\\mathrm{N_2}$, used to estimate amino groups). Aromatic diazonium salts are stabilised by the ring and survive at 273–278 K."
+},
+{
+"p": "v",
+"q": "Integer: How many of the following give the carbylamine test: methanamine, dimethylamine, aniline, N-methylaniline, benzylamine, trimethylamine?",
+"type": "integer",
+"val": 3,
+"sol": "Only 1° amines: methanamine, aniline, benzylamine = **3**."
+}
+]
+}
+]

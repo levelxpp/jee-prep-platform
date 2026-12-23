@@ -1,0 +1,156 @@
+[
+{"n":25,"ch":"Amines","topic":"Reactions of benzenediazonium chloride","stem":"Match the column (benzenediazonium chloride).\n\n| List-I (reagent) | List-II (product) |\n|---|---|\n| (P) CuCl/HCl | (1) chlorobenzene |\n| (Q) Cu/HBr | (2) bromobenzene |\n| (R) CuCN/KCN | (3) benzonitrile |\n| (S) KI | (4) iodobenzene |\n| (T) $\\mathrm{HBF_4}$, then Δ | (5) fluorobenzene |\n| (U) $\\mathrm{H_2O}$, warm | (6) phenol |\n| (V) $\\mathrm{H_3PO_2}$ | (7) benzene |\n| (W) phenol, $\\mathrm{OH^-}$ | (8) 4-hydroxyazobenzene |\n| (X) aniline, $\\mathrm{H^+}$ | (9) 4-aminoazobenzene |",
+"parts":[
+{"p":"i","q":"Match P–X with the products.","opts":[
+"P→1, Q→2, R→3, S→4, T→5, U→6, V→7, W→8, X→9",
+"P→1, Q→2, R→3, S→4, T→5, U→7, V→6, W→8, X→9",
+"P→1, Q→2, R→3, S→4, T→5, U→6, V→7, W→9, X→8",
+"P→2, Q→1, R→3, S→4, T→5, U→6, V→7, W→8, X→9"],
+"sol":"Replacement reactions ($\\mathrm{N_2}$ lost): P CuCl/HCl → chlorobenzene (1); Q Cu/HBr → bromobenzene (2); R CuCN/KCN → benzonitrile (3); S KI → iodobenzene (4); T $\\mathrm{HBF_4}$ then heat → fluorobenzene (5); U warm water → phenol (6); V $\\mathrm{H_3PO_2}$ → benzene (7).\n\nCoupling reactions (N=N kept): W phenol in base → 4-hydroxyazobenzene (8); X aniline in weak acid → 4-aminoazobenzene (9)."},
+{"p":"ii","q":"Name the reactions P, Q and T.","opts":[
+"P: Sandmeyer; Q: Gattermann; T: Balz–Schiemann",
+"P: Gattermann; Q: Sandmeyer; T: Balz–Schiemann",
+"P: Sandmeyer; Q: Gattermann; T: Finkelstein",
+"P: Sandmeyer; Q: Sandmeyer; T: Swarts"],
+"sol":"P (Cu(I) salt): **Sandmeyer** reaction. Q (copper powder + HX): **Gattermann** reaction. T (fluoroborate decomposed by heat): **Balz–Schiemann** reaction."},
+{"p":"iii","q":"Give the colours of the dyes formed in W and X.","opts":["W: orange; X: yellow","W: yellow; X: orange","W: red; X: blue","Both are colourless"],
+"sol":"W: p-hydroxyazobenzene is **orange**. X: p-aminoazobenzene (aniline yellow) is **yellow**."},
+{"p":"iv","q":"What volume of $\\mathrm{N_2}$ at STP is released when 14.05 g of benzenediazonium chloride is warmed with water?","opts":["2.24 L","1.12 L","4.48 L","22.4 L"],
+"sol":"M($\\mathrm{C_6H_5N_2Cl}$) = 72 + 5 + 28 + 35.5 = 140.5 g mol⁻¹, so 14.05 g = 0.10 mol. $\\mathrm{C_6H_5N_2Cl + H_2O → C_6H_5OH + N_2 + HCl}$, so 0.10 mol $\\mathrm{N_2}$ = 0.10 × 22.4 = **2.24 L** at STP."}
+]},
+{"n":26,"ch":"Amines","topic":"Order of steps: meta-directing –NO₂","stem":"Benzene (A) is converted into m-bromoaniline using the nitro group as a meta director.\n\n- A → B: conc. $\\mathrm{HNO_3}$ / conc. $\\mathrm{H_2SO_4}$\n- B → C: $\\mathrm{Br_2}$, $\\mathrm{FeBr_3}$\n- C → D: (i) Sn/HCl (ii) NaOH",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = nitrobenzene, C = 1-bromo-3-nitrobenzene, D = 3-bromoaniline",
+"B = nitrobenzene, C = 1-bromo-4-nitrobenzene, D = 4-bromoaniline",
+"B = nitrobenzene, C = 1-bromo-3-nitrobenzene, D = 3-nitroaniline",
+"B = bromobenzene, C = 1-bromo-4-nitrobenzene, D = 4-bromoaniline"],
+"sol":"- **A → B:** the nitrating mixture gives $\\mathrm{NO_2^+}$, which substitutes the ring: B = nitrobenzene.\n- **B → C:** –NO₂ withdraws electrons (–R, –I), making the ortho and para carbons electron-poor; $\\mathrm{Br^+}$ (from $\\mathrm{Br_2/FeBr_3}$) attacks the least deactivated meta carbon: C = 1-bromo-3-nitrobenzene.\n- **C → D:** Sn/HCl reduces only –NO₂ to –NH₂; C–Br is untouched. NaOH frees the amine: D = 3-bromoaniline."},
+{"p":"ii","q":"What would be obtained if the order of steps were reversed (bromination first)?","opts":[
+"Mainly 4-bromonitrobenzene (+ the 2-isomer)",
+"Mainly 3-bromonitrobenzene",
+"Only 2-bromonitrobenzene",
+"1,3-dibromobenzene"],
+"sol":"If Br goes on first, it controls the next step. Br is deactivating but **o/p-directing** (its lone pair stabilises the σ-complex for ortho/para attack), so nitration gives mainly 1-bromo-4-nitrobenzene with some 2-isomer — never the meta product. That is why the meta director (–NO₂) must be installed first."},
+{"p":"iii","q":"Integer: How many moles of $\\mathrm{H_2}$ equivalent are needed to reduce one –NO₂ to –NH₂?","type":"integer","val":3,
+"sol":"$\\mathrm{ArNO_2 + 6[H] → ArNH_2 + 2H_2O}$. Six hydrogen atoms = **3** moles of $\\mathrm{H_2}$ equivalent."},
+{"p":"iv","q":"What does D give with $\\mathrm{NaNO_2}$/HCl then $\\mathrm{H_3PO_2}$?","opts":["bromobenzene","3-bromophenol","benzene","1,3-dibromobenzene"],
+"sol":"$\\mathrm{NaNO_2}$/HCl at 273 K converts –NH₂ into $\\mathrm{-N_2^+}$; $\\mathrm{H_3PO_2}$ replaces it by H. The Br stays: **bromobenzene**."}
+]},
+{"n":27,"ch":"Amines","topic":"–NH₂ as a removable director","stem":"Toluene (A) is converted into 3-bromotoluene using an amino group as a temporary director.\n\n- A → B: conc. $\\mathrm{HNO_3}$, conc. $\\mathrm{H_2SO_4}$\n- B → C: (i) Sn, HCl (ii) NaOH\n- C → D: $\\mathrm{(CH_3CO)_2O}$, pyridine\n- D → E: $\\mathrm{Br_2}$, $\\mathrm{CH_3COOH}$\n- E → F: $\\mathrm{H_3O^+}$, Δ, then $\\mathrm{OH^-}$\n- F → G: (i) $\\mathrm{NaNO_2}$, HCl, 273 K (ii) $\\mathrm{H_3PO_2}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = 4-nitrotoluene, C = p-toluidine, D = N-(4-methylphenyl)acetamide, E = N-(2-bromo-4-methylphenyl)acetamide, F = 2-bromo-4-methylaniline, G = 3-bromotoluene",
+"B = 4-nitrotoluene, C = p-toluidine, D = N-(4-methylphenyl)acetamide, E = N-(3-bromo-4-methylphenyl)acetamide, F = 3-bromo-4-methylaniline, G = 2-bromotoluene",
+"B = 2-nitrotoluene, C = o-toluidine, D = N-(2-methylphenyl)acetamide, E = N-(4-bromo-2-methylphenyl)acetamide, F = 4-bromo-2-methylaniline, G = 3-bromotoluene",
+"B = 4-nitrotoluene, C = p-toluidine, D = N-(4-methylphenyl)acetamide, E = N-(2-bromo-4-methylphenyl)acetamide, F = 2-bromo-4-methylaniline, G = 2-bromo-4-methylphenol"],
+"sol":"- **A → B:** –CH₃ is o/p-directing; the para isomer is taken: B = 4-nitrotoluene.\n- **B → C:** Sn/HCl reduces –NO₂: C = 4-methylaniline (p-toluidine).\n- **C → D:** acetic anhydride acetylates –NH₂ (pyridine removes the acid): D = N-(4-methylphenyl)acetamide. –NHCOCH₃ still directs o/p but no longer over-activates.\n- **D → E:** two o/p directors; –NHCOCH₃ is stronger than –CH₃ and its para position is taken, so Br enters **ortho to –NHCOCH₃**: E = N-(2-bromo-4-methylphenyl)acetamide.\n- **E → F:** hydrolysis removes the acetyl group: F = 2-bromo-4-methylaniline.\n- **F → G:** diazotisation, then $\\mathrm{H_3PO_2}$ replaces –NH₂ by H. Br is now meta to CH₃: G = 3-bromotoluene."},
+{"p":"ii","q":"What is the role of $\\mathrm{H_3PO_2}$?","opts":[
+"It reduces $\\mathrm{ArN_2^+}$ to Ar–H (replaces –N₂⁺ by H)",
+"It replaces $\\mathrm{-N_2^+}$ by –OH",
+"It couples the diazonium ion to give an azo dye",
+"It reduces –NO₂ to –NH₂"],
+"sol":"$\\mathrm{H_3PO_2}$ is a mild reducing agent: $\\mathrm{ArN_2^+Cl^- + H_3PO_2 + H_2O → ArH + N_2 + H_3PO_3 + HCl}$. It replaces $\\mathrm{-N_2^+}$ by **H**, removing the temporary amino group."},
+{"p":"iii","q":"How many monobromo derivatives of toluene are possible in all (ring + side chain)?","type":"integer","val":4,
+"sol":"Ring: o-, m- and p-bromotoluene (3); side chain: benzyl bromide $\\mathrm{C_6H_5CH_2Br}$ (1). Total **4**."}
+]},
+{"n":28,"ch":"Hydrocarbons","topic":"Elimination, Markovnikov, peroxide effect, oxidative cleavage","stem":"1-Bromobutane (A) is converted into ethanoic acid through dehydrohalogenation and oxidation.\n\n- A → B: alc. KOH, Δ\n- B → C: HBr\n- C → D: alc. KOH, Δ\n- D → E: $\\mathrm{KMnO_4}$, $\\mathrm{H^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = but-1-ene, C = 2-bromobutane, D = (E)-but-2-ene, E = ethanoic acid (2 mol)",
+"B = but-1-ene, C = 1-bromobutane, D = but-1-ene, E = propanoic acid + $\\mathrm{CO_2}$",
+"B = but-2-ene, C = 2-bromobutane, D = but-1-ene, E = propanoic acid + $\\mathrm{CO_2}$",
+"B = but-1-ene, C = 2-bromobutane, D = (E)-but-2-ene, E = butane-2,3-diol"],
+"sol":"- **A → B:** alc. KOH removes HBr (E2); a 1° halide has β-H only on C-2, so B = but-1-ene.\n- **B → C:** HBr adds by Markovnikov's rule via the 2° cation: C = 2-bromobutane.\n- **C → D:** alc. KOH again; β-H on C-1 and C-3. Removal from C-3 gives the more substituted alkene (Saytzeff), mainly trans: D = (E)-but-2-ene.\n- **D → E:** hot acidic $\\mathrm{KMnO_4}$ cleaves C=C completely; each $\\mathrm{CH_3CH{=}}$ half becomes $\\mathrm{CH_3COOH}$: E = ethanoic acid (2 mol)."},
+{"p":"ii","q":"Would the product differ if (a) B (b) D were treated with HBr in the presence of benzoyl peroxide?","opts":[
+"(a) Yes — 1-bromobutane forms; (b) No — 2-bromobutane either way",
+"(a) No; (b) Yes — 1-bromobutane forms",
+"(a) Yes; (b) Yes — the peroxide reverses both",
+"(a) No; (b) No — peroxide has no effect on HBr"],
+"sol":"The peroxide effect works only with HBr and matters only for an **unsymmetrical** alkene.\n(a) But-1-ene: Br· adds to C-1 to form the more stable 2° radical, so Br ends on C-1 → **1-bromobutane** (different from C).\n(b) But-2-ene is symmetrical: Br goes to C-2 either way → 2-bromobutane, **no change**."},
+{"p":"iii","q":"What would D give with cold, dilute, alkaline $\\mathrm{KMnO_4}$ (Baeyer's reagent)?","opts":["butane-2,3-diol","ethanoic acid","ethanal","butan-2-one"],
+"sol":"Cold, dilute alkaline $\\mathrm{KMnO_4}$ adds two –OH groups across C=C without breaking it: **butane-2,3-diol**. The purple colour disappears — the test for unsaturation."},
+{"p":"iv","q":"What would B give on ozonolysis ($\\mathrm{O_3}$, then Zn/$\\mathrm{H_2O}$)?","opts":["propanal + methanal","2 ethanal","propanoic acid + $\\mathrm{CO_2}$","butanal"],
+"sol":"Ozonolysis cuts the C=C of $\\mathrm{CH_2{=}CH{-}CH_2CH_3}$: the $\\mathrm{CH_2{=}}$ end becomes HCHO and the other end becomes $\\mathrm{CH_3CH_2CHO}$: **propanal + methanal**."},
+{"p":"v","q":"What mass of E is formed from 11.2 g of D?","opts":["24 g","12 g","11.2 g","48 g"],
+"sol":"M(but-2-ene, $\\mathrm{C_4H_8}$) = 56, so 11.2 g = 0.20 mol. Each mole gives 2 mol $\\mathrm{CH_3COOH}$ → 0.40 mol × 60 = **24 g**."}
+]},
+{"n":29,"ch":"Amines","topic":"Protection, bromination, sulphanilic acid","stem":"Aniline (A) is protected, brominated and deprotected, and the bromoaniline is diazotised.\n\n- A → B: $\\mathrm{(CH_3CO)_2O}$, pyridine\n- B → C: $\\mathrm{Br_2}$, $\\mathrm{CH_3COOH}$\n- C → D: $\\mathrm{H_3O^+}$ or $\\mathrm{OH^-}$, Δ\n- D → E: $\\mathrm{NaNO_2}$, HCl, 273–278 K\n- E → F: CuCN/KCN",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = acetanilide, C = 4-bromoacetanilide, D = 4-bromoaniline, E = 4-bromobenzenediazonium chloride, F = 4-bromobenzonitrile",
+"B = acetanilide, C = 2,4,6-tribromoacetanilide, D = 2,4,6-tribromoaniline, E = 2,4,6-tribromobenzenediazonium chloride, F = 2,4,6-tribromobenzonitrile",
+"B = acetanilide, C = 4-bromoacetanilide, D = 4-bromoaniline, E = 4-bromobenzenediazonium chloride, F = 4-bromophenyl isocyanide",
+"B = N-acetylpyridinium, C = 3-bromoacetanilide, D = 3-bromoaniline, E = 3-bromobenzenediazonium chloride, F = 3-bromobenzonitrile"],
+"sol":"- **A → B:** acetic anhydride converts –NH₂ to –NHCOCH₃: B = acetanilide.\n- **B → C:** the N lone pair is shared with C=O, so the ring is only moderately activated; bromination stops at one Br, at the less hindered para position: C = 4-bromoacetanilide.\n- **C → D:** hydrolysis removes the acetyl group: D = 4-bromoaniline.\n- **D → E:** $\\mathrm{NaNO_2}$/HCl at 273–278 K: E = 4-bromobenzenediazonium chloride.\n- **E → F (Sandmeyer):** CuCN/KCN replaces $\\mathrm{-N_2^+}$ by –CN: F = 4-bromobenzonitrile."},
+{"p":"ii","q":"What does A give with bromine water?","opts":["2,4,6-tribromoaniline","4-bromoaniline","2-bromoaniline + 4-bromoaniline","3-bromoaniline"],
+"sol":"Free –NH₂ activates the ring so strongly that bromine water substitutes every ortho and para position at room temperature, giving a white precipitate of **2,4,6-tribromoaniline**. That is why –NH₂ is protected first when a mono-bromo product is wanted."},
+{"p":"iii","q":"What does A give with conc. $\\mathrm{H_2SO_4}$ at 453–473 K? In what form does it exist?","opts":[
+"Sulphanilic acid; exists as a zwitterion",
+"Metanilic acid; exists as a neutral molecule",
+"Anilinium hydrogensulphate; exists as an ion pair only",
+"Sulphanilic acid; exists as a neutral molecule"],
+"sol":"Aniline first forms anilinium hydrogensulphate, which on heating rearranges to **sulphanilic acid** (4-aminobenzenesulphonic acid). With a basic –NH₂ and a strongly acidic –SO₃H in one molecule, the proton moves to N, so it exists as a **zwitterion** ($\\mathrm{H_3N^+{-}C_6H_4{-}SO_3^-}$)."},
+{"p":"iv","q":"What is the role of pyridine in A → B?","opts":[
+"It removes the acid formed, shifting the equilibrium forward",
+"It acts as the acetylating agent",
+"It is a Lewis acid catalyst",
+"It protects the ring from bromination"],
+"sol":"Acylation releases an acid ($\\mathrm{CH_3COOH}$/HCl). Pyridine, a base, removes it and so **shifts the equilibrium towards the amide**."}
+]},
+{"n":30,"ch":"Carboxylic acids and derivatives","topic":"Kolbe, esters, amides, Hofmann bromamide","stem":"Phenol (A) is carboxylated, and the acid is converted into an amide and degraded to an aminophenol.\n\n- A → B: (i) NaOH (ii) $\\mathrm{CO_2}$, 400 K, 4–7 atm (iii) $\\mathrm{H_3O^+}$\n- B → C: $\\mathrm{CH_3OH}$, conc. $\\mathrm{H_2SO_4}$\n- C → D: $\\mathrm{NH_3}$\n- D → E: $\\mathrm{Br_2}$, NaOH\n- E → F: $\\mathrm{(CH_3CO)_2O}$ (1 eq)",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = salicylic acid, C = methyl salicylate, D = salicylamide, E = 2-aminophenol, F = N-(2-hydroxyphenyl)acetamide",
+"B = salicylic acid, C = methyl salicylate, D = salicylamide, E = 2-hydroxybenzylamine, F = N-(2-hydroxybenzyl)acetamide",
+"B = 4-hydroxybenzoic acid, C = methyl 4-hydroxybenzoate, D = 4-hydroxybenzamide, E = 4-aminophenol, F = paracetamol",
+"B = salicylic acid, C = methyl salicylate, D = salicylamide, E = 2-aminophenol, F = 2-acetamidophenyl acetate"],
+"sol":"- **A → B (Kolbe):** phenoxide attacks the weak electrophile $\\mathrm{CO_2}$; –COO⁻ ends up ortho to –O⁻. Acid gives B = salicylic acid.\n- **B → C:** esterification with methanol: C = methyl salicylate (oil of wintergreen).\n- **C → D:** $\\mathrm{NH_3}$ replaces –OCH₃ (ammonolysis): D = salicylamide.\n- **D → E (Hofmann bromamide):** $\\mathrm{Br_2}$/NaOH turns –CONH₂ into –NH₂, losing the carbonyl carbon: E = 2-aminophenol.\n- **E → F:** with 1 eq acetic anhydride the more nucleophilic N is acetylated: F = N-(2-hydroxyphenyl)acetamide."},
+{"p":"ii","q":"How many moles of $\\mathrm{CH_4}$ are evolved when 1 mol each of B, C and D is treated with excess $\\mathrm{CH_3MgBr}$?","opts":["B: 2, C: 1, D: 3","B: 2, C: 2, D: 2","B: 1, C: 1, D: 2","B: 2, C: 0, D: 3"],
+"sol":"$\\mathrm{CH_3MgBr}$ is a strong base; every acidic H (O–H, N–H) gives one $\\mathrm{CH_4}$.\n- B: –COOH + phenolic –OH = **2**\n- C: ester, only the phenolic –OH = **1** (the ester C=O reacts but gives no $\\mathrm{CH_4}$)\n- D: –OH + two N–H of –CONH₂ = **3**"},
+{"p":"iii","q":"How many moles of NaOH react with 1 mol of B?","type":"integer","val":2,
+"sol":"Both –COOH and the phenolic –OH are acidic enough to react with NaOH, so 1 mol salicylic acid uses **2** mol NaOH. (With $\\mathrm{NaHCO_3}$ only –COOH would react.)"}
+]},
+{"n":31,"ch":"Aldehydes and ketones","topic":"Aldol and Claisen–Schmidt condensations","stem":"Ethanal (A) undergoes aldol condensation, and the unsaturated aldehyde is reduced in two steps.\n\n- A → B: dil. NaOH\n- B → C: Δ\n- C → D: $\\mathrm{NaBH_4}$\n- D → E: $\\mathrm{H_2}$, Pd",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 3-hydroxybutanal, C = but-2-enal, D = but-2-en-1-ol, E = butan-1-ol",
+"B = 3-hydroxybutanal, C = but-2-enal, D = butanal, E = butan-1-ol",
+"B = 3-hydroxybutanal, C = but-3-enal, D = but-3-en-1-ol, E = butan-1-ol",
+"B = 2-hydroxybutanal, C = but-2-enal, D = but-2-en-1-ol, E = butan-2-ol"],
+"sol":"- **A → B:** dil. NaOH forms the enolate, which attacks another ethanal's C=O: B = 3-hydroxybutanal (aldol).\n- **B → C:** heating removes water between α-C and β-OH, giving C=C conjugated with C=O: C = but-2-enal (crotonaldehyde).\n- **C → D:** $\\mathrm{NaBH_4}$ reduces only the polar C=O; C=C stays: D = but-2-en-1-ol.\n- **D → E:** $\\mathrm{H_2}$/Pd saturates the C=C: E = butan-1-ol."},
+{"p":"ii","q":"Integer: How many aldol products (structural) form when ethanal and propanal are heated with dil. NaOH?","type":"integer","val":4,
+"sol":"Both aldehydes have α-H, so each can be enolate donor and acceptor: two self-aldols (ethanal + ethanal, propanal + propanal) and two cross-aldols (ethanal enolate + propanal, propanal enolate + ethanal). Total **4**."},
+{"p":"iii","q":"What do benzaldehyde and acetophenone give with dil. NaOH? Name the reaction.","opts":[
+"1,3-diphenylprop-2-en-1-one (benzalacetophenone); Claisen–Schmidt",
+"benzyl alcohol + benzoic acid; Cannizzaro",
+"1,3-diphenylpropan-1-one; Clemmensen",
+"benzalacetone; Perkin"],
+"sol":"Acetophenone has α-H; benzaldehyde does not, so only acetophenone's enolate forms and attacks benzaldehyde. Dehydration gives the conjugated enone **1,3-diphenylprop-2-en-1-one (benzalacetophenone, chalcone)**. This crossed aldol of an aromatic aldehyde with a ketone is the **Claisen–Schmidt** condensation."},
+{"p":"iv","q":"Integer: How many of these undergo aldol condensation: methanal, ethanal, propanone, benzaldehyde, 2-methylpropanal, 2,2-dimethylpropanal, cyclohexanone?","type":"integer","val":4,
+"sol":"Aldol needs at least one α-H: ethanal, propanone, 2-methylpropanal and cyclohexanone = **4**. Methanal, benzaldehyde and 2,2-dimethylpropanal have no α-H."},
+{"p":"v","q":"What does propanone give in aldol condensation, and on dehydration?","opts":[
+"4-hydroxy-4-methylpentan-2-one; then 4-methylpent-3-en-2-one",
+"3-hydroxybutanal; then but-2-enal",
+"2,2-dimethylpropanoic acid; then no dehydration",
+"4-hydroxypentan-2-one; then pent-3-en-2-one"],
+"sol":"The enolate of acetone adds to a second acetone: $\\mathrm{(CH_3)_2C(OH)CH_2COCH_3}$ = **4-hydroxy-4-methylpentan-2-one** (diacetone alcohol). Dehydration gives the conjugated enone **4-methylpent-3-en-2-one** (mesityl oxide)."}
+]},
+{"n":32,"ch":"Hydrocarbons","topic":"Geometrical isomerism","stem":"Geometrical isomerism.",
+"parts":[
+{"p":"i","q":"Integer: Total geometrical isomers of hepta-2,5-diene?","type":"integer","val":3,
+"sol":"$\\mathrm{CH_3CH{=}CHCH_2CH{=}CHCH_3}$ has two C=C that can each be E or Z, and the two ends are identical. Combinations: EE, ZZ, and EZ (= ZE read from the other end). Total **3**."},
+{"p":"ii","q":"Integer: How many of the following show geometrical isomerism: but-1-ene, but-2-ene, 2-methylpropene, pent-2-ene, 2-methylbut-2-ene?","type":"integer","val":2,
+"sol":"Each C=C carbon needs two different groups. But-1-ene ($\\mathrm{{=}CH_2}$), 2-methylpropene and 2-methylbut-2-ene (two CH₃ on one carbon) fail; but-2-ene and pent-2-ene qualify: **2**."},
+{"p":"iii","q":"Multiple correct: Which show geometrical isomerism?","opts":["$\\mathrm{CH_3CH{=}CHCH_3}$","$\\mathrm{CH_3CH{=}C(CH_3)_2}$","ClCH=CHCl","$\\mathrm{CH_2{=}CHCl}$"],"ans":"AC",
+"sol":"(A) $\\mathrm{CH_3CH{=}CHCH_3}$ ✓ and (C) ClCH=CHCl ✓. (B) has two CH₃ on one carbon; (D) has two H on C-1.\n\nAnswer: **(A), (C)**."},
+{"p":"iv","q":"Assign E/Z to cis-1-chloro-1,2-difluoroethene (the two F atoms cis).","opts":["E","Z","Neither — it has no geometrical isomers","Both E and Z at once"],
+"sol":"On C-1: Cl (Z = 17) > F (9); on C-2: F > H. The two F atoms are cis, so Cl on C-1 is on the opposite side to F on C-2: the higher-priority groups are trans → **E**. ('cis' does not always mean Z.)"},
+{"p":"v","q":"Compare cis- and trans-but-2-ene in (a) dipole moment (b) boiling point (c) melting point.","opts":[
+"(a) cis > trans (b) cis > trans (c) trans > cis",
+"(a) trans > cis (b) trans > cis (c) cis > trans",
+"(a) cis > trans (b) trans > cis (c) trans > cis",
+"(a) cis > trans (b) cis > trans (c) cis > trans"],
+"sol":"(a) In cis the C–CH₃ bond dipoles add; in trans they cancel: **cis > trans**.\n(b) The more polar cis isomer has stronger dipole–dipole attraction: **cis > trans**.\n(c) The symmetrical trans isomer packs better in the crystal: **trans > cis**."}
+]}
+]

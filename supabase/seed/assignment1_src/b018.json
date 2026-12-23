@@ -1,0 +1,130 @@
+[
+{"n":137,"ch":"Carboxylic acids and derivatives","topic":"Perkin reaction; intramolecular Friedel–Crafts","stem":"Benzaldehyde (A) is converted into a bicyclic hydrocarbon through a Perkin reaction and an intramolecular acylation.\n\n- A → B: $\\mathrm{(CH_3CO)_2O}$, $\\mathrm{CH_3COONa}$, Δ\n- B → C: $\\mathrm{H_2}$, Pd/C\n- C → D: $\\mathrm{SOCl_2}$\n- D → E: anhyd. $\\mathrm{AlCl_3}$\n- E → F: Zn–Hg, conc. HCl",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = cinnamic acid, C = 3-phenylpropanoic acid, D = 3-phenylpropanoyl chloride, E = 1-indanone, F = indane",
+"B = cinnamic acid, C = 3-phenylpropanoic acid, D = 3-phenylpropanoyl chloride, E = 1-tetralone, F = tetralin",
+"B = cinnamaldehyde, C = 3-phenylpropanal, D = 3-phenylpropanoyl chloride, E = 1-indanone, F = indane",
+"B = cinnamic acid, C = cyclohexylpropanoic acid, D = acid chloride, E = 1-indanone, F = indene"],
+"sol":"- **A → B (Perkin):** acetate removes an α-H from acetic anhydride; the carbanion adds to the aldehyde; dehydration and hydrolysis give B = (E)-cinnamic acid.\n- **B → C:** $\\mathrm{H_2}$/Pd–C reduces C=C (not the ring or –COOH): C = 3-phenylpropanoic acid.\n- **C → D:** $\\mathrm{SOCl_2}$: D = 3-phenylpropanoyl chloride.\n- **D → E:** $\\mathrm{AlCl_3}$ forms the acylium ion, which attacks the ortho position of its own ring, closing a five-membered ring: E = 1-indanone.\n- **E → F (Clemmensen):** C=O → $\\mathrm{CH_2}$: F = indane."},
+{"p":"ii","q":"Integer: What is the size of the new ring formed in D → E?","type":"integer","val":5,
+"sol":"The C=O carbon, two CH₂ and two ring carbons: **5**."},
+{"p":"iii","q":"What mass of B (M = 148) is obtained from 10.6 g of A at 70% yield?","opts":["10.36 g","14.8 g","7.42 g","10.6 g"],
+"sol":"10.6 / 106 = 0.10 mol; × 0.70 = 0.07 mol × 148 = **10.36 g**."},
+{"p":"iv","q":"Single correct: Which base is used in the Perkin reaction?","opts":["NaOH","NaOEt","sodium salt of the same acid as the anhydride","pyridine"],"ans":"C",
+"sol":"**(C).** The sodium salt of the acid whose anhydride is used (here sodium acetate with acetic anhydride), so no mixed products form."},
+{"p":"v","q":"Integer: How many π bonds are present in E?","type":"integer","val":4,
+"sol":"1-Indanone: benzene ring 3 + C=O 1 = **4**."}
+]},
+{"n":138,"ch":"Hydrocarbons","topic":"Allylic bromination with NBS; cyclopentadienyl anion","stem":"Cyclopentanone (A) is converted into an aromatic ion.\n\n- A → B: $\\mathrm{NaBH_4}$\n- B → C: conc. $\\mathrm{H_2SO_4}$, Δ\n- C → D: NBS, hν\n- D → E: alc. KOH\n- E → F: Na",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = cyclopentanol, C = cyclopentene, D = 3-bromocyclopentene, E = cyclopenta-1,3-diene, F = sodium cyclopentadienide",
+"B = cyclopentanol, C = cyclopentene, D = trans-1,2-dibromocyclopentane, E = cyclopentyne, F = sodium cyclopentynide",
+"B = cyclopentanol, C = cyclopentene, D = 3-bromocyclopentene, E = cyclopentadiene, F = cyclopentadienyl cation",
+"B = cyclopentanol, C = cyclopentyl hydrogensulphate, D = bromocyclopentane, E = cyclopentene, F = sodium cyclopentoxide"],
+"sol":"- **A → B:** $\\mathrm{NaBH_4}$: B = cyclopentanol.\n- **B → C:** acid dehydration: C = cyclopentene.\n- **C → D:** NBS in light keeps $\\mathrm{Br_2}$ at a low concentration, so Br· substitutes the allylic H (resonance-stabilised radical) instead of adding to C=C: D = 3-bromocyclopentene.\n- **D → E:** alc. KOH removes HBr: E = cyclopenta-1,3-diene.\n- **E → F:** the $\\mathrm{CH_2}$ hydrogen is unusually acidic ($\\mathrm{p}K_a$ ≈ 16) because its loss gives an aromatic anion; Na removes it: F = sodium cyclopentadienide."},
+{"p":"ii","q":"Integer: How many of these are aromatic: cyclopentadienyl cation, cyclopentadienyl anion, tropylium ion, cyclooctatetraene, pyrrole, furan, cycloheptatriene?","type":"integer","val":4,
+"sol":"Aromatic: $\\mathrm{C_5H_5^-}$ (6π), $\\mathrm{C_7H_7^+}$ (6π), pyrrole (N lone pair → 6π), furan (one O lone pair → 6π) = **4**. The cyclopentadienyl cation (4π) is anti-aromatic; COT is tub-shaped; cycloheptatriene has an sp³ $\\mathrm{CH_2}$ that breaks the conjugation."}
+]},
+{"n":139,"ch":"Amines","topic":"Hofmann exhaustive methylation; Hinsberg","stem":"Propanenitrile (A) is reduced, and the amine is degraded by Hofmann elimination; the alkene is converted into another amine.\n\n- A → B: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_2O}$\n- B → C: (i) $\\mathrm{CH_3I}$ (excess) (ii) moist $\\mathrm{Ag_2O}$ (iii) Δ\n- C → D: HBr\n- D → E: $\\mathrm{NH_3}$ (excess)\n- E → F: $\\mathrm{C_6H_5SO_2Cl}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = propan-1-amine, C = propene (+ $\\mathrm{(CH_3)_3N}$), D = 2-bromopropane, E = propan-2-amine, F = N-isopropylbenzenesulphonamide",
+"B = propan-1-amine, C = propene, D = 1-bromopropane, E = propan-1-amine, F = N-propylbenzenesulphonamide",
+"B = propan-1-amine, C = N,N,N-trimethylpropan-1-aminium hydroxide, D = —, E = —, F = —",
+"B = propanamide, C = ethene, D = bromoethane, E = ethanamine, F = N-ethylbenzenesulphonamide"],
+"sol":"- **A → B:** $\\mathrm{LiAlH_4}$ adds 4[H] to C≡N: B = propan-1-amine.\n- **B → C (Hofmann elimination):** excess $\\mathrm{CH_3I}$ gives the quaternary salt; moist $\\mathrm{Ag_2O}$ swaps $\\mathrm{I^-}$ for $\\mathrm{OH^-}$; heating makes $\\mathrm{OH^-}$ remove a β-H while $\\mathrm{N(CH_3)_3}$ leaves: C = propene.\n- **C → D:** HBr (Markovnikov): D = 2-bromopropane.\n- **D → E:** excess $\\mathrm{NH_3}$: E = propan-2-amine.\n- **E → F:** F = N-isopropylbenzenesulphonamide."},
+{"p":"ii","q":"Is F soluble in aq. KOH?","opts":["Yes — it has an acidic N–H","No — it has no N–H","Only on boiling","No — sulphonamides never dissolve in base"],
+"sol":"**Yes** — E is a 1° amine, so F still has one N–H, made acidic by the $\\mathrm{SO_2}$ group; KOH converts it into a soluble salt."},
+{"p":"iii","q":"How many amines have the formula $\\mathrm{C_3H_9N}$? Classify them by the Hinsberg test.","opts":[
+"4: two 1° (KOH-soluble), one 2° (insoluble), one 3° (no reaction)",
+"3: one 1°, one 2°, one 3°",
+"4: one 1°, two 2°, one 3°",
+"5: two 1°, two 2°, one 3°"],
+"sol":"**4:** propan-1-amine and propan-2-amine (1°, sulphonamide soluble in KOH); N-methylethanamine (2°, insoluble); trimethylamine (3°, no reaction)."},
+{"p":"iv","q":"Arrange in decreasing basicity in water: $\\mathrm{NH_3}$, $\\mathrm{CH_3NH_2}$, $\\mathrm{(CH_3)_2NH}$, $\\mathrm{(CH_3)_3N}$, $\\mathrm{C_6H_5NH_2}$.","opts":[
+"$\\mathrm{(CH_3)_2NH > CH_3NH_2 > (CH_3)_3N > NH_3 > C_6H_5NH_2}$",
+"$\\mathrm{(CH_3)_3N > (CH_3)_2NH > CH_3NH_2 > NH_3 > C_6H_5NH_2}$",
+"$\\mathrm{CH_3NH_2 > (CH_3)_2NH > (CH_3)_3N > NH_3 > C_6H_5NH_2}$",
+"$\\mathrm{(CH_3)_2NH > (CH_3)_3N > CH_3NH_2 > NH_3 > C_6H_5NH_2}$"],
+"sol":"For methylamines in water, +I, solvation and crowding together give 2° > 1° > 3°; all exceed $\\mathrm{NH_3}$; aniline (lone pair delocalised into the ring) is weakest."}
+]},
+{"n":140,"ch":"Carboxylic acids and derivatives","topic":"Adipic acid; effect of heat on dicarboxylic acids","stem":"Cyclohexene (A) is oxidised to a dicarboxylic acid, which is heated and taken further.\n\n- A → B: hot $\\mathrm{KMnO_4}$, $\\mathrm{H^+}$\n- B → C: $\\mathrm{Ba(OH)_2}$, Δ\n- C → D: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_3O^+}$\n- D → E: conc. $\\mathrm{H_2SO_4}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = adipic acid, C = cyclopentanone, D = 1-methylcyclopentan-1-ol, E = 1-methylcyclopentene",
+"B = adipic acid, C = adipic anhydride, D = 1-methylcyclohexanol, E = 1-methylcyclohexene",
+"B = cyclohexane-1,2-diol, C = cyclohexanone, D = 1-methylcyclohexanol, E = 1-methylcyclohexene",
+"B = adipic acid, C = cyclopentanone, D = cyclopentanol, E = cyclopentene"],
+"sol":"- **A → B:** hot $\\mathrm{KMnO_4}$ cleaves C=C; both CH carbons become –COOH: B = hexanedioic acid (adipic acid).\n- **B → C:** heating with $\\mathrm{Ba(OH)_2}$ gives a cyclic ketone with loss of $\\mathrm{CO_2}$ and $\\mathrm{H_2O}$: C = cyclopentanone.\n- **C → D:** $\\mathrm{CH_3MgBr}$: D = 1-methylcyclopentan-1-ol.\n- **D → E:** dehydration via the 3° cation: E = 1-methylcyclopentene."},
+{"p":"ii","q":"Match the column — on heating: (P) oxalic acid (Q) malonic acid (R) succinic acid (S) adipic acid; (1) cyclic anhydride (2) cyclic ketone (3) HCOOH + $\\mathrm{CO_2}$ (4) $\\mathrm{CH_3COOH + CO_2}$.","opts":["P→3, Q→4, R→1, S→2","P→4, Q→3, R→1, S→2","P→3, Q→4, R→2, S→1","P→1, Q→4, R→3, S→2"],
+"sol":"P oxalic ($\\mathrm{C_2}$) → HCOOH + $\\mathrm{CO_2}$ (3). Q malonic (two COOH on one carbon) → $\\mathrm{CH_3COOH + CO_2}$ (4). R succinic → five-membered cyclic anhydride (1). S adipic → cyclopentanone (2) (Blanc's rule)."},
+{"p":"iii","q":"What mass of C is formed from 14.6 g of B, and what is the percentage loss in mass?","opts":["8.4 g; 42.5%","14.6 g; 0%","8.4 g; 57.5%","12.8 g; 12.3%"],
+"sol":"14.6 / 146 = 0.10 mol adipic acid → 0.10 mol cyclopentanone × 84 = **8.4 g**. Loss = 6.2 g ($\\mathrm{CO_2 + H_2O}$) = 6.2/14.6 × 100 = **42.5%**."},
+{"p":"iv","q":"What volume of 0.1 M NaOH neutralises 1.46 g of B?","opts":["200 mL","100 mL","50 mL","400 mL"],
+"sol":"1.46 / 146 = 0.01 mol of a **dibasic** acid → 0.02 mol NaOH → 0.02 / 0.1 = 0.2 L = **200 mL**."},
+{"p":"v","q":"Integer: How many alkenes (structural) can D give on dehydration?","type":"integer","val":2,
+"sol":"From 1-methylcyclopentan-1-ol: 1-methylcyclopentene (ring C=C) and methylenecyclopentane (exocyclic C=C) = **2**."}
+]},
+{"n":141,"ch":"Aldehydes and ketones","topic":"SeO₂ oxidation; intramolecular Cannizzaro","stem":"Propan-2-ol (A) is dehydrogenated, and the ketone is oxidised at its methyl group.\n\n- A → B: Cu, 573 K\n- B → C: $\\mathrm{SeO_2}$\n- C → D: conc. NaOH, then $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = propanone, C = 2-oxopropanal (methylglyoxal), D = (±)-lactic acid",
+"B = propanone, C = propanedial, D = malonic acid",
+"B = propene, C = propenal, D = acrylic acid",
+"B = propanone, C = 2-oxopropanal, D = pyruvic acid"],
+"sol":"- **A → B:** hot Cu removes $\\mathrm{H_2}$ from the 2° alcohol: B = propanone.\n- **B → C:** $\\mathrm{SeO_2}$ oxidises the CH₃ next to C=O into –CHO: C = 2-oxopropanal (methylglyoxal).\n- **C → D (intramolecular Cannizzaro):** $\\mathrm{OH^-}$ adds to –CHO; a hydride moves within the molecule to the neighbouring ketone C=O. –CHO becomes –COOH and the ketone becomes –CH(OH)–: D = (±)-2-hydroxypropanoic acid (lactic acid)."},
+{"p":"ii","q":"What volume of $\\mathrm{H_2}$ at STP is evolved in A → B from 6.0 g of A?","opts":["2.24 L","1.12 L","4.48 L","22.4 L"],
+"sol":"6.0 / 60 = 0.10 mol propan-2-ol → 0.10 mol $\\mathrm{H_2}$ = **2.24 L**."},
+{"p":"iii","q":"Single correct: $\\mathrm{SeO_2}$ oxidises","opts":["C=O to COOH","the α-CH₃/CH₂ of a carbonyl compound to C=O","alkenes to epoxides","alcohols to acids"],"ans":"B",
+"sol":"**(B).** $\\mathrm{SeO_2}$ converts the α-CH₃/CH₂ of a carbonyl compound into C=O (and allylic C–H into C–OH)."},
+{"p":"iv","q":"Integer: How many of A, B and C give the iodoform test?","type":"integer","val":3,
+"sol":"A (propan-2-ol, $\\mathrm{CH_3CH(OH){-}}$), B (propanone, $\\mathrm{CH_3CO{-}}$) and C (methylglyoxal, $\\mathrm{CH_3CO{-}}$) all qualify: **3**."}
+]},
+{"n":142,"ch":"Carboxylic acids and derivatives","topic":"Silver salt method; Hunsdiecker reaction","stem":"**Paragraph:** 1.81 g of the silver salt B of a monobasic acid A leaves 1.08 g of pure silver on ignition. B is then used in the Hunsdiecker reaction.\n\n- A → B: $\\mathrm{Ag_2O}$\n- B → C: $\\mathrm{Br_2}$, $\\mathrm{CCl_4}$, Δ\n- C → D: Mg, dry ether\n- D → E: (i) $\\mathrm{CO_2}$ (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = silver propanoate, C = bromoethane, D = ethylmagnesium bromide, E = propanoic acid",
+"B = silver ethanoate, C = bromomethane, D = methylmagnesium bromide, E = ethanoic acid",
+"B = silver butanoate, C = 1-bromopropane, D = propylmagnesium bromide, E = butanoic acid",
+"B = silver propanoate, C = 1-bromopropane, D = propylmagnesium bromide, E = butanoic acid"],
+"sol":"From the data (part ii) A has M = 74: propanoic acid.\n- **A → B:** silver propanoate.\n- **B → C (Hunsdiecker):** $\\mathrm{Br_2}$ gives RCOOBr; the O–Br bond breaks homolytically; RCOO· loses $\\mathrm{CO_2}$ to give the ethyl radical, which takes Br: C = bromoethane (one carbon less).\n- **C → D:** D = ethylmagnesium bromide.\n- **D → E:** $\\mathrm{CO_2}$ then acid adds the carbon back: E = propanoic acid."},
+{"p":"ii","q":"Integer: Calculate the molar mass of A from the data.","type":"integer","val":74,
+"sol":"Moles of Ag = 1.08 / 108 = 0.01 = moles of the monobasic silver salt RCOOAg. M(salt) = 1.81 / 0.01 = 181. Replace Ag (108) by H (1): M(A) = 181 − 108 + 1 = **74** (propanoic acid)."},
+{"p":"iii","q":"What is the relationship between E and A?","opts":["Identical","Homologues (E has one carbon more)","Isomers","E has one carbon fewer"],
+"sol":"Hunsdiecker removes one carbon and Grignard + $\\mathrm{CO_2}$ puts one back: E is propanoic acid — **identical** to A."},
+{"p":"iv","q":"Single correct: The intermediate in B → C is a","opts":["carbocation","carbanion","free radical","carbene"],"ans":"C",
+"sol":"**(C) free radical.** The O–Br bond of the acyl hypobromite breaks homolytically; the carboxyl radical loses $\\mathrm{CO_2}$ to give an alkyl radical."},
+{"p":"v","q":"What volume of $\\mathrm{CO_2}$ at STP is released when 0.1 mol of B reacts in B → C?","opts":["2.24 L","1.12 L","4.48 L","22.4 L"],
+"sol":"One $\\mathrm{CO_2}$ per molecule: 0.1 mol × 22.4 = **2.24 L**."}
+]},
+{"n":143,"ch":"Carboxylic acids and derivatives","topic":"Malonic ester synthesis","stem":"Diethyl malonate (A) is alkylated, hydrolysed and decarboxylated.\n\n- A → B: (i) $\\mathrm{C_2H_5ONa}$ (ii) $\\mathrm{C_2H_5Br}$\n- B → C: (i) NaOH (ii) $\\mathrm{H_3O^+}$\n- C → D: Δ\n- D → E: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_2O}$\n- E → F: PCC",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = diethyl 2-ethylmalonate, C = 2-ethylmalonic acid, D = butanoic acid, E = butan-1-ol, F = butanal",
+"B = diethyl 2-ethylmalonate, C = 2-ethylmalonic acid, D = propanoic acid, E = propan-1-ol, F = propanal",
+"B = diethyl 2,2-diethylmalonate, C = 2,2-diethylmalonic acid, D = 2-ethylbutanoic acid, E = 2-ethylbutan-1-ol, F = 2-ethylbutanal",
+"B = diethyl 2-ethylmalonate, C = 2-ethylmalonic acid, D = butanoic acid, E = butanal, F = butanoic acid"],
+"sol":"- **A → B:** the $\\mathrm{CH_2}$ between two C=O is acidic; ethoxide gives a stabilised carbanion, which displaces $\\mathrm{Br^-}$ from bromoethane ($\\mathrm{S_N2}$): B = diethyl 2-ethylmalonate.\n- **B → C:** both esters are hydrolysed: C = 2-ethylpropanedioic acid.\n- **C → D:** a malonic acid loses $\\mathrm{CO_2}$ on mild heating: D = butanoic acid.\n- **D → E:** $\\mathrm{LiAlH_4}$: E = butan-1-ol.\n- **E → F:** PCC: F = butanal."},
+{"p":"ii","q":"Which of E and F give a silver mirror with Tollens' reagent?","opts":["F only","E only","both","neither"],
+"sol":"Only the aldehyde: **F (butanal)**. Alcohols do not reduce Tollens' reagent."}
+]},
+{"n":144,"ch":"Hydrocarbons","topic":"Stereospecific halohydrin → epoxide → diol","stem":"But-2-yne (A) is reduced, and the alkene is converted into a diol through a halohydrin and an epoxide.\n\n- A → B: Na, liq. $\\mathrm{NH_3}$\n- B → C: $\\mathrm{Br_2}$, $\\mathrm{H_2O}$\n- C → D: NaOH\n- D → E: $\\mathrm{H_3O^+}$\n- E → F: $\\mathrm{HIO_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = (E)-but-2-ene, C = (2R*,3S*)-3-bromobutan-2-ol, D = trans-2,3-dimethyloxirane, E = meso-butane-2,3-diol, F = ethanal (2 mol)",
+"B = (Z)-but-2-ene, C = (2R*,3R*)-3-bromobutan-2-ol, D = cis-2,3-dimethyloxirane, E = (±)-butane-2,3-diol, F = ethanal (2 mol)",
+"B = (E)-but-2-ene, C = 2,3-dibromobutane, D = but-2-yne, E = butan-2-one, F = ethanoic acid",
+"B = (E)-but-2-ene, C = (2R*,3S*)-3-bromobutan-2-ol, D = trans-2,3-dimethyloxirane, E = (±)-butane-2,3-diol, F = ethanal (2 mol)"],
+"sol":"- **A → B:** Na/liq. $\\mathrm{NH_3}$ adds the two H from opposite sides: B = (E)-but-2-ene.\n- **B → C:** $\\mathrm{Br_2}$ forms the bromonium ion; water opens it from the back face, so Br and OH end up anti: C = (2R*,3S*)-3-bromobutan-2-ol (racemic).\n- **C → D:** NaOH removes the O–H proton; O⁻ attacks the C–Br carbon from the back (intramolecular $\\mathrm{S_N2}$): D = trans-2,3-dimethyloxirane.\n- **D → E:** $\\mathrm{H_3O^+}$ protonates the epoxide; water attacks from the opposite face (inversion). Overall anti addition of two OH to a trans alkene → E = **meso**-butane-2,3-diol.\n- **E → F:** $\\mathrm{HIO_4}$ cleaves the C–C between the two –OH: F = 2 mol ethanal."},
+{"p":"ii","q":"Integer: How many stereoisomers of C are formed?","type":"integer","val":2,
+"sol":"Anti addition to the trans alkene gives one diastereomer, (2R*,3S*), formed as a racemic pair: **2**."},
+{"p":"iii","q":"Is D chiral? Is the D obtained optically active?","opts":["Chiral; not optically active (racemic)","Achiral (meso); not optically active","Chiral; optically active","Achiral; optically active"],
+"sol":"trans-2,3-Dimethyloxirane has a $\\mathrm{C_2}$ axis but no mirror plane — **chiral**. It is formed from racemic C, so the product is **racemic (not optically active)**."},
+{"p":"iv","q":"Is E optically active?","opts":["No — it is meso","Yes — it is the (R,R) isomer","No — it is racemic (±)","Yes — it is the (S,S) isomer"],
+"sol":"**No — E is meso**-butane-2,3-diol (internal mirror plane), from anti addition of two OH to a trans alkene."},
+{"p":"v","q":"What would be obtained at the E stage if (Z)-but-2-ene were used?","opts":["(±)-butane-2,3-diol","meso-butane-2,3-diol","butan-2-one","cis-2,3-dimethyloxirane"],
+"sol":"Anti addition to a **cis** alkene gives the chiral pair: **(±)-butane-2,3-diol**."}
+]}
+]

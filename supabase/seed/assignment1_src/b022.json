@@ -1,0 +1,124 @@
+[
+{"n":169,"ch":"Aldehydes and ketones","topic":"Benzal chloride → cinnamyl alcohol","stem":"Toluene (A) is chlorinated in sunlight, and the product is converted into an unsaturated alcohol.\n\n- A → B: $\\mathrm{Cl_2}$ (2 eq), hν\n- B → C: $\\mathrm{H_2O}$, 373 K\n- C → D: $\\mathrm{CH_3CHO}$, dil. NaOH, Δ\n- D → E: $\\mathrm{NaBH_4}$\n- E → F: $\\mathrm{H_2}$, Pd/C",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = benzal chloride, C = benzaldehyde, D = cinnamaldehyde, E = cinnamyl alcohol, F = 3-phenylpropan-1-ol",
+"B = benzyl chloride, C = benzyl alcohol, D = 3-phenylpropanal, E = 3-phenylpropan-1-ol, F = propylbenzene",
+"B = benzal chloride, C = benzaldehyde, D = cinnamaldehyde, E = 3-phenylpropanal, F = 3-phenylpropan-1-ol",
+"B = benzotrichloride, C = benzoic acid, D = cinnamic acid, E = cinnamyl alcohol, F = 3-phenylpropan-1-ol"],
+"sol":"- **A → B:** light gives Cl· radicals, which substitute benzylic H twice: B = benzal chloride.\n- **B → C:** hydrolysis: –CHCl₂ → gem-diol → –CHO: C = benzaldehyde.\n- **C → D (Claisen–Schmidt):** ethanal's enolate attacks benzaldehyde; dehydration gives the conjugated enal: D = cinnamaldehyde.\n- **D → E:** $\\mathrm{NaBH_4}$ reduces only C=O: E = cinnamyl alcohol.\n- **E → F:** $\\mathrm{H_2}$/Pd–C saturates C=C: F = 3-phenylpropan-1-ol."},
+{"p":"ii","q":"What does A give with $\\mathrm{Cl_2}$ in the presence of $\\mathrm{FeCl_3}$?","opts":["2- and 4-chlorotoluene","benzyl chloride","3-chlorotoluene","benzal chloride"],
+"sol":"$\\mathrm{FeCl_3}$ makes $\\mathrm{Cl^+}$ for ring substitution; –CH₃ directs o/p: **2- and 4-chlorotoluene**."},
+{"p":"iii","q":"What does C give with conc. NaOH?","opts":["benzyl alcohol + sodium benzoate","cinnamaldehyde","benzoin","no reaction"],
+"sol":"Benzaldehyde has no α-H: **Cannizzaro** — benzyl alcohol + sodium benzoate."}
+]},
+{"n":170,"ch":"Hydrocarbons","topic":"Vicinal dihalide → alkyne → trans alkene","stem":"Propene (A) is converted into a vicinal dichloride, from which an alkyne is made with sodamide.\n\n- A → B: $\\mathrm{Cl_2}$\n- B → C: $\\mathrm{NaNH_2}$ (excess)\n- C → D: $\\mathrm{C_2H_5Br}$\n- D → E: Na, liq. $\\mathrm{NH_3}$\n- E → F: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 1,2-dichloropropane, C = sodium propynide, D = pent-2-yne, E = (E)-pent-2-ene, F = propanal + ethanal",
+"B = 1,2-dichloropropane, C = propyne, D = 2-bromopropane, E = propane, F = —",
+"B = 1,2-dichloropropane, C = sodium propynide, D = pent-1-yne, E = pent-1-ene, F = butanal + methanal",
+"B = 1,2-dichloropropane, C = sodium propynide, D = pent-2-yne, E = (Z)-pent-2-ene, F = propanal + ethanal"],
+"sol":"- **A → B:** $\\mathrm{Cl_2}$ adds across C=C: B = 1,2-dichloropropane.\n- **B → C:** $\\mathrm{NaNH_2}$ removes two HCl (two E2 steps) to give propyne; a third $\\mathrm{NaNH_2}$ removes the terminal ≡C–H: C = sodium propynide.\n- **C → D:** the acetylide displaces $\\mathrm{Br^-}$ from bromoethane ($\\mathrm{S_N2}$): D = pent-2-yne.\n- **D → E:** Na/liq. $\\mathrm{NH_3}$ adds H atoms from opposite sides: E = (E)-pent-2-ene.\n- **E → F:** ozonolysis: propanal + ethanal."},
+{"p":"ii","q":"Integer: How many moles of $\\mathrm{NaNH_2}$ are consumed per mole of B?","type":"integer","val":3,
+"sol":"Two for the two HCl eliminations + one to deprotonate the terminal alkyne = **3**."},
+{"p":"iii","q":"Integer: How many moles of $\\mathrm{NaNH_2}$ would 1,2-dichloroethane consume under the same conditions?","type":"integer","val":4,
+"sol":"Two for the eliminations; ethyne then has **two** acidic H, so NaC≡CNa forms (2 more): **4**."},
+{"p":"iv","q":"What mass of $\\mathrm{NaNH_2}$ (M = 39) is needed for 11.3 g of B?","opts":["11.7 g","3.9 g","7.8 g","15.6 g"],
+"sol":"M(1,2-dichloropropane) = 113: 11.3 g = 0.1 mol → 0.3 mol $\\mathrm{NaNH_2}$ × 39 = **11.7 g**."},
+{"p":"v","q":"What would D give with $\\mathrm{H_2}$, Pd/$\\mathrm{BaSO_4}$, quinoline?","opts":["(Z)-pent-2-ene","(E)-pent-2-ene","pentane","pent-1-ene"],
+"sol":"Lindlar adds $\\mathrm{H_2}$ syn: **(Z)-pent-2-ene**."}
+]},
+{"n":171,"ch":"Aldehydes and ketones","topic":"Syn dihydroxylation, periodate cleavage, intramolecular aldol","stem":"Cyclohexene (A) is dihydroxylated, cleaved and recyclised.\n\n- A → B: cold dil. $\\mathrm{KMnO_4}$\n- B → C: $\\mathrm{HIO_4}$\n- C → D: dil. NaOH, Δ\n- D → E: $\\mathrm{NaBH_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = cis-cyclohexane-1,2-diol, C = hexanedial, D = cyclopent-1-ene-1-carbaldehyde, E = (cyclopent-1-en-1-yl)methanol",
+"B = trans-cyclohexane-1,2-diol, C = hexanedioic acid, D = cyclopentanone, E = cyclopentanol",
+"B = cis-cyclohexane-1,2-diol, C = cyclohexane-1,2-dione, D = —, E = —",
+"B = cis-cyclohexane-1,2-diol, C = hexanedial, D = cyclohex-1-ene-1-carbaldehyde, E = (cyclohex-1-en-1-yl)methanol"],
+"sol":"- **A → B:** cold dilute $\\mathrm{KMnO_4}$ adds two –OH from the same face: B = cis-cyclohexane-1,2-diol.\n- **B → C:** $\\mathrm{HIO_4}$ cuts the C–C between the –OH carbons, opening the ring: C = hexanedial.\n- **C → D:** the C-2 enolate attacks the C-6 –CHO, forming a five-membered ring; dehydration: D = cyclopent-1-ene-1-carbaldehyde.\n- **D → E:** $\\mathrm{NaBH_4}$ reduces only C=O: E = (cyclopent-1-en-1-yl)methanol."},
+{"p":"ii","q":"How many moles of $\\mathrm{HIO_4}$ are consumed per mole of B?","type":"integer","val":1,
+"sol":"One vicinal C–C bond is cleaved: **1**."},
+{"p":"iii","q":"How is the trans-diol obtained from A?","opts":["(i) a peroxy acid (m-CPBA) (ii) $\\mathrm{H_3O^+}$","$\\mathrm{OsO_4}$, then $\\mathrm{NaHSO_3}$","cold dilute $\\mathrm{KMnO_4}$","$\\mathrm{O_3}$, then Zn/$\\mathrm{H_2O}$"],
+"sol":"Epoxidation (m-CPBA) followed by acid-catalysed ring opening: water attacks from the face opposite the epoxide O, so the two –OH end up **trans** (anti dihydroxylation). $\\mathrm{OsO_4}$ and $\\mathrm{KMnO_4}$ give cis."}
+]},
+{"n":172,"ch":"Carboxylic acids and derivatives","topic":"Ester + excess Grignard; Beckmann rearrangement","stem":"Ethyl ethanoate (A) reacts with excess phenylmagnesium bromide, and the alcohol is converted into an amide by a rearrangement.\n\n- A → B: (i) $\\mathrm{C_6H_5MgBr}$ (excess) (ii) $\\mathrm{H_3O^+}$\n- B → C: conc. $\\mathrm{H_2SO_4}$, Δ\n- C → D: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$\n- D → E: $\\mathrm{NH_2OH}$\n- E → F: conc. $\\mathrm{H_2SO_4}$\n- F → G: $\\mathrm{H_3O^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = 1,1-diphenylethanol, C = 1,1-diphenylethene, D = benzophenone (+ HCHO), E = benzophenone oxime, F = benzanilide, G = benzoic acid (+ aniline)",
+"B = acetophenone, C = styrene, D = benzaldehyde, E = benzaldoxime, F = benzamide, G = benzoic acid",
+"B = 1,1-diphenylethanol, C = 1,1-diphenylethene, D = benzophenone, E = benzophenone oxime, F = benzophenone imine, G = benzophenone",
+"B = triphenylmethanol, C = triphenylmethane, D = —, E = —, F = —, G = —"],
+"sol":"- **A → B:** the first PhMgBr replaces –OC₂H₅, giving acetophenone, which takes a second PhMgBr: B = 1,1-diphenylethanol.\n- **B → C:** 3° benzylic cation → loss of $\\mathrm{H^+}$: C = 1,1-diphenylethene.\n- **C → D:** ozonolysis: D = benzophenone + HCHO.\n- **D → E:** E = benzophenone oxime.\n- **E → F (Beckmann):** conc. $\\mathrm{H_2SO_4}$ makes –OH leave; the group anti to it moves from C to N; water adds and tautomerisation gives the amide: F = N-phenylbenzamide (benzanilide).\n- **F → G:** amide hydrolysis: G = benzoic acid (+ aniline)."},
+{"p":"ii","q":"How many moles of $\\mathrm{C_6H_5MgBr}$ are consumed per mole of A?","type":"integer","val":2,
+"sol":"One to replace –OC₂H₅ (giving the ketone) and one to add to the ketone: **2**."},
+{"p":"iii","q":"What would ethyl methanoate give with excess $\\mathrm{C_6H_5MgBr}$?","opts":["diphenylmethanol (2°)","triphenylmethanol (3°)","benzaldehyde","benzyl alcohol (1°)"],
+"sol":"HCOOEt → benzaldehyde (first PhMgBr) → diphenylmethanol after the second: a **2° alcohol** (formate esters give 2° alcohols, other esters 3°)."},
+{"p":"iv","q":"Does C show geometrical isomerism?","opts":["No — one alkene carbon carries two phenyls, the other two H","Yes — E and Z","Yes — because of the phenyl rings","Only at low temperature"],
+"sol":"**No.** In $\\mathrm{Ph_2C{=}CH_2}$ each alkene carbon carries two identical groups."},
+{"p":"v","q":"In the Beckmann step which group migrates?","opts":["the group anti to –OH","the group syn to –OH","the smaller group","the hydrogen on N"],
+"sol":"The group **anti (trans) to the leaving –OH** migrates to N. In benzophenone oxime both groups are phenyl, so the product is benzanilide either way."}
+]},
+{"n":173,"ch":"Aldehydes and ketones","topic":"Tiffeneau–Demjanov ring expansion; Beckmann","stem":"Cyclohexanone (A) is converted into a ring-enlarged ketone by a diazotisation route.\n\n- A → B: HCN (NaCN, $\\mathrm{H^+}$)\n- B → C: (i) $\\mathrm{LiAlH_4}$ (ii) $\\mathrm{H_2O}$\n- C → D: $\\mathrm{HNO_2}$ ($\\mathrm{NaNO_2}$, HCl)\n- D → E: $\\mathrm{NH_2OH}$\n- E → F: conc. $\\mathrm{H_2SO_4}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = cyclohexanone cyanohydrin, C = 1-(aminomethyl)cyclohexan-1-ol, D = cycloheptanone, E = cycloheptanone oxime, F = azocan-2-one (8-membered lactam)",
+"B = cyclohexanone cyanohydrin, C = cyclohexylmethanamine, D = cyclohexylmethanol, E = —, F = —",
+"B = cyclohexanone cyanohydrin, C = 1-(aminomethyl)cyclohexan-1-ol, D = cyclohexanecarbaldehyde, E = its oxime, F = cyclohexanecarboxamide",
+"B = cyclohexanone cyanohydrin, C = 1-(aminomethyl)cyclohexan-1-ol, D = cycloheptanone, E = cycloheptanone oxime, F = caprolactam (7-membered)"],
+"sol":"- **A → B:** $\\mathrm{CN^-}$ adds to C=O: B = 1-hydroxycyclohexane-1-carbonitrile.\n- **B → C:** $\\mathrm{LiAlH_4}$ reduces –C≡N to –CH₂NH₂: C = 1-(aminomethyl)cyclohexan-1-ol.\n- **C → D (ring expansion):** $\\mathrm{HNO_2}$ diazotises the 1° amine; $\\mathrm{N_2}$ leaves, giving a 1° cation. A ring C–C bond moves to it (ring grows 6 → 7) and the charge lands on the carbon bearing –OH, which becomes C=O: D = cycloheptanone.\n- **D → E:** E = cycloheptanone oxime.\n- **E → F (Beckmann):** a ring C–C bond moves to N, inserting N into the ring: F = azocan-2-one (an 8-membered lactam)."},
+{"p":"ii","q":"What volume of $\\mathrm{N_2}$ at STP is released from 12.9 g of C?","opts":["2.24 L","1.12 L","4.48 L","12.9 L"],
+"sol":"M(C, $\\mathrm{C_7H_{15}NO}$) = 129: 12.9 g = 0.1 mol → 0.1 mol $\\mathrm{N_2}$ = **2.24 L**."},
+{"p":"iii","q":"Integer: What is the ring size of F?","type":"integer","val":8,
+"sol":"Cycloheptanone has a 7-membered ring; Beckmann inserts N: **8**."},
+{"p":"iv","q":"Single correct: How many moles of $\\mathrm{LiAlH_4}$ are needed per mole of B?","opts":["1/4","1/2","3/4","1"],"ans":"C",
+"sol":"**(C) 3/4.** Reducing –C≡N to –CH₂NH₂ needs 2 hydrides (the other two H come from water in work-up), and the acidic O–H destroys 1 more hydride: 3 hydrides = 3/4 mol $\\mathrm{LiAlH_4}$ (4 hydrides each)."}
+]},
+{"n":174,"ch":"Hydrocarbons","topic":"1,2-Methyl shift in HCl addition; aldol; haloform","stem":"3,3-Dimethylbut-1-ene (A) is treated with HCl, and the product is taken through the steps below.\n\n- A → B: HCl\n- B → C: alc. KOH, Δ\n- C → D: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$\n- D → E: $\\mathrm{Ba(OH)_2}$\n- E → F: (i) $\\mathrm{I_2}$/NaOH (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 2-chloro-2,3-dimethylbutane, C = 2,3-dimethylbut-2-ene, D = propanone (2 mol), E = diacetone alcohol, F = 3-hydroxy-3-methylbutanoic acid",
+"B = 3-chloro-2,2-dimethylbutane, C = 3,3-dimethylbut-1-ene, D = 2,2-dimethylpropanal + HCHO, E = —, F = —",
+"B = 2-chloro-2,3-dimethylbutane, C = 2,3-dimethylbut-1-ene, D = 3-methylbutan-2-one + HCHO, E = —, F = 2-methylpropanoic acid",
+"B = 1-chloro-3,3-dimethylbutane, C = 3,3-dimethylbut-1-ene, D = 2,2-dimethylpropanal, E = —, F = —"],
+"sol":"- **A → B:** $\\mathrm{H^+}$ adds to C-1, giving a 2° cation next to a quaternary carbon. A CH₃ moves over (1,2-methyl shift) to form the 3° cation, which takes $\\mathrm{Cl^-}$: B = 2-chloro-2,3-dimethylbutane.\n- **B → C:** Saytzeff: the tetrasubstituted alkene C = 2,3-dimethylbut-2-ene.\n- **C → D:** ozonolysis of the symmetric alkene: 2 mol propanone.\n- **D → E:** $\\mathrm{Ba(OH)_2}$ aldol: E = 4-hydroxy-4-methylpentan-2-one.\n- **E → F (haloform):** $\\mathrm{CH_3CO{-}}$ → –COOH: F = 3-hydroxy-3-methylbutanoic acid."},
+{"p":"ii","q":"How many 1,2-shifts occur in A → B?","opts":["1 (a 1,2-methyl shift)","1 (a 1,2-hydride shift)","2","0"],
+"sol":"**1** — a **1,2-methyl shift** turns the 2° cation into the 3° cation."},
+{"p":"iii","q":"Does C show geometrical isomerism?","opts":["No","Yes","Only the E isomer exists","Only the Z isomer exists"],
+"sol":"**No.** In $\\mathrm{(CH_3)_2C{=}C(CH_3)_2}$ each alkene carbon carries two identical CH₃ groups."},
+{"p":"iv","q":"What is formed when E is heated (loss of water)?","opts":["4-methylpent-3-en-2-one (mesityl oxide)","4-methylpent-4-en-2-one only","propanone (retro-aldol)","2-methylpent-2-enal"],
+"sol":"Dehydration gives the conjugated enone **4-methylpent-3-en-2-one (mesityl oxide)**."}
+]},
+{"n":175,"ch":"Aldehydes and ketones","topic":"Intramolecular Cannizzaro; phthalide","stem":"o-Xylene (A) is chlorinated in sunlight, and the product is converted into a lactone.\n\n- A → B: $\\mathrm{Cl_2}$ (4 eq), hν\n- B → C: $\\mathrm{H_2O}$, Δ\n- C → D: (i) conc. NaOH (ii) $\\mathrm{H_3O^+}$\n- D → E: Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 1,2-bis(dichloromethyl)benzene, C = phthalaldehyde, D = 2-(hydroxymethyl)benzoic acid, E = phthalide",
+"B = 1,2-bis(chloromethyl)benzene, C = 1,2-benzenedimethanol, D = phthalic acid, E = phthalic anhydride",
+"B = 1,2-bis(dichloromethyl)benzene, C = phthalaldehyde, D = phthalic acid, E = phthalic anhydride",
+"B = 3,4,5,6-tetrachloro-o-xylene, C = —, D = —, E = —"],
+"sol":"- **A → B:** $\\mathrm{Cl_2}$/light substitutes two H on each CH₃: B = 1,2-bis(dichloromethyl)benzene.\n- **B → C:** each –CHCl₂ is hydrolysed to –CHO: C = benzene-1,2-dicarbaldehyde (phthalaldehyde).\n- **C → D (intramolecular Cannizzaro):** $\\mathrm{OH^-}$ adds to one –CHO, which passes a hydride to the neighbouring –CHO: D = 2-(hydroxymethyl)benzoic acid.\n- **D → E:** –CH₂OH and –COOH on neighbouring groups form a five-membered cyclic ester on heating: E = phthalide."},
+{"p":"ii","q":"In the Cannizzaro step, which groups are oxidised and reduced?","opts":["one –CHO → –COO⁻ (oxidised), the other → –CH₂OH (reduced)","both –CHO → –COO⁻","both –CHO → –CH₂OH","the ring is oxidised"],
+"sol":"It is a disproportionation within one molecule: **one –CHO is oxidised to –COO⁻, the other reduced to –CH₂OH**."},
+{"p":"iii","q":"What type of compound is E?","opts":["γ-lactone (cyclic ester)","cyclic anhydride","cyclic ether","lactam"],
+"sol":"Phthalide is a five-membered cyclic ester: a **γ-lactone**."},
+{"p":"iv","q":"What does E give with hot aq. NaOH?","opts":["sodium 2-(hydroxymethyl)benzoate","sodium phthalate","phthalaldehyde","benzyl alcohol"],
+"sol":"Base opens the lactone (saponification): **sodium 2-(hydroxymethyl)benzoate**."}
+]},
+{"n":176,"ch":"Amines","topic":"Schmidt reaction; carbylamine; Hinsberg","stem":"Cyclohexanecarboxylic acid (A) is converted into an amine by the Schmidt reaction, and the amine is characterised.\n\n- A → B: $\\mathrm{HN_3}$, conc. $\\mathrm{H_2SO_4}$\n- B → C: $\\mathrm{CHCl_3}$, KOH, Δ\n- C → D: $\\mathrm{H_2}$, Pt\n- D → E: $\\mathrm{C_6H_5SO_2Cl}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = cyclohexanamine, C = cyclohexyl isocyanide, D = N-methylcyclohexanamine, E = N-cyclohexyl-N-methylbenzenesulphonamide",
+"B = cyclohexanecarboxamide, C = cyclohexanecarbonitrile, D = cyclohexylmethanamine, E = N-(cyclohexylmethyl)benzenesulphonamide",
+"B = cyclohexanamine, C = cyclohexanecarbonitrile, D = cyclohexylmethanamine, E = N-(cyclohexylmethyl)benzenesulphonamide",
+"B = cyclohexylmethanamine, C = cyclohexylmethyl isocyanide, D = N-methyl-cyclohexylmethanamine, E = sulphonamide"],
+"sol":"- **A → B (Schmidt):** $\\mathrm{HN_3}$ attacks the protonated acid; as $\\mathrm{N_2}$ leaves, the cyclohexyl group moves from C to N, giving an isocyanate; water hydrolyses it to the amine + $\\mathrm{CO_2}$: B = cyclohexanamine (one carbon less).\n- **B → C (carbylamine):** C = cyclohexyl isocyanide.\n- **C → D:** $\\mathrm{H_2}$/Pt reduces –N≡C to –NH–CH₃: D = N-methylcyclohexanamine (2°).\n- **D → E:** Hinsberg's reagent: E = N-cyclohexyl-N-methylbenzenesulphonamide."},
+{"p":"ii","q":"What total volume of gas at STP is evolved in A → B from 12.8 g of A?","opts":["4.48 L","2.24 L","1.12 L","6.72 L"],
+"sol":"12.8 / 128 = 0.1 mol A → 0.1 mol $\\mathrm{N_2}$ + 0.1 mol $\\mathrm{CO_2}$ = 0.2 × 22.4 = **4.48 L**."},
+{"p":"iii","q":"Single correct: E is","opts":["soluble in KOH","insoluble in KOH","a gas","not formed"],"ans":"B",
+"sol":"**(B).** D is a 2° amine, so E has no N–H and cannot form a salt with KOH."},
+{"p":"iv","q":"What does acetophenone give with $\\mathrm{HN_3/H_2SO_4}$?","opts":["N-phenylethanamide (acetanilide)","N-methylbenzamide","aniline + acetic acid directly","benzonitrile"],
+"sol":"With a ketone, the Schmidt reaction inserts NH next to C=O; the group with higher migratory aptitude (phenyl) moves to N: **N-phenylethanamide (acetanilide)**."},
+{"p":"v","q":"Integer: How many carbon atoms are lost in A → B?","type":"integer","val":1,
+"sol":"The carboxyl carbon leaves as $\\mathrm{CO_2}$: **1**."}
+]}
+]

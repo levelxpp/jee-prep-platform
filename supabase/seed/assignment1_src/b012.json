@@ -1,0 +1,126 @@
+[
+{"n":89,"ch":"Amines","topic":"Haloform, carbylamine, Hinsberg","stem":"Propanone (A) is converted into chloroform, which is used to make an isocyanide; the reduced product is tested with Hinsberg's reagent.\n\n- A → B: $\\mathrm{Cl_2}$, NaOH (bleaching powder)\n- B → C: $\\mathrm{C_6H_5NH_2}$, alc. KOH, Δ\n- C → D: $\\mathrm{H_2}$, Pt\n- D → E: $\\mathrm{C_6H_5SO_2Cl}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = chloroform, C = phenyl isocyanide, D = N-methylaniline, E = N-methyl-N-phenylbenzenesulphonamide",
+"B = chloroform, C = benzonitrile, D = benzylamine, E = N-benzylbenzenesulphonamide",
+"B = 1,1,1-trichloropropanone, C = phenyl isocyanide, D = aniline, E = N-phenylbenzenesulphonamide",
+"B = chloroform, C = phenyl isocyanide, D = N-methylaniline, E = no reaction"],
+"sol":"- **A → B (haloform):** bleaching powder chlorinates all three α-H of the CH₃ group; $\\mathrm{OH^-}$ cleaves off $\\mathrm{CCl_3^-}$, which takes $\\mathrm{H^+}$: B = chloroform (+ acetate).\n- **B → C (carbylamine):** $\\mathrm{CHCl_3}$ + alc. KOH gives :CCl₂, which reacts with the 1° amine: C = phenyl isocyanide.\n- **C → D:** $\\mathrm{H_2}$/Pt adds $\\mathrm{H_2}$ twice across –N≡C, giving –NH–CH₃: D = N-methylaniline (2°).\n- **D → E:** benzenesulphonyl chloride reacts with the N–H: E = N-methyl-N-phenylbenzenesulphonamide."},
+{"p":"ii","q":"Reduction of an isocyanide gives a 2° amine. What does reduction of a nitrile give?","opts":["a 1° amine","a 2° amine","a 3° amine","an aldehyde"],
+"sol":"$\\mathrm{RC{\\equiv}N + 4[H] → RCH_2NH_2}$: a **1° amine**. The isocyanide R–N≡C puts the new carbon on N, so it gives the 2° amine."},
+{"p":"iii","q":"Is E soluble in aqueous NaOH?","opts":["No — it has no H on N","Yes — it forms a sodium salt","Yes — sulphonamides always dissolve in alkali","Only on heating"],
+"sol":"**No.** E has no H on N (it came from a 2° amine), so it cannot form a salt with alkali. (The sulphonamide of a 1° amine would dissolve.)"},
+{"p":"iv","q":"Does D give the carbylamine test?","opts":["No — it is a 2° amine","Yes — it is an amine","Yes — it gives methyl isocyanide","Only with excess chloroform"],
+"sol":"**No.** The carbylamine test is given only by **1°** amines; D (N-methylaniline) is 2°."}
+]},
+{"n":90,"ch":"Aldehydes and ketones","topic":"Cannizzaro; deuterium labelling; benzyl cyanide","stem":"**Paragraph:** 21.2 g of benzaldehyde, made from toluene, undergoes Cannizzaro reaction, and one product is extended by one carbon.\n\n- A → B: $\\mathrm{Cl_2}$ (2 eq), hν\n- B → C: $\\mathrm{H_2O}$, 373 K\n- C → D: conc. NaOH\n- D → E: $\\mathrm{SOCl_2}$\n- E → F: KCN\n- F → G: $\\mathrm{H_3O^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = benzal chloride, C = benzaldehyde, D = benzyl alcohol (+ sodium benzoate), E = benzyl chloride, F = benzyl cyanide, G = phenylacetic acid",
+"B = benzal chloride, C = benzaldehyde, D = sodium benzoate, E = benzoyl chloride, F = benzoyl cyanide, G = phenylglyoxylic acid",
+"B = benzyl chloride, C = benzyl alcohol, D = sodium benzylate, E = benzyl chloride, F = benzyl isocyanide, G = N-benzylformamide",
+"B = benzal chloride, C = benzaldehyde, D = benzyl alcohol, E = chlorobenzene, F = benzonitrile, G = benzoic acid"],
+"sol":"- **A → B:** $\\mathrm{Cl_2}$ in light substitutes the benzylic H; 2 eq give B = benzal chloride.\n- **B → C:** hydrolysis gives a gem-diol, which loses water: C = benzaldehyde.\n- **C → D (Cannizzaro):** no α-H, so half becomes D = benzyl alcohol and half sodium benzoate.\n- **D → E:** $\\mathrm{SOCl_2}$ (gaseous by-products): E = benzyl chloride.\n- **E → F:** $\\mathrm{CN^-}$ displaces Cl ($\\mathrm{S_N2}$, fast at a benzylic carbon): F = benzyl cyanide.\n- **F → G:** acid hydrolysis: G = phenylacetic acid."},
+{"p":"ii","q":"What is the maximum mass of D obtainable?","opts":["10.8 g","21.6 g","5.4 g","12.2 g"],
+"sol":"21.2 g ÷ 106 = 0.20 mol benzaldehyde. Cannizzaro turns only **half** into the alcohol: 0.10 mol × 108 = **10.8 g**."},
+{"p":"iii","q":"Single correct: If $\\mathrm{C_6H_5CDO}$ is used in C → D (in $\\mathrm{H_2O}$), D is:","opts":["$\\mathrm{C_6H_5CH_2OH}$","$\\mathrm{C_6H_5CHDOH}$","$\\mathrm{C_6H_5CD_2OH}$","$\\mathrm{C_6H_5CH_2OD}$"],"ans":"C",
+"sol":"**(C).** In Cannizzaro the hydride is transferred directly from one aldehyde carbon to the other — here it is a deuteride. The acceptor already carries D, so it becomes $\\mathrm{C_6H_5CD_2O^-}$; the O–H hydrogen comes from water: $\\mathrm{C_6H_5CD_2OH}$."},
+{"p":"iv","q":"In a crossed Cannizzaro between C and HCHO, which is oxidised?","opts":["HCHO (to formate)","C (to benzoate)","Both equally","Neither — they undergo aldol"],
+"sol":"**HCHO** is the most reactive aldehyde, so $\\mathrm{OH^-}$ adds to it and it becomes the hydride donor — it is oxidised to formate, while benzaldehyde is reduced to benzyl alcohol."}
+]},
+{"n":91,"ch":"Hydrocarbons","topic":"Hydroboration, Clemmensen, radical bromination, Hofmann elimination","stem":"2-Methylpent-2-ene (A) is converted into a methyl ketone. Each step gives the major product.\n\n- A → B: (i) $\\mathrm{B_2H_6}$ (ii) $\\mathrm{H_2O_2/OH^-}$\n- B → C: PCC\n- C → D: Zn–Hg, conc. HCl\n- D → E: $\\mathrm{Br_2}$, hν\n- E → F: $\\mathrm{(CH_3)_3COK}$, Δ\n- F → G: (i) $\\mathrm{O_3}$ (ii) Zn/$\\mathrm{H_2O}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = 2-methylpentan-3-ol, C = 2-methylpentan-3-one, D = 2-methylpentane, E = 2-bromo-2-methylpentane, F = 2-methylpent-1-ene, G = pentan-2-one (+ HCHO)",
+"B = 2-methylpentan-2-ol, C = no reaction, D = 2-methylpentane, E = 2-bromo-2-methylpentane, F = 2-methylpent-2-ene, G = propanone + propanal",
+"B = 2-methylpentan-3-ol, C = 2-methylpentan-3-one, D = 2-methylpentane, E = 1-bromo-2-methylpentane, F = 2-methylpent-1-ene, G = pentan-2-one",
+"B = 2-methylpentan-3-ol, C = 2-methylpentan-3-one, D = 2-methylpentane, E = 2-bromo-2-methylpentane, F = 2-methylpent-2-ene, G = propanone + propanal"],
+"sol":"- **A → B:** $\\mathrm{BH_3}$ puts B on the less substituted C-3 (syn, no rearrangement); oxidation puts OH there: B = 2-methylpentan-3-ol.\n- **B → C:** PCC: C = 2-methylpentan-3-one.\n- **C → D (Clemmensen):** C=O → $\\mathrm{CH_2}$: D = 2-methylpentane.\n- **D → E:** the bromine radical is very selective for the 3° H: E = 2-bromo-2-methylpentane.\n- **E → F:** bulky tert-butoxide removes the most accessible H (from CH₃): F = 2-methylpent-1-ene (Hofmann product).\n- **F → G:** ozonolysis cuts $\\mathrm{C{=}CH_2}$: G = pentan-2-one + HCHO."},
+{"p":"ii","q":"What products does A give on reductive ozonolysis?","opts":["propanal + propanone","pentan-2-one + methanal","butanal + ethanal","2 × propanal"],
+"sol":"$\\mathrm{(CH_3)_2C{=}CHCH_2CH_3}$: the $\\mathrm{(CH_3)_2C{=}}$ end becomes **propanone** and $\\mathrm{{=}CHCH_2CH_3}$ becomes **propanal**."},
+{"p":"iii","q":"If E is heated with $\\mathrm{C_2H_5ONa/C_2H_5OH}$ instead, what is the major alkene?","opts":["A (2-methylpent-2-ene)","2-methylpent-1-ene","4-methylpent-2-ene","2-ethoxy-2-methylpentane"],
+"sol":"Ethoxide is a small base, so elimination follows Saytzeff and gives the more substituted alkene: **2-methylpent-2-ene (A)**."},
+{"p":"iv","q":"Which of C and G give the iodoform test?","opts":["G only","C only","Both C and G","Neither"],
+"sol":"G (pentan-2-one) has $\\mathrm{CH_3CO{-}}$ ✓. C (2-methylpentan-3-one, ethyl isopropyl ketone) has no $\\mathrm{CH_3CO{-}}$ ✗. **G only.**"},
+{"p":"v","q":"How many chiral centres does B have?","type":"integer","val":1,
+"sol":"B = $\\mathrm{(CH_3)_2CH{-}CH(OH){-}CH_2CH_3}$: C-3 carries H, OH, isopropyl and ethyl — four different groups. C-2 has two CH₃. So **1** chiral centre."}
+]},
+{"n":92,"ch":"Alcohols, phenols and ethers","topic":"Williamson; HI cleavage; ambident nitrite","stem":"Propan-2-ol (A) is converted into an ether, which is cleaved; the iodide is then taken to an isocyanide.\n\n- A → B: Na\n- B → C: $\\mathrm{CH_3CH_2Br}$\n- C → D: HI (1 eq), 373 K\n- D → E: $\\mathrm{AgNO_2}$\n- E → F: Sn/HCl\n- F → G: $\\mathrm{CHCl_3}$, alc. KOH, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = sodium propan-2-olate, C = 2-ethoxypropane, D = iodoethane (+ propan-2-ol), E = nitroethane, F = ethanamine, G = ethyl isocyanide",
+"B = sodium propan-2-olate, C = 2-ethoxypropane, D = 2-iodopropane (+ ethanol), E = 2-nitropropane, F = propan-2-amine, G = isopropyl isocyanide",
+"B = sodium propan-2-olate, C = 2-ethoxypropane, D = iodoethane, E = ethyl nitrite, F = ethanol, G = no reaction",
+"B = propene, C = 2-bromopropane, D = 2-iodopropane, E = 2-nitropropane, F = propan-2-amine, G = isopropyl isocyanide"],
+"sol":"- **A → B:** Na removes the O–H hydrogen ($\\mathrm{H_2}$ evolved): B = sodium propan-2-olate.\n- **B → C (Williamson):** the alkoxide attacks the 1° bromide by $\\mathrm{S_N2}$: C = 2-ethoxypropane.\n- **C → D:** HI protonates the ether O; $\\mathrm{I^-}$ attacks the less hindered ethyl carbon ($\\mathrm{S_N2}$): D = iodoethane + propan-2-ol.\n- **D → E:** covalent $\\mathrm{AgNO_2}$ attacks through N: E = nitroethane.\n- **E → F:** Sn/HCl: F = ethanamine.\n- **F → G (carbylamine):** G = ethyl isocyanide."},
+{"p":"ii","q":"What does D give with $\\mathrm{KNO_2}$?","opts":["ethyl nitrite","nitroethane","ethanol","ethene"],
+"sol":"$\\mathrm{KNO_2}$ is ionic; the free $\\mathrm{NO_2^-}$ attacks through O: **ethyl nitrite** $\\mathrm{C_2H_5{-}O{-}N{=}O}$."}
+]},
+{"n":93,"ch":"Aldehydes and ketones","topic":"Functional-group tests (match the column)","stem":"Match the column (tests, 2023–24 pattern).\n\n| Reagent | Detects |\n|---|---|\n| (P) Tollens' reagent | (1) aromatic 1° amine (red/scarlet dye) |\n| (Q) neutral $\\mathrm{FeCl_3}$ | (2) 1° amine (foul smell) |\n| (R) $\\mathrm{CHCl_3}$/KOH | (3) $\\mathrm{CH_3CH(OH){-}}$ or $\\mathrm{CH_3CO{-}}$ |\n| (S) $\\mathrm{I_2}$/NaOH | (4) aldehyde (silver mirror) |\n| (T) Lucas reagent | (5) 3° alcohol (immediate turbidity) |\n| (U) $\\mathrm{NaNO_2}$/HCl, then β-naphthol | (6) phenol (violet) |\n| (V) benzenesulphonyl chloride/KOH | (7) 1° amine (product soluble in alkali) |",
+"parts":[
+{"p":"i","q":"Match P–V.","opts":[
+"P→4, Q→6, R→2, S→3, T→5, U→1, V→7",
+"P→4, Q→6, R→7, S→3, T→5, U→1, V→2",
+"P→3, Q→6, R→2, S→4, T→5, U→1, V→7",
+"P→4, Q→1, R→2, S→3, T→5, U→6, V→7"],
+"sol":"P Tollens' → 4 (aldehyde); Q neutral $\\mathrm{FeCl_3}$ → 6 (phenol); R $\\mathrm{CHCl_3}$/KOH → 2 (carbylamine); S $\\mathrm{I_2}$/NaOH → 3 (iodoform); T Lucas → 5 (3° alcohol); U diazotisation then β-naphthol → 1 (aromatic 1° amine, azo dye); V benzenesulphonyl chloride/KOH → 7 (Hinsberg)."},
+{"p":"ii","q":"Integer: How many of these give a silver mirror: HCOOH, HCHO, $\\mathrm{CH_3COCH_3}$, $\\mathrm{C_6H_5CHO}$, $\\mathrm{CH_3COOH}$, glucose, $\\mathrm{CH_3COCH_2OH}$?","type":"integer","val":5,
+"sol":"Tollens' is reduced by aldehydes, HCOOH (it has an H–C=O) and α-hydroxy ketones: HCOOH, HCHO, $\\mathrm{C_6H_5CHO}$, glucose, $\\mathrm{CH_3COCH_2OH}$ = **5**. Acetone and acetic acid do not react."},
+{"p":"iii","q":"Integer: How many give the iodoform test: ethanol, methanol, propan-2-ol, butan-2-one, pentan-3-one, acetophenone, ethanal, 2-methylpropan-2-ol?","type":"integer","val":5,
+"sol":"Positive: ethanol (oxidised to $\\mathrm{CH_3CHO}$), propan-2-ol, butan-2-one, acetophenone, ethanal = **5**. Negative: methanol, pentan-3-one (two ethyls), 2-methylpropan-2-ol (3°, cannot be oxidised)."}
+]},
+{"n":94,"ch":"General organic chemistry","topic":"IUPAC nomenclature","stem":"IUPAC nomenclature (2024 pattern). Choose the correct IUPAC name.",
+"parts":[
+{"p":"i","q":"$\\mathrm{CH_3CH(NH_2)CH_2CN}$","opts":["3-aminobutanenitrile","2-aminobutanenitrile","3-cyanopropan-2-amine","1-cyanopropan-2-amine"],
+"sol":"Nitrile outranks amine; the –CN carbon is C-1. Chain of 4 C, –NH₂ on C-3: **3-aminobutanenitrile**."},
+{"p":"ii","q":"$\\mathrm{HOCH_2(CH_2)_4COCH_3}$","opts":["7-hydroxyheptan-2-one","1-hydroxyheptan-6-one","6-oxoheptan-1-ol","7-hydroxyheptan-6-one"],
+"sol":"Ketone outranks alcohol; 7 carbons, C=O gets the lower locant (2): **7-hydroxyheptan-2-one**."},
+{"p":"iii","q":"$\\mathrm{CH_3CH{=}CHCH(CH_3)CHO}$","opts":["2-methylpent-3-enal","4-methylpent-2-enal","2-methylpent-3-en-1-al-4-ene","3-methylpent-3-enal"],
+"sol":"–CHO is C-1; methyl on C-2; double bond starts at C-3: **2-methylpent-3-enal**."},
+{"p":"iv","q":"$\\mathrm{CH_3COCH_2CH_2CH(CH_3)COOH}$","opts":["2-methyl-5-oxohexanoic acid","5-methyl-2-oxohexanoic acid","2-methyl-5-ketohexanoic acid","5-carboxyhexan-2-one"],
+"sol":"–COOH is C-1; CH₃ on C-2; C=O (oxo) on C-5 of a 6-carbon chain: **2-methyl-5-oxohexanoic acid**."},
+{"p":"v","q":"$\\mathrm{CH_3CHCl_2}$ (ethylidene chloride)","opts":["1,1-dichloroethane","1,2-dichloroethane","dichloroethene","2,2-dichloroethane"],
+"sol":"Both Cl on the same carbon: **1,1-dichloroethane**. (1,2-Dichloroethane is ethylene dichloride.)"}
+]},
+{"n":95,"ch":"Hydrocarbons","topic":"Alkyne hydration, Wurtz coupling, stereoisomers","stem":"But-1-yne (A) is converted into a hydrocarbon by Wurtz coupling.\n\n- A → B: $\\mathrm{Hg^{2+}}$, dil. $\\mathrm{H_2SO_4}$\n- B → C: $\\mathrm{NaBH_4}$\n- C → D: conc. $\\mathrm{H_2SO_4}$, Δ\n- D → E: HBr\n- E → F: Na, dry ether",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = butan-2-one, C = butan-2-ol, D = (E)-but-2-ene, E = 2-bromobutane, F = 3,4-dimethylhexane",
+"B = butanal, C = butan-1-ol, D = but-1-ene, E = 2-bromobutane, F = 3,4-dimethylhexane",
+"B = butan-2-one, C = butan-2-ol, D = but-1-ene, E = 1-bromobutane, F = octane",
+"B = butan-2-one, C = butan-2-ol, D = (E)-but-2-ene, E = 2-bromobutane, F = 2,3-dimethylhexane"],
+"sol":"- **A → B:** $\\mathrm{Hg^{2+}}$/$\\mathrm{H^+}$ adds water Markovnikov; the enol tautomerises: B = butan-2-one.\n- **B → C:** $\\mathrm{NaBH_4}$: C = butan-2-ol.\n- **C → D:** the 2° cation loses $\\mathrm{H^+}$ to give the more substituted, mainly trans alkene: D = (E)-but-2-ene.\n- **D → E:** HBr adds; both carbons are equivalent: E = 2-bromobutane.\n- **E → F (Wurtz):** two sec-butyl groups join: F = 3,4-dimethylhexane."},
+{"p":"ii","q":"Which of A and but-2-yne liberates $\\mathrm{H_2}$ with Na metal?","opts":["A (but-1-yne)","but-2-yne","both","neither"],
+"sol":"Only a terminal alkyne has an acidic ≡C–H: **A (but-1-yne)**."},
+{"p":"iii","q":"What does A give with (i) $\\mathrm{BH_3}$ (ii) $\\mathrm{H_2O_2/OH^-}$?","opts":["butanal","butan-2-one","butan-1-ol","but-1-en-1-ol (stable)"],
+"sol":"Boron goes to the terminal carbon (anti-Markovnikov); the enol formed tautomerises to an aldehyde: **butanal**."},
+{"p":"iv","q":"How many stereoisomers does F have?","type":"integer","val":3,
+"sol":"F has two stereocentres (C-3, C-4) with identical substituent sets: (R,R), (S,S) and meso = **3**."}
+]},
+{"n":96,"ch":"Alcohols, phenols and ethers","topic":"Classes of alcohols: Lucas, dehydration, acidity","stem":"Ethanol (A) is oxidised and built up by Grignard reactions; the alcohols are dehydrogenated on copper.\n\n- A → B: PCC\n- B → C: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_2O}$\n- C → D: Cu, 573 K\n- D → E: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_2O}$\n- E → F: Cu, 573 K",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = ethanal, C = propan-2-ol, D = propanone, E = 2-methylpropan-2-ol, F = 2-methylpropene",
+"B = ethanoic acid, C = propan-2-ol, D = propanal, E = butan-2-ol, F = butan-2-one",
+"B = ethanal, C = propan-1-ol, D = propanal, E = butan-2-ol, F = butan-2-one",
+"B = ethanal, C = propan-2-ol, D = propanone, E = 2-methylpropan-2-ol, F = 2-methylpropanal"],
+"sol":"- **A → B:** PCC: B = ethanal.\n- **B → C:** $\\mathrm{CH_3MgBr}$ adds to the aldehyde: C = propan-2-ol.\n- **C → D:** Cu at 573 K dehydrogenates the 2° alcohol: D = propanone.\n- **D → E:** $\\mathrm{CH_3MgBr}$ adds to the ketone: E = 2-methylpropan-2-ol.\n- **E → F:** a 3° alcohol cannot be dehydrogenated; on Cu at 573 K it is dehydrated: F = 2-methylpropene."},
+{"p":"ii","q":"Describe what A, C and E show with Lucas reagent (conc. HCl + anhyd. $\\mathrm{ZnCl_2}$) at room temperature.","opts":[
+"A: no turbidity; C: turbidity in about 5 min; E: turbidity at once",
+"A: turbidity at once; C: about 5 min; E: none",
+"All three turn turbid at once",
+"A and C: none; E: turbidity in about 5 min"],
+"sol":"The Lucas reaction goes through the carbocation: A (1°) — **no turbidity**; C (2°) — **about 5 min**; E (3°) — **at once**."},
+{"p":"iii","q":"Give the conditions for dehydration of A, C and E with acid.","opts":[
+"A: conc. $\\mathrm{H_2SO_4}$, 443 K; C: 85% $\\mathrm{H_3PO_4}$, 440 K; E: 20% $\\mathrm{H_3PO_4}$, 358 K",
+"A: 20% $\\mathrm{H_3PO_4}$, 358 K; C: 85% $\\mathrm{H_3PO_4}$, 440 K; E: conc. $\\mathrm{H_2SO_4}$, 443 K",
+"All three: conc. $\\mathrm{H_2SO_4}$, 413 K",
+"A: Cu, 573 K; C: Cu, 573 K; E: conc. $\\mathrm{H_2SO_4}$, 443 K"],
+"sol":"The more stable the carbocation, the milder the conditions: A (1°): conc. $\\mathrm{H_2SO_4}$, 443 K; C (2°): 85% $\\mathrm{H_3PO_4}$, 440 K; E (3°): 20% $\\mathrm{H_3PO_4}$, 358 K."},
+{"p":"iv","q":"What does A give with conc. $\\mathrm{H_2SO_4}$ at 413 K?","opts":["ethoxyethane","ethene","ethanal","ethyl hydrogensulphate only, no further reaction"],
+"sol":"At 413 K (excess alcohol) one ethanol molecule attacks another protonated one ($\\mathrm{S_N2}$): **ethoxyethane** (diethyl ether). At 443 K ethene would form."},
+{"p":"v","q":"Arrange A, C and E in decreasing acidity (reaction with Na).","opts":["A > C > E","E > C > A","C > A > E","all equal"],
+"sol":"Alkyl groups (+I) push electron density onto the alkoxide oxygen and hinder its solvation, destabilising it. 1° > 2° > 3°: **A > C > E**."}
+]}
+]

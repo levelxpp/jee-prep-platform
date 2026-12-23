@@ -1,0 +1,186 @@
+[
+{"n":33,"ch":"General organic chemistry","topic":"Order set: physical and chemical properties","stem":"Order set (2023–24 pattern).",
+"parts":[
+{"p":"i","ch":"Alcohols, phenols and ethers","q":"Boiling point (increasing): butane, ethoxyethane, butanal, butan-1-ol.","opts":[
+"butane < ethoxyethane < butanal < butan-1-ol",
+"ethoxyethane < butane < butanal < butan-1-ol",
+"butane < butanal < ethoxyethane < butan-1-ol",
+"butane < ethoxyethane < butan-1-ol < butanal"],
+"sol":"All four have similar molar mass (72–74), so the intermolecular force decides. Butane: only weak van der Waals forces. Ethoxyethane: slightly polar C–O–C. Butanal: strongly polar C=O, dipole–dipole attraction. Butan-1-ol: intermolecular H-bonding.\n\n**butane < ethoxyethane < butanal < butan-1-ol**"},
+{"p":"ii","ch":"Aldehydes and ketones","q":"Reactivity towards HCN (increasing): acetophenone, benzaldehyde, propanal, HCHO.","opts":[
+"acetophenone < benzaldehyde < propanal < HCHO",
+"HCHO < propanal < benzaldehyde < acetophenone",
+"benzaldehyde < acetophenone < propanal < HCHO",
+"acetophenone < propanal < benzaldehyde < HCHO"],
+"sol":"Nucleophilic addition is faster when the carbonyl carbon is more positive and less hindered. HCHO has two H (most reactive). Propanal has one +I alkyl group. Benzaldehyde's C=O is conjugated with the ring, reducing its positive charge. Acetophenone is a ketone and conjugated (least reactive).\n\n**acetophenone < benzaldehyde < propanal < HCHO**"},
+{"p":"iii","ch":"Haloalkanes","q":"Melting point (increasing): o-, m-, p-dichlorobenzene.","opts":["m < o < p","o < m < p","p < o < m","m < p < o"],
+"sol":"Melting point depends on how well molecules pack in the crystal. p-Dichlorobenzene is symmetrical and packs best (highest m.p.); m is the least symmetrical.\n\n**m < o < p**"},
+{"p":"iv","ch":"Alcohols, phenols and ethers","q":"Ease of dehydration (decreasing): 2-methylpropan-2-ol, butan-2-ol, butan-1-ol.","opts":[
+"2-methylpropan-2-ol > butan-2-ol > butan-1-ol",
+"butan-1-ol > butan-2-ol > 2-methylpropan-2-ol",
+"butan-2-ol > 2-methylpropan-2-ol > butan-1-ol",
+"all three dehydrate equally easily"],
+"sol":"Acid-catalysed dehydration goes through a carbocation; the more stable the carbocation, the easier the dehydration: 3° > 2° > 1°.\n\n**2-methylpropan-2-ol (3°) > butan-2-ol (2°) > butan-1-ol (1°)**"},
+{"p":"v","ch":"Hydrocarbons","q":"Acidity (increasing): HC≡CH, $\\mathrm{CH_2{=}CH_2}$, $\\mathrm{CH_3CH_3}$, $\\mathrm{H_2O}$.","opts":[
+"$\\mathrm{CH_3CH_3 < CH_2{=}CH_2 < HC{\\equiv}CH < H_2O}$",
+"$\\mathrm{H_2O < HC{\\equiv}CH < CH_2{=}CH_2 < CH_3CH_3}$",
+"$\\mathrm{CH_3CH_3 < CH_2{=}CH_2 < H_2O < HC{\\equiv}CH}$",
+"$\\mathrm{CH_2{=}CH_2 < CH_3CH_3 < HC{\\equiv}CH < H_2O}$"],
+"sol":"C–H acidity rises with s-character: sp³ < sp² < sp. Water is still more acidic than ethyne (ethyne does not react with NaOH, but its sodium salt is hydrolysed by water).\n\n**$\\mathrm{CH_3CH_3 < CH_2{=}CH_2 < HC{\\equiv}CH < H_2O}$**"}
+]},
+{"n":34,"ch":"Alcohols, phenols and ethers","topic":"Dehydration, hydration, iodoform","stem":"Propan-1-ol (A) is converted into propan-2-ol.\n\n- A → B: conc. $\\mathrm{H_2SO_4}$, 443 K\n- B → C: dil. $\\mathrm{H_2SO_4}$ ($\\mathrm{H_2O}$)\n- C → D: $\\mathrm{I_2}$/NaOH",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = propene, C = propan-2-ol, D = triiodomethane (iodoform)",
+"B = propene, C = propan-1-ol, D = no reaction",
+"B = dipropyl ether, C = propan-2-ol, D = triiodomethane",
+"B = propene, C = propan-2-ol, D = 2-iodopropane"],
+"sol":"- **A → B:** conc. $\\mathrm{H_2SO_4}$ at 443 K protonates –OH; water leaves and a β-H is lost: B = propene.\n- **B → C:** dilute acid adds water by Markovnikov's rule via the more stable 2° carbocation: C = propan-2-ol.\n- **C → D:** C has the $\\mathrm{CH_3CH(OH){-}}$ unit. $\\mathrm{I_2}$/NaOH oxidises it to $\\mathrm{CH_3COCH_3}$, the $\\mathrm{CH_3}$ is tri-iodinated and the C–C bond breaks: D = iodoform, a yellow solid."},
+{"p":"ii","q":"Which test distinguishes A and C?","opts":[
+"Iodoform test (C positive) or Lucas test (C turbid in about 5 min)",
+"Tollens' test (A positive)",
+"Bromine water test (C decolourises it)",
+"Sodium metal (only A gives $\\mathrm{H_2}$)"],
+"sol":"C has $\\mathrm{CH_3CH(OH){-}}$, so it gives the **iodoform test** (yellow $\\mathrm{CHI_3}$); A does not. In the **Lucas test** C (2°) turns turbid in about 5 minutes while A (1°) does not at room temperature. Both alcohols react with Na, and neither reduces Tollens' reagent."},
+{"p":"iii","q":"What would B give with HBr/peroxide?","opts":["1-bromopropane","2-bromopropane","1,2-dibromopropane","3-bromopropene"],
+"sol":"With peroxide HBr adds by a radical chain: Br· adds to the $\\mathrm{CH_2}$ end to form the more stable 2° radical, which takes H from HBr. Br ends on C-1: **1-bromopropane**."},
+{"p":"iv","q":"What mass of D (M = 394) forms from 6.0 g of C?","opts":["39.4 g","19.7 g","78.8 g","3.94 g"],
+"sol":"M($\\mathrm{C_3H_8O}$) = 60: 6.0 ÷ 60 = 0.10 mol propan-2-ol. One mole gives one mole of $\\mathrm{CHI_3}$, so 0.10 × 394 = **39.4 g**."}
+]},
+{"n":35,"ch":"Aldehydes and ketones","topic":"Grignard, PCC, cyanohydrin","stem":"Propanal (A) is extended by a Grignard reaction and then oxidised.\n\n- A → B: (i) $\\mathrm{CH_3MgBr}$ (ii) $\\mathrm{H_3O^+}$\n- B → C: PCC\n- C → D: (i) HCN (ii) $\\mathrm{H_3O^+}$",
+"parts":[
+{"p":"i","q":"Identify compounds B to D.","opts":[
+"B = butan-2-ol, C = butan-2-one, D = 2-hydroxy-2-methylbutanoic acid",
+"B = butan-1-ol, C = butanal, D = 2-hydroxypentanoic acid",
+"B = butan-2-ol, C = butanoic acid, D = no reaction",
+"B = butan-2-ol, C = butan-2-one, D = 2-hydroxy-2-methylbutanenitrile"],
+"sol":"- **A → B:** $\\mathrm{CH_3MgBr}$ adds CH₃ to the aldehyde C=O; hydrolysis gives the 2° alcohol B = butan-2-ol.\n- **B → C:** PCC oxidises the 2° alcohol to the ketone: C = butan-2-one.\n- **C → D:** HCN adds across C=O to give the cyanohydrin; acid hydrolysis turns –CN into –COOH: D = 2-hydroxy-2-methylbutanoic acid."},
+{"p":"ii","q":"Is B optically active as obtained?","opts":[
+"No — it is formed as a racemic mixture",
+"Yes — the R isomer forms",
+"No — B has no chiral carbon",
+"Yes — the S isomer forms"],
+"sol":"**No (racemic).** The new stereocentre forms when $\\mathrm{CH_3^-}$ attacks the planar C=O; attack from either face is equally likely, so equal amounts of R and S form."},
+{"p":"iii","q":"Does C give (a) Tollens' test (b) iodoform test?","opts":["(a) no (b) yes","(a) yes (b) yes","(a) yes (b) no","(a) no (b) no"],
+"sol":"(a) **No** — C is a ketone with no aldehydic H, so Tollens' reagent is not reduced.\n(b) **Yes** — C has a $\\mathrm{CH_3CO{-}}$ group, so it gives yellow iodoform."},
+{"p":"iv","q":"Integer: How many chiral carbons are there in D?","type":"integer","val":1,
+"sol":"In D, C-2 carries OH, COOH, CH₃ and C₂H₅ — four different groups — so there is **1** chiral carbon."}
+]},
+{"n":36,"ch":"Aldehydes and ketones","topic":"Nucleophilic addition to C=O (NCERT)","stem":"Nucleophilic addition to carbonyl compounds (NCERT).",
+"parts":[
+{"p":"i","q":"Arrange in decreasing reactivity towards HCN: ethanal, propanal, propanone, butanone.","opts":[
+"ethanal > propanal > propanone > butanone",
+"butanone > propanone > propanal > ethanal",
+"propanal > ethanal > butanone > propanone",
+"ethanal > propanone > propanal > butanone"],
+"sol":"Each alkyl group pushes electrons (+I) onto the C=O carbon and crowds it. Ethanal has one CH₃; propanal one C₂H₅ (slightly larger); propanone two CH₃; butanone CH₃ and C₂H₅.\n\n**ethanal > propanal > propanone > butanone**"},
+{"p":"ii","q":"Arrange in decreasing reactivity towards nucleophilic addition: benzaldehyde, 4-methylbenzaldehyde, 4-nitrobenzaldehyde, acetophenone.","opts":[
+"4-nitrobenzaldehyde > benzaldehyde > 4-methylbenzaldehyde > acetophenone",
+"acetophenone > 4-methylbenzaldehyde > benzaldehyde > 4-nitrobenzaldehyde",
+"benzaldehyde > 4-nitrobenzaldehyde > 4-methylbenzaldehyde > acetophenone",
+"4-nitrobenzaldehyde > 4-methylbenzaldehyde > benzaldehyde > acetophenone"],
+"sol":"Para –NO₂ withdraws electrons and makes the C=O carbon more positive (fastest); para –CH₃ donates and slows it; acetophenone is a ketone (least reactive).\n\n**4-nitrobenzaldehyde > benzaldehyde > 4-methylbenzaldehyde > acetophenone**"},
+{"p":"iii","q":"Give the products of propanone with (a) $\\mathrm{NH_2OH}$ (b) $\\mathrm{NH_2NH_2}$ (c) $\\mathrm{C_6H_5NHNH_2}$ (d) $\\mathrm{NH_2NHCONH_2}$.","opts":[
+"(a) oxime (b) hydrazone (c) phenylhydrazone (d) semicarbazone",
+"(a) hydrazone (b) oxime (c) semicarbazone (d) phenylhydrazone",
+"(a) oxime (b) azine only (c) phenylhydrazone (d) urea",
+"(a) imine (b) hydrazone (c) aniline (d) semicarbazone"],
+"sol":"Ammonia derivatives $\\mathrm{H_2N{-}Z}$ add to C=O and lose water, giving >C=N–Z. With propanone: (a) $\\mathrm{NH_2OH}$ → **oxime**; (b) $\\mathrm{NH_2NH_2}$ → **hydrazone**; (c) $\\mathrm{C_6H_5NHNH_2}$ → **phenylhydrazone**; (d) $\\mathrm{NH_2NHCONH_2}$ → **semicarbazone**."},
+{"p":"iv","q":"What does ethanal give with ethane-1,2-diol and dry HCl?","opts":[
+"2-methyl-1,3-dioxolane (a cyclic acetal)",
+"ethylene glycol monoacetate (an ester)",
+"1,1-diethoxyethane",
+"but-2-enal (aldol product)"],
+"sol":"Both –OH groups of ethane-1,2-diol react with the aldehyde under dry HCl; water is lost and a five-membered ring containing two O atoms forms: **2-methyl-1,3-dioxolane**, a cyclic acetal."}
+]},
+{"n":37,"ch":"Amines","topic":"Zinin reduction; selective reduction of one –NO₂","stem":"Benzene (A) is dinitrated, and one nitro group is selectively reduced.\n\n- A → B: fuming $\\mathrm{HNO_3}$ / conc. $\\mathrm{H_2SO_4}$, Δ\n- B → C: $\\mathrm{(NH_4)_2S}$\n- C → D: (i) $\\mathrm{NaNO_2}$/HCl, 273 K (ii) CuCN/KCN\n- D → E: $\\mathrm{H_3O^+}$, Δ\n- E → F: Sn/HCl, then neutralise",
+"parts":[
+{"p":"i","q":"Identify compounds B to F.","opts":[
+"B = 1,3-dinitrobenzene, C = 3-nitroaniline, D = 3-nitrobenzonitrile, E = 3-nitrobenzoic acid, F = 3-aminobenzoic acid",
+"B = 1,4-dinitrobenzene, C = 4-nitroaniline, D = 4-nitrobenzonitrile, E = 4-nitrobenzoic acid, F = 4-aminobenzoic acid",
+"B = 1,3-dinitrobenzene, C = benzene-1,3-diamine, D = benzene-1,3-dicarbonitrile, E = isophthalic acid, F = isophthalic acid",
+"B = 1,3-dinitrobenzene, C = 3-nitroaniline, D = 3-nitrophenyl isocyanide, E = 3-nitroaniline, F = benzene-1,3-diamine"],
+"sol":"- **A → B:** the first –NO₂ deactivates and directs the second meta; fuming $\\mathrm{HNO_3}$ and heat are needed: B = 1,3-dinitrobenzene.\n- **B → C (Zinin reduction):** $\\mathrm{(NH_4)_2S}$ (or NaHS) reduces only one –NO₂: C = 3-nitroaniline.\n- **C → D:** diazotisation, then CuCN/KCN replaces –NH₂ by –CN: D = 3-nitrobenzonitrile.\n- **D → E:** acid hydrolysis turns –CN into –COOH: E = 3-nitrobenzoic acid.\n- **E → F:** Sn/HCl reduces the remaining –NO₂: F = 3-aminobenzoic acid."},
+{"p":"ii","q":"Arrange in decreasing basicity: aniline, 3-nitroaniline, 4-nitroaniline.","opts":[
+"aniline > 3-nitroaniline > 4-nitroaniline",
+"4-nitroaniline > 3-nitroaniline > aniline",
+"aniline > 4-nitroaniline > 3-nitroaniline",
+"3-nitroaniline > aniline > 4-nitroaniline"],
+"sol":"–NO₂ lowers basicity by pulling the N lone pair away. From para it acts by both –R (directly on the N lone pair) and –I; from meta only by –I.\n\n**aniline > 3-nitroaniline > 4-nitroaniline**"},
+{"p":"iii","q":"Which reagent reduces only one –NO₂ group of B?","opts":[
+"$\\mathrm{(NH_4)_2S}$ or NaHS (Zinin reduction)",
+"Sn/HCl",
+"$\\mathrm{H_2}$, Pd/C (excess)",
+"$\\mathrm{LiAlH_4}$"],
+"sol":"**$\\mathrm{(NH_4)_2S}$ or NaHS** (Zinin reduction) reduces only one –NO₂ of a dinitroarene; Sn/HCl or catalytic hydrogenation would reduce both."}
+]},
+{"n":38,"ch":"Haloalkanes","topic":"Ambident nucleophiles; Finkelstein, Swarts, Wurtz","stem":"Propene (A) is converted into a symmetrical alkane through addition, elimination and coupling.\n\n- A → B: HBr, $\\mathrm{(C_6H_5CO)_2O_2}$\n- B → C: alc. KOH, Δ\n- C → D: HBr\n- D → E: Na, dry ether",
+"parts":[
+{"p":"i","q":"Identify compounds B to E.","opts":[
+"B = 1-bromopropane, C = propene, D = 2-bromopropane, E = 2,3-dimethylbutane",
+"B = 2-bromopropane, C = propene, D = 1-bromopropane, E = hexane",
+"B = 1-bromopropane, C = propene, D = 1-bromopropane, E = hexane",
+"B = 1-bromopropane, C = cyclopropane, D = 1-bromopropane, E = hexane"],
+"sol":"- **A → B:** with benzoyl peroxide HBr adds by a radical chain; Br· adds to the $\\mathrm{CH_2}$ end to give the more stable 2° radical: B = 1-bromopropane (anti-Markovnikov).\n- **B → C:** alc. KOH removes HBr: C = propene again.\n- **C → D:** without peroxide $\\mathrm{H^+}$ adds first to give the 2° carbocation: D = 2-bromopropane.\n- **D → E (Wurtz):** $\\mathrm{2(CH_3)_2CHBr + 2Na → (CH_3)_2CH{-}CH(CH_3)_2}$: E = 2,3-dimethylbutane."},
+{"p":"ii","q":"What does B give with (a) KCN (b) AgCN?","opts":[
+"(a) butanenitrile (b) 1-isocyanopropane",
+"(a) 1-isocyanopropane (b) butanenitrile",
+"(a) butanenitrile (b) butanenitrile",
+"(a) propanenitrile (b) 1-isocyanopropane"],
+"sol":"$\\mathrm{CN^-}$ is ambident. (a) KCN is ionic: free $\\mathrm{CN^-}$ attacks through carbon → **butanenitrile** $\\mathrm{CH_3CH_2CH_2CN}$. (b) AgCN is covalent (Ag–C), so the N lone pair attacks → **1-isocyanopropane** $\\mathrm{CH_3CH_2CH_2NC}$."},
+{"p":"iii","q":"What does B give with (a) $\\mathrm{KNO_2}$ (b) $\\mathrm{AgNO_2}$?","opts":[
+"(a) propyl nitrite (b) 1-nitropropane",
+"(a) 1-nitropropane (b) propyl nitrite",
+"(a) 1-nitropropane (b) 1-nitropropane",
+"(a) propan-1-ol (b) 1-nitropropane"],
+"sol":"$\\mathrm{NO_2^-}$ is also ambident. (a) $\\mathrm{KNO_2}$ (ionic) attacks through O → **propyl nitrite** $\\mathrm{CH_3CH_2CH_2{-}O{-}N{=}O}$. (b) $\\mathrm{AgNO_2}$ (covalent) attacks through N → **1-nitropropane**."},
+{"p":"iv","q":"Name the reactions: B + NaI/acetone; $\\mathrm{CH_3Br}$ + AgF.","opts":["Finkelstein; Swarts","Swarts; Finkelstein","Finkelstein; Sandmeyer","Wurtz; Swarts"],
+"sol":"R–Br + NaI in dry acetone → R–I + NaBr↓ (NaBr is insoluble in acetone, which drives the reaction): **Finkelstein**. $\\mathrm{CH_3Br + AgF → CH_3F + AgBr}$: **Swarts**."},
+{"p":"v","q":"Integer: How many monochloro derivatives (structural) does E give?","type":"integer","val":2,
+"sol":"2,3-Dimethylbutane, $\\mathrm{(CH_3)_2CH{-}CH(CH_3)_2}$, is symmetrical and has only two kinds of H: the 12 equivalent CH₃ hydrogens and the 2 equivalent CH hydrogens. So **2** monochloro derivatives: 1-chloro-2,3-dimethylbutane and 2-chloro-2,3-dimethylbutane."}
+]},
+{"n":39,"ch":"Haloalkanes","topic":"Polyhalogen compounds (NCERT)","stem":"Polyhalogen compounds (NCERT).",
+"parts":[
+{"p":"i","q":"Into what toxic gas is chloroform oxidised by air and light, and what is added to it to prevent harm?","opts":[
+"Phosgene ($\\mathrm{COCl_2}$); about 1% ethanol is added",
+"Chlorine; about 1% ethanol is added",
+"Phosgene ($\\mathrm{COCl_2}$); a little water is added",
+"Carbon monoxide; about 1% acetone is added"],
+"sol":"In air and light: $\\mathrm{2CHCl_3 + O_2 → 2COCl_2 + 2HCl}$. $\\mathrm{COCl_2}$ is **phosgene**, extremely poisonous. Chloroform is stored in closed, dark bottles filled to the brim, with about **1% ethanol**, which converts any phosgene into harmless diethyl carbonate."},
+{"p":"ii","q":"Multiple correct:","opts":[
+"$\\mathrm{CCl_4}$ released into the air depletes the ozone layer",
+"freons are chlorofluorocarbons used as refrigerants",
+"DDT is easily metabolised by animals",
+"DDT is made from chlorobenzene and chloral with conc. $\\mathrm{H_2SO_4}$"],"ans":"ABD",
+"sol":"(A) True — $\\mathrm{CCl_4}$ reaching the upper atmosphere gives chlorine radicals that destroy ozone.\n(B) True — freons (e.g. $\\mathrm{CCl_2F_2}$) are used in refrigeration and air-conditioning.\n(C) False — DDT is not metabolised rapidly; it is stored in fatty tissue and builds up along the food chain.\n(D) True — chlorobenzene + chloral ($\\mathrm{CCl_3CHO}$) in conc. $\\mathrm{H_2SO_4}$.\n\nAnswer: **(A), (B), (D)**."},
+{"p":"iii","q":"What is the IUPAC name of DDT? How many moles of chlorobenzene are needed per mole of DDT?","opts":[
+"1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane; 2 mol",
+"1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane; 1 mol",
+"2,2,2-trichloro-1,1-diphenylethanol; 2 mol",
+"1,1-dichloro-2,2-bis(4-chlorophenyl)ethene; 2 mol"],
+"sol":"DDT is p,p′-dichlorodiphenyltrichloroethane: C-1 carries $\\mathrm{CCl_3}$ and C-2 carries two 4-chlorophenyl groups. IUPAC: **1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane**. Two aryl groups come from **2 mol** of chlorobenzene per mole of chloral."}
+]},
+{"n":40,"ch":"Carboxylic acids and derivatives","topic":"HVZ, haloform-type cleavage, cyanohydrin to lactic acid","stem":"Ethanoic acid (A) is exhaustively chlorinated, and the product is converted into lactic acid.\n\n- A → B: $\\mathrm{Cl_2}$ (excess), red P; $\\mathrm{H_2O}$\n- B → C: aq. NaOH, Δ\n- C → D: Ag powder, Δ\n- D → E: $\\mathrm{HgSO_4}$, dil. $\\mathrm{H_2SO_4}$\n- E → F: HCN\n- F → G: $\\mathrm{H_3O^+}$, Δ",
+"parts":[
+{"p":"i","q":"Identify compounds B to G.","opts":[
+"B = trichloroethanoic acid, C = chloroform, D = ethyne, E = ethanal, F = 2-hydroxypropanenitrile, G = lactic acid",
+"B = chloroethanoic acid, C = glycolic acid, D = ethene, E = ethanol, F = propanenitrile, G = propanoic acid",
+"B = trichloroethanoic acid, C = chloroform, D = ethene, E = ethanol, F = 2-hydroxypropanenitrile, G = lactic acid",
+"B = trichloroethanoic acid, C = carbon tetrachloride, D = ethyne, E = ethanal, F = 2-hydroxypropanenitrile, G = pyruvic acid"],
+"sol":"- **A → B (HVZ):** red P forms a little acyl chloride, which enolises and is chlorinated at the α-carbon; with excess $\\mathrm{Cl_2}$ all three α-H are replaced: B = trichloroethanoic acid.\n- **B → C:** in hot NaOH the trichloroacetate ion loses $\\mathrm{CO_2}$; the $\\mathrm{CCl_3^-}$ carbanion is stabilised by three Cl and picks up $\\mathrm{H^+}$: C = chloroform.\n- **C → D:** $\\mathrm{2CHCl_3 + 6Ag → HC{\\equiv}CH + 6AgCl}$: D = ethyne.\n- **D → E:** $\\mathrm{HgSO_4}$/dil. $\\mathrm{H_2SO_4}$ adds water; the enol tautomerises: E = ethanal.\n- **E → F:** HCN adds to C=O: F = 2-hydroxypropanenitrile.\n- **F → G:** acid hydrolysis of –CN: G = 2-hydroxypropanoic acid (lactic acid)."},
+{"p":"ii","q":"Arrange in decreasing acidity: $\\mathrm{CH_3COOH}$, $\\mathrm{ClCH_2COOH}$, $\\mathrm{Cl_2CHCOOH}$, $\\mathrm{Cl_3CCOOH}$.","opts":[
+"$\\mathrm{Cl_3C > Cl_2CH > ClCH_2 > CH_3}$",
+"$\\mathrm{CH_3 > ClCH_2 > Cl_2CH > Cl_3C}$",
+"$\\mathrm{ClCH_2 > Cl_2CH > Cl_3C > CH_3}$",
+"$\\mathrm{Cl_2CH > Cl_3C > ClCH_2 > CH_3}$"],
+"sol":"Each Cl withdraws electrons (–I) and stabilises the carboxylate; more Cl → stronger acid.\n\n**$\\mathrm{Cl_3CCOOH > Cl_2CHCOOH > ClCH_2COOH > CH_3COOH}$**"},
+{"p":"iii","q":"What does C give with aniline and alc. KOH?","opts":["phenyl isocyanide","benzonitrile","N-phenylformamide","diphenylamine"],
+"sol":"Chloroform + alc. KOH gives dichlorocarbene, which converts the 1° amine into the foul-smelling **phenyl isocyanide** ($\\mathrm{C_6H_5NC}$) — the carbylamine reaction."},
+{"p":"iv","q":"Is G optically active as obtained?","opts":[
+"No — it is formed as a racemic mixture",
+"Yes — only (+)-lactic acid forms",
+"No — G has no chiral carbon",
+"Yes — only (−)-lactic acid forms"],
+"sol":"**No (racemic).** $\\mathrm{CN^-}$ attacks the planar C=O of ethanal equally from both faces, so equal amounts of the two cyanohydrin enantiomers form; hydrolysis keeps that 1 : 1 ratio. (G does have a chiral carbon.)"}
+]}
+]

@@ -46,10 +46,10 @@ export default function InsightsPage() {
       </div>
 
       <div className="jg-kpis">
-        <div className="jg-kpi"><b>{fmt(d.tests_taken)}</b><span>tests taken</span></div>
-        <div className="jg-kpi"><b>{fmt(d.questions_attempted)}</b><span>questions attempted</span></div>
-        <div className="jg-kpi"><b>{d.accuracy == null ? "—" : `${Math.round(d.accuracy)}%`}</b><span>overall accuracy</span></div>
-        <div className="jg-kpi"><b>{avg == null ? "—" : `${avg}%`}</b><span>average score</span></div>
+        <div className="jg-kpi jg-tilt"><b>{fmt(d.tests_taken)}</b><span>tests taken</span></div>
+        <div className="jg-kpi jg-tilt"><b>{fmt(d.questions_attempted)}</b><span>questions attempted</span></div>
+        <div className="jg-kpi jg-tilt"><b>{d.accuracy == null ? "—" : `${Math.round(d.accuracy)}%`}</b><span>overall accuracy</span></div>
+        <div className="jg-kpi jg-tilt"><b>{avg == null ? "—" : `${avg}%`}</b><span>average score</span></div>
       </div>
 
       <div className="jg-dash-a">

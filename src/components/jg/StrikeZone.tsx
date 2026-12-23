@@ -137,7 +137,7 @@ export default function StrikeZone() {
         {PRESETS.map((p) => {
           const Icon = p.icon;
           return (
-            <button key={p.id} className={`jg-preset${preset === p.id ? " on" : ""}`} onClick={() => applyPreset(p)} disabled={!cat}>
+            <button key={p.id} className={`jg-preset jg-tilt${preset === p.id ? " on" : ""}`} onClick={() => applyPreset(p)} disabled={!cat}>
               <span className="jg-preset-icon" style={{ background: p.soft, color: p.tone }}><Icon size={19} /></span>
               <span><b>{p.title}</b><span>{p.sub}</span></span>
             </button>
@@ -160,7 +160,7 @@ export default function StrikeZone() {
                 const Icon = SUBJECT_ICON[name];
                 const on = subjects.includes(name);
                 return (
-                  <button key={name} className={`jg-subj-tile${on ? " on" : ""}`} disabled={!s || s.count === 0} onClick={() => pickSubject(name)}
+                  <button key={name} className={`jg-subj-tile jg-tilt${on ? " on" : ""}`} disabled={!s || s.count === 0} onClick={() => pickSubject(name)}
                     style={{ ["--tone" as string]: tone.color, ...(on ? { borderColor: tone.color, background: tone.soft } : {}) }}>
                     <span className="ic" style={{ background: tone.soft, color: tone.color }}><Icon size={18} /></span>
                     <span className="tick"><Check size={13} strokeWidth={3} /></span>

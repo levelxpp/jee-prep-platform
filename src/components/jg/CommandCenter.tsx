@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import dynamic from "next/dynamic";
+import type { CityItem } from "./ChapterCity3D";
 import { ElementTile, PeriodicTable, chapterSymbol, familyOf } from "./Elements";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Area, AreaChart, CartesianGrid, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { ArrowUpRight, BarChart3, Crosshair, Flame, Play, Radio, Target, Trophy, Zap } from "lucide-react";
+import { ArrowUpRight, BarChart3, Box, LayoutGrid, Crosshair, Flame, Play, Radio, Target, Trophy, Zap } from "lucide-react";
 import { useSession } from "@/hooks/useSession";
 import { useContests } from "@/hooks/useContests";
 import {
@@ -13,6 +15,9 @@ import {
   startDrill, subjectTone, tierOf, todayIST, useOverview, useRpc, weakestChapter,
   type DrillSummary, type Overview, type Profile,
 } from "./lib";
+
+const Atom3D = dynamic(() => import("./Atom3D"), { ssr: false });
+const ChapterCity3D = dynamic(() => import("./ChapterCity3D"), { ssr: false, loading: () => <div className="jg-city jg-skel" /> });
 
 export default function CommandCenter() {
   const router = useRouter();
@@ -115,12 +120,16 @@ function Hero({ ov, name }: { ov: Overview; name: string }) {
               </div>
             </div>
           </div>
-        </div>
-        <div className="jg-hero-facts">
+          <div className="jg-hero-facts">
           <div><div className="jg-fact-v">#{fmt(ov.rank)}</div><div className="jg-fact-l">of {fmt(ov.players)} rated</div></div>
           <div><div className="jg-fact-v">{ov.accuracy == null ? "—" : `${Math.round(ov.accuracy)}%`}</div><div className="jg-fact-l">accuracy</div></div>
           <div><div className="jg-fact-v">{fmt(ov.total)}</div><div className="jg-fact-l">questions</div></div>
           <div><div className="jg-fact-v">{fmt(ov.peak)}</div><div className="jg-fact-l">peak rating</div></div>
+          </div>
+        </div>
+        <div className="jg-hero-atom">
+          <Atom3D shells={index + 1} className="jg-atom" />
+          <div className="jg-atom-cap">Your atom gains a shell at every tier. {6 - (index + 1) > 0 ? `${6 - (index + 1)} shells to go.` : "All six shells lit."}</div>
         </div>
       </div>
 
@@ -228,7 +237,7 @@ function NextUp({ ov, chem, onGo }: { ov: Overview; chem: Profile | null; onGo: 
 
   if (unfinished) {
     return (
-      <section className="jg-next">
+      <section className="jg-next jg-tilt">
         <div className="jg-next-kicker"><Play size={14} /> Pick up where you left off</div>
         <div className="jg-next-title">#{unfinished.number} {unfinished.title}</div>
         <div className="jg-next-why">{unfinished.count} questions{unfinished.duration_min ? `, ${unfinished.duration_min} minutes` : ", untimed"}. Your answers are saved.</div>
@@ -246,7 +255,7 @@ function NextUp({ ov, chem, onGo }: { ov: Overview; chem: Profile | null; onGo: 
     const r = shown(weak.rating);
     const acc = weak.attempts ? Math.round((100 * weak.correct) / weak.attempts) : null;
     return (
-      <section className="jg-next">
+      <section className="jg-next jg-tilt">
         <div className="jg-next-kicker"><Target size={14} /> Recommended next</div>
         <div className="jg-next-title">{weak.name}</div>
         <div className="jg-next-why">
@@ -272,7 +281,7 @@ function NextUp({ ov, chem, onGo }: { ov: Overview; chem: Profile | null; onGo: 
   }
 
   return (
-    <section className="jg-next">
+    <section className="jg-next jg-tilt">
       <div className="jg-next-kicker"><Zap size={14} /> Start here</div>
       <div className="jg-next-title">Your first drill</div>
       <div className="jg-next-why">Ten questions at your level. Every answer sets your rating and shows where you stand.</div>
@@ -285,6 +294,7 @@ function NextUp({ ov, chem, onGo }: { ov: Overview; chem: Profile | null; onGo: 
 /* ── chapter mastery map ── */
 function Mastery({ chem, onGo, busy }: { chem: Profile | null; onGo: (label: string, o: Parameters<typeof startDrill>[0]) => void; busy: boolean }) {
   const [sort, setSort] = useState<"syllabus" | "weak" | "strong">("syllabus");
+  const [view, setView] = useState<"table" | "3d">("table");
   const tone = subjectTone(chem?.subject ?? "Chemistry");
   const list = useMemo(() => {
     const cs = (chem?.chapters ?? []).filter((c) => c.questions > 0);
@@ -297,6 +307,10 @@ function Mastery({ chem, onGo, busy }: { chem: Profile | null; onGo: (label: str
     (chem?.chapters ?? []).filter((c) => c.questions > 0).forEach((c, i) => { numbers.set(c.id, i + 1); symbols.set(c.id, chapterSymbol(c.name, taken)); });
     return { numbers, symbols };
   }, [chem]);
+  const city = useMemo<CityItem[]>(() => (chem?.chapters ?? []).filter((c) => c.questions > 0).map((c) => ({
+    id: c.id, n: numbers.get(c.id) ?? 0, symbol: symbols.get(c.id) ?? "?", name: c.name, family: familyOf(c.branch),
+    acc: c.attempts ? Math.round((100 * c.correct) / c.attempts) : null, attempts: c.attempts, rating: shown(c.rating), questions: c.questions,
+  })), [chem, numbers, symbols]);
 
   return (
     <section className="jg-panel jg-panel-pad jg-section">
@@ -307,11 +321,15 @@ function Mastery({ chem, onGo, busy }: { chem: Profile | null; onGo: (label: str
         </div>
         <div style={{ display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}>
           <span className={`jg-pill ${tone.key}`}><span className="jg-dot" style={{ background: tone.color }} />{chem?.subject ?? "Chemistry"}</span>
-          <div className="jg-seg">
+          <div className="jg-seg jg-seg-view">
+            <button className={view === "table" ? "on" : ""} onClick={() => setView("table")}><LayoutGrid size={14} /> Table</button>
+            <button className={view === "3d" ? "on" : ""} onClick={() => setView("3d")}><Box size={14} /> 3D</button>
+          </div>
+          {view === "table" && <div className="jg-seg">
             <button className={sort === "syllabus" ? "on" : ""} onClick={() => setSort("syllabus")}>Syllabus</button>
             <button className={sort === "weak" ? "on" : ""} onClick={() => setSort("weak")}>Weakest</button>
             <button className={sort === "strong" ? "on" : ""} onClick={() => setSort("strong")}>Strongest</button>
-          </div>
+          </div>}
         </div>
       </div>
       {!chem ? (
@@ -320,6 +338,8 @@ function Mastery({ chem, onGo, busy }: { chem: Profile | null; onGo: (label: str
         <div className="jg-wait">No chapters with questions yet.</div>
       ) : (
         <>
+          {view === "3d" ? <ChapterCity3D items={city} disabled={busy}
+            onPick={(it) => onGo(it.name, { subjects: [chem.subject], chapters: [`${chem.subject}|${it.name}`], count: 10, duration: 20 })} /> :
           <PeriodicTable items={list} flat={sort !== "syllabus"} familyKey={(c) => c.branch} render={(c) => {
             const acc = c.attempts ? Math.round((100 * c.correct) / c.attempts) : null;
             return (
@@ -328,7 +348,7 @@ function Mastery({ chem, onGo, busy }: { chem: Profile | null; onGo: (label: str
                 hint={<><Zap size={12} /> Drill 10 questions</>}
                 onClick={() => onGo(c.name, { subjects: [chem.subject], chapters: [`${chem.subject}|${c.name}`], count: 10, duration: 20 })} />
             );
-          }} />
+          }} />}
           <div className="jg-ptable-key">
             <span>Top left: chapter number. Top right: your rating.</span>
             <span><span className="jg-dot" style={{ background: "var(--bad)" }} />Under 45%</span>

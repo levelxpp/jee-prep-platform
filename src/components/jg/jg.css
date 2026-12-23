@@ -737,3 +737,56 @@ textarea.jg-input { height: auto; padding: 10px 12px; resize: vertical; line-hei
   .jg-el-sym { font-size: 26px; }
 }
 @media (prefers-reduced-motion: reduce) { .jg-el, .jg-el-hint { transition: none; } .jg-el:hover:not(:disabled) { transform: none; } }
+
+/* ───────────── 3D layer ───────────── */
+.jg-hero { min-height: 300px; perspective: 900px; }
+.jg-hero-top > div:first-child { flex: 1 1 380px; min-width: 0; z-index: 1; }
+.jg-hero .jg-hero-facts { margin-top: 22px; align-self: auto; }
+.jg-hero-atom { flex: 0 1 420px; height: 270px; margin: -22px -12px -40px 0; position: relative; }
+.jg-atom { position: absolute; inset: 0; }
+.jg-atom canvas { display: block; width: 100% !important; height: 100% !important; }
+.jg-atom-cap { position: absolute; right: 14px; bottom: 34px; font-size: 11.5px; color: var(--ink-3); background: rgba(255,255,255,.8); padding: 3px 8px; border-radius: 999px; backdrop-filter: blur(4px); }
+.jg-hero::after {
+  /* a perspective floor receding under the atom */
+  content: ""; position: absolute; left: 30%; right: -20%; bottom: -40%; height: 90%; pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(45,63,224,0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(45,63,224,0.09) 1px, transparent 1px);
+  background-size: 34px 34px;
+  transform: rotateX(68deg); transform-origin: 50% 100%;
+  mask-image: radial-gradient(ellipse at 60% 30%, #000 0%, transparent 70%);
+}
+@media (max-width: 860px) { .jg-hero-atom { flex-basis: 100%; height: 200px; margin: 0; } .jg-hero::after { left: 0; } }
+
+.jg-seg-view button { display: inline-flex; align-items: center; gap: 6px; }
+.jg-city { position: relative; height: 480px; border-radius: 16px; background: radial-gradient(ellipse at 50% 20%, #ffffff 0%, #f3f5fa 70%); border: 1px solid var(--line-2); overflow: hidden; }
+.jg-city canvas { display: block; width: 100% !important; height: 100% !important; cursor: grab; touch-action: none; }
+.jg-city canvas:active { cursor: grabbing; }
+.jg-city-help { position: absolute; left: 14px; top: 12px; font-size: 12px; color: var(--ink-3); pointer-events: none; z-index: 1; }
+.jg-city-tip {
+  position: absolute; transform: translate(14px, -50%); pointer-events: none; z-index: 2;
+  background: var(--ink); color: #fff; border-radius: 10px; padding: 9px 11px; display: grid; gap: 2px; font-size: 12px; min-width: 180px;
+  box-shadow: 0 12px 30px -12px rgba(22,26,35,.5);
+}
+.jg-city-tip b { font-size: 13.5px; }
+.jg-city-tip span { color: rgba(255,255,255,.75); }
+.jg-city-tip .go { color: var(--mark); font-weight: 600; margin-top: 3px; }
+@media (max-width: 520px) { .jg-city { height: 360px; } }
+
+/* cursor-following tilt on cards (set by Shell) */
+.jg-tilt { transform-style: preserve-3d; will-change: transform; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease; }
+.jg-tilt.tilting {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0);
+  box-shadow: 0 22px 44px -22px rgba(22,26,35,.35), 0 2px 0 rgba(255,255,255,.6) inset;
+  transition: transform .08s linear, box-shadow .25s ease;
+}
+.jg-tilt::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .25s;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.55), transparent 45%);
+  z-index: 3;
+}
+.jg-tilt.tilting::before { opacity: 1; }
+.jg-panel { box-shadow: 0 1px 0 rgba(22,26,35,.03), 0 12px 32px -24px rgba(22,26,35,.22); }
+@media (prefers-reduced-motion: reduce) { .jg-tilt.tilting { transform: none; } }
+.jg-preset.jg-tilt, .jg-subj-tile.jg-tilt, .jg-test.jg-tilt, .jg-kpi.jg-tilt { position: relative; }
+.jg-next.jg-tilt::before { background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.14), transparent 45%); }

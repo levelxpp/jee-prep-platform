@@ -77,7 +77,7 @@ export default function ContestsPage() {
 
 function TestCard({ c }: { c: ContestSummary }) {
   return (
-    <Link href={`/contests/${c.slug}`} className="jg-test">
+    <Link href={`/contests/${c.slug}`} className="jg-test jg-tilt">
       <div className="jg-test-top">
         <span className="jg-test-exam">{c.exam_icon} {c.exam_name}</span>
         <StatePill c={c} />

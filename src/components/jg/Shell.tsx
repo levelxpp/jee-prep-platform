@@ -64,6 +64,31 @@ export function Shell({ children }: { children: React.ReactNode }) {
   });
 
   useEffect(() => { setDrawer(false); }, [path]);
+
+  // Cards marked .jg-tilt lean toward the cursor, with a soft light where it points.
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || window.matchMedia("(pointer: coarse)").matches) return;
+    let cur: HTMLElement | null = null;
+    const reset = (el: HTMLElement) => { el.classList.remove("tilting"); el.style.removeProperty("--rx"); el.style.removeProperty("--ry"); };
+    const onMove = (ev: PointerEvent) => {
+      const el = (ev.target as HTMLElement | null)?.closest?.(".jg-tilt") as HTMLElement | null;
+      if (cur && cur !== el) reset(cur);
+      cur = el;
+      if (!el) return;
+      const b = el.getBoundingClientRect();
+      const px = (ev.clientX - b.left) / b.width; const py = (ev.clientY - b.top) / b.height;
+      const k = Math.max(2, Math.min(7, 900 / Math.max(b.width, 120)));
+      el.style.setProperty("--ry", `${((px - 0.5) * k).toFixed(2)}deg`);
+      el.style.setProperty("--rx", `${((0.5 - py) * k).toFixed(2)}deg`);
+      el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+      el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+      el.classList.add("tilting");
+    };
+    const onLeave = () => { if (cur) reset(cur); cur = null; };
+    document.addEventListener("pointermove", onMove, { passive: true });
+    document.addEventListener("pointerleave", onLeave);
+    return () => { document.removeEventListener("pointermove", onMove); document.removeEventListener("pointerleave", onLeave); };
+  }, []);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
     onScroll();

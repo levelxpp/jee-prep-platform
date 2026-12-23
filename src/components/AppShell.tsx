@@ -11,7 +11,7 @@ import { supabaseBrowser } from "@/lib/supabase/client";
 const NAV = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { href: "/contests", label: "Tests", icon: Trophy },
-  { href: "/strike-zone", label: "Strike Zone", icon: Target },
+  { href: "/ultimate", label: "Ultimate Practice", icon: Target },
   { href: "/practice", label: "Practice", icon: BookOpen },
   { href: "/ai-practice", label: "AI practice", icon: Bot },
   { href: "/history", label: "Insights", icon: BarChart3 },

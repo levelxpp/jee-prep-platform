@@ -256,6 +256,13 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                 <Trophy size={16} fill="currentColor" /> {stats.rating || 0}
               </div>
            </div>
+           <button
+            onClick={() => router.push('/ultimate')}
+            className="flex items-center gap-2 text-xs font-black px-4 py-2 rounded-full text-white shadow-lg hover:opacity-90 transition-opacity"
+            style={{ backgroundColor: '#1a5fa5' }}
+           >
+             <Target size={16}/> ULTIMATE PRACTICE
+           </button>
            <button 
             onClick={() => router.push('/history')}
             className="flex items-center gap-2 text-xs font-bold hover:text-blue-400 transition-colors"
@@ -542,6 +549,27 @@ export default function Dashboard({ stats = {}, currentUserId, onNavigate }) {
                 )}
               </section>
             )}
+
+            {/* Ultimate Practice: opens the new adaptive workspace */}
+            <section className="mt-8">
+              <button
+                onClick={() => router.push('/ultimate')}
+                className="w-full text-left rounded-[32px] p-7 relative overflow-hidden shadow-xl hover:shadow-2xl transition-all group"
+                style={{ background: 'linear-gradient(135deg, #1a5fa5 0%, #154d87 100%)' }}
+              >
+                <Target className="absolute -right-6 -bottom-6 w-44 h-44 opacity-10 text-white group-hover:rotate-12 transition-transform" />
+                <div className="relative z-10">
+                  <div className="text-[10px] font-black uppercase tracking-[0.2em] text-white/70 mb-2">New · Adaptive</div>
+                  <h2 className="text-3xl font-black text-white mb-2">Ultimate Practice</h2>
+                  <p className="text-white/80 text-sm max-w-md font-medium leading-relaxed mb-5">
+                    IIT Strike Zone drills built around your weak chapters, a live rating that moves with every answer, and your growth dashboard.
+                  </p>
+                  <span className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-white font-black text-xs uppercase tracking-widest" style={{ color: '#1a5fa5' }}>
+                    Open Ultimate Practice <ChevronRight size={16}/>
+                  </span>
+                </div>
+              </button>
+            </section>
 
             {/* Hyper-Personalized Training */}
             <section className="relative group mt-8">

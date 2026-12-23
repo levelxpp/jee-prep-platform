@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-const PROTECTED = ["/dashboard", "/attempt", "/exam", "/results", "/practice", "/ai-practice", "/admin", "/profile"];
+const PROTECTED = ["/dashboard", "/attempt", "/exam", "/results", "/practice", "/ai-practice", "/admin", "/profile", "/ultimate", "/strike-zone"];
 
 // Refreshes the Supabase session cookie on every request and sends signed-out visitors of
 // private pages to the sign-in page (/). This is only a convenience: the database enforces access itself.
